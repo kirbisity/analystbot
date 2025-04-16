@@ -1,0 +1,2975 @@
+Name,Symbol,strong_sell,moderate_sell,sell,hold,buy,moderate_buy,strong_buy,score,conclusion
+Microsoft,MSFT,1,,2,3,4,,0,1.2307692307692300,BUY
+Apple,AAPL,2,,1,4,9,,0,2.0434782608695700,BUY
+Alphabet (Google),GOOG,0,,0,0,4,,0,13.0,BUY
+Amazon,AMZN,0,,0,1,44,,1,68.5,BUY
+NVIDIA,NVDA,1,,2,4,34,,0,7.642857142857140,BUY
+Meta Platforms (Facebook),META,1,,2,3,13,,0,2.6363636363636400,BUY
+Berkshire Hathaway,BRK-B,0,,0,0,3,,0,10.0,BUY
+Eli Lilly,LLY,0,,0,0,5,,0,16.0,BUY
+Tesla,TSLA,0,,11,34,48,,0,2.6323529411764700,BUY
+Broadcom,AVGO,1,,2,3,6,,0,1.6923076923076900,BUY
+Visa,V,0,,2,4,16,,0,4.818181818181820,BUY
+JPMorgan Chase,JPM,0,,0,0,8,,0,25.0,BUY
+UnitedHealth,UNH,0,,0,0,3,,0,10.0,BUY
+Walmart,WMT,2,,2,4,27,,0,3.8846153846153800,BUY
+Mastercard,MA,2,,4,4,12,,0,1.75,BUY
+Exxon Mobil,XOM,1,,2,3,4,,5,2.3846153846153800,BUY
+Johnson & Johnson,JNJ,2,,2,4,8,,0,1.6923076923076900,BUY
+Procter & Gamble,PG,0,,0,0,3,,0,10.0,BUY
+Home Depot,HD,2,,13,10,18,,5,1.4615384615384600,BUY
+Merck,MRK,1,,2,3,4,,0,1.2307692307692300,BUY
+Oracle,ORCL,0,,2,0,4,,0,1.8571428571428600,BUY
+Costco,COST,0,,0,7,17,,0,7.375,BUY
+AbbVie,ABBV,2,,2,4,7,,0,1.5769230769230800,BUY
+Chevron,CVX,0,,1,0,6,,0,4.75,BUY
+Salesforce,CRM,0,,1,9,27,,1,7.230769230769230,BUY
+Adobe,ADBE,0,,1,0,6,,0,4.75,BUY
+AMD,AMD,0,,0,2,25,,0,26.0,BUY
+Bank of America,BAC,0,,1,0,9,,0,7.0,BUY
+Coca-Cola,KO,1,,2,3,4,,5,2.3846153846153800,BUY
+Netflix,NFLX,2,,4,4,9,,0,1.46875,BUY
+Pepsico,PEP,1,,2,3,3,,0,1.0,SELL
+Thermo Fisher Scientific,TMO,0,,0,0,7,,0,22.0,BUY
+McDonald,MCD,2,,2,4,10,,0,1.9230769230769200,BUY
+Cisco,CSCO,0,,5,0,3,,0,0.625,SELL
+Abbott Laboratories,ABT,0,,0,0,4,,0,13.0,BUY
+T-Mobile US,TMUS,2,,1,1,13,,1,2.95,BUY
+Danaher,DHR,1,,2,3,5,,0,1.4615384615384600,BUY
+Walt Disney,DIS,0,,0,0,3,,0,10.0,BUY
+Intel,INTC,1,,2,3,4,,5,2.3846153846153800,BUY
+Intuit,INTU,2,,0,2,17,,0,3.8333333333333300,BUY
+Comcast,CMCSA,2,,1,4,9,,0,2.0434782608695700,BUY
+Wells Fargo,WFC,0,,1,20,43,,0,6.25,BUY
+Verizon,VZ,1,,2,3,4,,5,2.3846153846153800,BUY
+Amgen,AMGN,1,,2,3,4,,0,1.2307692307692300,BUY
+IBM,IBM,0,,1,6,6,,0,2.5,BUY
+Caterpillar,CAT,0,,3,0,4,,0,1.3,BUY
+QUALCOMM,QCOM,0,,4,0,9,,0,2.1538461538461500,BUY
+ServiceNow,NOW,1,,2,3,4,,0,1.2307692307692300,BUY
+Pfizer,PFE,0,,0,0,1,,0,4.0,BUY
+Nike,NKE,1,,2,3,4,,5,2.090909090909090,BUY
+Union Pacific Corporation,UNP,2,,3,4,10,,0,1.7241379310344800,BUY
+General Electric,GE,1,,1,0,6,,0,2.7142857142857100,BUY
+American Express,AXP,0,,0,0,2,,0,7.0,BUY
+Uber,UBER,0,,1,0,8,,0,6.25,BUY
+Texas Instruments,TXN,2,,1,4,4,,0,1.391304347826090,BUY
+S&P Global,SPGI,0,,0,1,68,,0,103.0,BUY
+Philip Morris,PM,1,,0,2,4,,0,2.5,BUY
+Applied Materials,AMAT,1,,2,3,4,,0,1.4090909090909100,BUY
+Intuitive Surgical,ISRG,0,,0,0,3,,0,10.0,BUY
+Raytheon Technologies,RTX,0,,0,0,0,,0,1.0,SELL
+ConocoPhillips,COP,0,,0,0,7,,0,22.0,BUY
+Stryker Corporation,SYK,1,,2,3,4,,5,2.3846153846153800,BUY
+Honeywell,HON,1,,2,3,4,,5,2.3846153846153800,BUY
+Boeing,BA,0,,0,0,2,,0,7.0,BUY
+Booking Holdings (Booking.com),BKNG,0,,0,6,20,,1,10.0,BUY
+AT&T,T,0,,0,5,9,,0,5.5,BUY
+Goldman Sachs,GS,0,,0,5,12,,0,7.0,BUY
+Lowe's Companies,LOW,0,,0,0,3,,0,10.0,BUY
+United Parcel Service,UPS,0,,4,40,31,,0,2.5283018867924500,BUY
+Prologis,PLD,1,,2,3,4,,5,2.3846153846153800,BUY
+Elevance Health,ELV,1,,2,3,4,,5,2.3846153846153800,BUY
+BlackRock,BLK,0,,0,0,10,,0,31.0,BUY
+Nextera Energy,NEE,0,,1,2,9,,0,5.0,BUY
+Charles Schwab,SCHW,0,,2,6,7,,0,2.1538461538461500,BUY
+TJX Companies,TJX,0,,0,0,4,,0,13.0,BUY
+Deere & Company,DE,0,,2,0,7,,0,3.142857142857140,BUY
+Lam Research,LRCX,1,,2,3,4,,0,1.2307692307692300,BUY
+Starbucks,SBUX,0,,0,0,5,,0,16.0,BUY
+Vertex Pharmaceuticals,VRTX,0,,0,0,1,,0,4.0,BUY
+Palo Alto Networks,PANW,1,,2,3,4,,0,1.2307692307692300,BUY
+Progressive,PGR,1,,1,10,9,,0,2.235294117647060,BUY
+Lockheed Martin,LMT,2,,2,4,3,,0,1.1153846153846200,BUY
+Citigroup,C,0,,12,28,39,,0,2.246153846153850,BUY
+Automatic Data Processing,ADP,0,,0,0,1,,0,4.0,BUY
+Regeneron Pharmaceuticals,REGN,0,,1,0,0,,0,0.25,SELL
+Mondelez,MDLZ,0,,0,0,5,,0,16.0,BUY
+Bristol-Myers Squibb,BMY,0,,0,0,0,,0,1.0,SELL
+Gilead Sciences,GILD,1,,1,0,1,,0,0.5714285714285710,SELL
+Cigna,CI,1,,2,3,4,,0,1.2307692307692300,BUY
+Marsh & McLennan Companies,MMC,0,,0,0,0,,0,1.0,SELL
+CVS Health,CVS,0,,0,2,13,,0,14.0,BUY
+Boston Scientific,BSX,0,,0,1,17,,1,28.0,BUY
+Analog Devices,ADI,1,,0,6,17,,0,5.8,BUY
+Micron Technology,MU,0,,0,0,5,,0,16.0,BUY
+Airbnb,ABNB,0,,4,16,13,,0,1.9310344827586200,BUY
+Zoetis,ZTS,0,,0,0,3,,0,10.0,BUY
+American Tower,AMT,0,,0,0,3,,0,10.0,BUY
+Blackstone Group,BX,0,,1,10,7,,0,2.2857142857142900,BUY
+Fiserv,FI,0,,1,5,18,,0,6.666666666666670,BUY
+HCA Healthcare,HCA,0,,0,0,6,,0,19.0,BUY
+Synopsys,SNPS,0,,0,0,4,,0,13.0,BUY
+Arista Networks,ANET,0,,1,0,6,,0,4.75,BUY
+KKR & Co.,KKR,0,,0,0,3,,0,10.0,BUY
+KLA,KLAC,0,,1,9,8,,0,2.6153846153846200,BUY
+Cadence Design Systems,CDNS,0,,1,0,2,,0,1.75,BUY
+Equinix,EQIX,2,,2,4,10,,0,1.9230769230769200,BUY
+Sherwin-Williams,SHW,0,,0,0,3,,0,10.0,BUY
+Illinois Tool Works,ITW,0,,2,0,0,,0,0.14285714285714300,SELL
+Waste Management,WM,0,,0,0,10,,0,31.0,BUY
+Workday,WDAY,0,,2,0,5,,0,2.2857142857142900,BUY
+Southern Company,SO,0,,2,0,2,,0,1.0,SELL
+Duke Energy,DUK,1,,2,3,4,,0,1.2307692307692300,BUY
+CSX Corporation,CSX,0,,3,0,5,,0,1.6,BUY
+CME Group,CME,0,,5,0,7,,0,1.375,BUY
+General Dynamics,GD,0,,0,0,5,,0,16.0,BUY
+Moody's,MCO,1,,0,0,9,,0,7.0,BUY
+Intercontinental Exchange,ICE,0,,0,0,1,,0,4.0,BUY
+Marriott International,MAR,0,,0,0,3,,0,10.0,BUY
+CrowdStrike,CRWD,0,,0,0,12,,0,37.0,BUY
+Altria Group,MO,0,,2,0,3,,0,1.4285714285714300,BUY
+Becton Dickinson,BDX,0,,0,0,3,,0,10.0,BUY
+Snowflake,SNOW,0,,2,6,19,,0,4.923076923076920,BUY
+Colgate-Palmolive,CL,0,,1,0,11,,0,8.5,BUY
+Schlumberger,SLB,0,,0,0,13,,0,40.0,BUY
+PayPal,PYPL,0,,1,0,3,,0,2.5,BUY
+Chipotle Mexican Grill,CMG,0,,0,0,1,,0,4.0,BUY
+McKesson,MCK,0,,0,0,7,,0,22.0,BUY
+Northrop Grumman,NOC,0,,0,0,2,,0,7.0,BUY
+Target,TGT,2,,1,34,61,,0,4.39622641509434,BUY
+EOG Resources,EOG,0,,0,9,12,,1,4.9,BUY
+Parker-Hannifin,PH,0,,0,0,5,,0,16.0,BUY
+Phillips 66,PSX,0,,0,3,12,,0,10.0,BUY
+Southern Copper,SCCO,1,,9,10,1,,5,0.88,SELL
+TransDigm,TDG,0,,0,12,30,,0,7.923076923076920,BUY
+U.S. Bancorp,USB,0,,2,0,2,,0,1.0,SELL
+Marathon Petroleum,MPC,0,,0,0,2,,0,7.0,BUY
+Cintas,CTAS,0,,2,0,8,,0,3.5714285714285700,BUY
+O'Reilly Automotive,ORLY,0,,0,4,11,,0,7.6,BUY
+Amphenol,APH,0,,2,2,6,,0,2.3333333333333300,BUY
+FedEx,FDX,0,,0,0,7,,0,22.0,BUY
+Apollo Global Management,APO,1,,2,3,4,,0,1.2307692307692300,BUY
+PNC Financial Services,PNC,1,,2,3,4,,0,1.2307692307692300,BUY
+Monster Beverage,MNST,0,,0,6,16,,0,7.857142857142860,BUY
+Roper Technologies,ROP,0,,1,0,4,,0,3.25,BUY
+Dell,DELL,2,,1,1,13,,5,3.55,BUY
+Freeport-McMoRan,FCX,2,,2,4,8,,0,1.6923076923076900,BUY
+Marvell Technology Group,MRVL,1,,2,3,4,,0,1.2307692307692300,BUY
+Norfolk Southern,NSC,0,,1,0,6,,0,4.75,BUY
+Ecolab,ECL,2,,2,4,4,,0,1.2307692307692300,BUY
+Paccar,PCAR,0,,0,7,5,,1,3.25,BUY
+Republic Services,RSG,1,,2,6,7,,5,2.6875,BUY
+Autodesk,ADSK,0,,4,0,4,,0,1.0,SELL
+Simon Property Group,SPG,0,,0,12,18,,0,5.153846153846150,BUY
+Motorola Solutions,MSI,1,,2,3,4,,0,1.2307692307692300,BUY
+Emerson,EMR,0,,0,3,14,,0,11.5,BUY
+Pioneer Natural Resources,PXD,0,,10,30,49,,0,2.918032786885250,BUY
+Edwards Lifesciences,EW,0,,2,0,2,,0,1.0,SELL
+Estee Lauder,EL,0,,1,0,6,,0,4.75,BUY
+3M,MMM,1,,2,3,4,,5,2.3846153846153800,BUY
+Fortinet,FTNT,0,,1,0,9,,0,7.0,BUY
+Occidental Petroleum,OXY,1,,2,3,4,,5,2.3846153846153800,BUY
+Arthur J. Gallagher & Co.,AJG,0,,0,0,3,,0,10.0,BUY
+Capital One,COF,1,,15,26,36,,0,1.8,BUY
+Carrier,CARR,0,,0,0,1,,0,4.0,BUY
+Hilton Worldwide,HLT,0,,0,5,6,,0,4.0,BUY
+Public Storage,PSA,0,,0,0,6,,0,19.0,BUY
+AutoZone,AZO,0,,2,0,6,,0,2.7142857142857100,BUY
+The Travelers Companies,TRV,0,,1,12,4,,1,1.75,BUY
+American International Group,AIG,0,,0,22,25,,0,4.260869565217390,BUY
+Copart,CPRT,0,,0,0,5,,0,16.0,BUY
+MetLife,MET,0,,0,1,12,,0,19.0,BUY
+Air Products and Chemicals,APD,0,,3,0,4,,0,1.3,BUY
+Ford,F,0,,2,9,5,,0,1.5625,BUY
+Welltower,WELL,1,,2,3,4,,0,1.2307692307692300,BUY
+Truist Financial,TFC,1,,2,3,7,,0,1.9230769230769200,BUY
+Ross Stores,ROST,0,,3,0,6,,0,1.9,BUY
+Valero Energy,VLO,0,,4,0,6,,0,1.4615384615384600,BUY
+D. R. Horton,DHI,2,,3,4,43,,0,5.137931034482760,BUY
+Cencora,COR,0,,0,3,7,,0,6.25,BUY
+DexCom,DXCM,0,,0,0,1,,0,4.0,BUY
+IDEXX Laboratories,IDXX,0,,0,3,6,,0,5.5,BUY
+Energy Transfer Partners,ET,0,,1,0,8,,0,6.25,BUY
+W. W. Grainger,GWW,0,,1,4,2,,0,1.375,BUY
+Old Dominion Freight Line,ODFL,0,,1,9,8,,0,2.6153846153846200,BUY
+Crown Castle,CCI,0,,0,8,6,,0,3.0,BUY
+Palantir,PLTR,1,,2,3,4,,0,1.2307692307692300,BUY
+MSCI,MSCI,1,,2,3,8,,0,1.9545454545454500,BUY
+Kraft Heinz,KHC,1,,6,20,17,,0,1.7142857142857100,BUY
+Constellation Brands,STZ,0,,1,0,4,,0,3.25,BUY
+Microchip Technology,MCHP,0,,0,0,5,,0,16.0,BUY
+Hess,HES,0,,1,0,7,,0,5.5,BUY
+Humana,HUM,0,,0,0,4,,0,13.0,BUY
+Nucor,NUE,1,,2,3,4,,0,1.4090909090909100,BUY
+Digital Realty,DLR,0,,2,0,4,,0,1.8571428571428600,BUY
+Aflac,AFL,0,,2,7,2,,0,1.0,SELL
+Realty Income,O,1,,2,6,5,,0,1.375,BUY
+General Motors,GM,0,,2,0,7,,0,3.142857142857140,BUY
+DoorDash,DASH,0,,1,10,10,,0,2.9285714285714300,BUY
+Sempra Energy,SRE,0,,0,0,8,,0,25.0,BUY
+Paychex,PAYX,1,,2,8,4,,0,1.1666666666666700,BUY
+United Rentals,URI,0,,0,0,1,,0,4.0,BUY
+Keurig Dr Pepper,KDP,0,,0,0,1,,0,4.0,BUY
+Seagen,SGEN,0,,1,0,3,,0,2.5,BUY
+Charter Communications,CHTR,0,,1,6,6,,0,2.5,BUY
+Datadog,DDOG,0,,1,7,24,,0,7.2727272727272700,BUY
+Lennar,LEN,2,,2,5,10,,0,1.8888888888888900,BUY
+Bank of New York Mellon,BK,0,,0,0,4,,0,13.0,BUY
+Williams Companies,WMB,2,,1,4,9,,0,2.0434782608695700,BUY
+Constellation Energy,CEG,0,,0,4,3,,0,2.8,BUY
+Pacific Gas and Electric,PCG,0,,0,19,21,,0,4.15,BUY
+Allstate,ALL,0,,1,0,7,,0,5.5,BUY
+Block,SQ,1,,2,3,4,,0,1.4090909090909100,BUY
+Kimberly-Clark,KMB,0,,1,0,3,,0,2.5,BUY
+American Electric Power,AEP,1,,1,10,52,,0,9.823529411764710,BUY
+Waste Connections,WCN,0,,0,0,4,,0,13.0,BUY
+Centene,CNC,1,,2,3,6,,0,1.6923076923076900,BUY
+Sysco,SYY,0,,0,0,6,,0,19.0,BUY
+The Hershey Company,HSY,0,,0,13,7,,0,2.5,BUY
+Agilent Technologies,A,0,,2,0,5,,0,2.2857142857142900,BUY
+Fastenal,FAST,0,,9,8,4,,0,0.5833333333333330,SELL
+Oneok,OKE,0,,2,0,3,,0,1.4285714285714300,BUY
+Kenvue,KVUE,0,,1,0,12,,0,9.25,BUY
+Las Vegas Sands,LVS,0,,0,2,11,,0,12.0,BUY
+Cognizant Technology Solutions,CTSH,0,,2,0,1,,0,0.5714285714285710,SELL
+L3Harris Technologies,LHX,0,,0,0,3,,0,10.0,BUY
+IQVIA,IQV,0,,0,2,10,,0,11.0,BUY
+Interactive Brokers,IBKR,0,,1,0,5,,0,4.0,BUY
+Ameriprise Financial,AMP,0,,1,0,6,,0,4.75,BUY
+Newmont,NEM,0,,0,0,5,,0,16.0,BUY
+Ares Management,ARES,0,,2,6,6,,0,1.9230769230769200,BUY
+Cheniere Energy,LNG,0,,0,0,12,,0,37.0,BUY
+Ametek,AME,1,,2,3,10,,0,2.6153846153846200,BUY
+Dow,DOW,0,,3,0,3,,0,1.0,SELL
+GE HealthCare Technologies,GEHC,0,,0,0,2,,0,7.0,BUY
+Dominion Energy,D,1,,2,3,4,,0,1.4090909090909100,BUY
+Moderna,MRNA,0,,2,0,2,,0,1.0,SELL
+Prudential Financial,PRU,0,,1,7,0,,0,0.7272727272727270,SELL
+Otis Worldwide,OTIS,0,,0,0,1,,0,4.0,BUY
+Kinder Morgan,KMI,1,,2,5,3,,0,1.0,SELL
+General Mills,GIS,1,,11,34,22,,0,1.4225352112676100,BUY
+Corteva,CTVA,0,,0,0,6,,0,19.0,BUY
+Electronic Arts,EA,0,,0,0,7,,0,22.0,BUY
+Fidelity National Information Services,FIS,0,,4,28,41,,0,3.707317073170730,BUY
+Gartner,IT,1,,0,3,1,,0,1.0,SELL
+Verisk Analytics,VRSK,0,,0,0,3,,0,10.0,BUY
+Yum! Brands,YUM,0,,0,0,1,,0,4.0,BUY
+Supermicro,SMCI,1,,2,3,4,,0,1.2307692307692300,BUY
+Biogen,BIIB,1,,2,3,4,,5,2.3846153846153800,BUY
+Cummins,CMI,0,,3,17,12,,0,2.0,BUY
+Global Payments,GPN,0,,0,29,60,,0,7.0,BUY
+Zscaler,ZS,1,,2,3,4,,0,1.2307692307692300,BUY
+Exelon Corporation,EXC,1,,2,3,4,,5,2.3846153846153800,BUY
+CoStar Group,CSGP,1,,0,1,42,,5,28.6,BUY
+Veeva Systems,VEEV,1,,2,3,4,,5,2.3846153846153800,BUY
+The Trade Desk,TTD,2,,1,4,10,,0,2.1739130434782600,BUY
+PPG Industries,PPG,0,,4,29,37,,0,3.357142857142860,BUY
+Kroger,KR,2,,5,19,23,,0,2.08,BUY
+ON Semiconductor,ON,0,,1,11,13,,0,3.4,BUY
+Xcel Energy,XEL,0,,0,0,1,,0,4.0,BUY
+Nasdaq,NDAQ,0,,0,0,4,,0,13.0,BUY
+Martin Marietta,MLM,0,,0,0,5,,0,16.0,BUY
+MongoDB,MDB,0,,3,0,6,,0,1.9,BUY
+Extra Space Storage,EXR,0,,7,6,4,,1,0.7857142857142860,SELL
+Consolidated Edison,ED,0,,2,0,1,,0,0.5714285714285710,SELL
+Halliburton,HAL,0,,0,0,3,,0,10.0,BUY
+Royal Caribbean,RCL,2,,5,12,41,,0,3.511627906976740,BUY
+FICO,FICO,1,,2,3,4,,0,1.2307692307692300,BUY
+Vulcan Materials,VMC,2,,1,2,11,,0,2.4285714285714300,BUY
+CDW Corporation,CDW,0,,0,3,6,,0,5.5,BUY
+LyondellBasell,LYB,0,,5,29,40,,0,3.3333333333333300,BUY
+HubSpot,HUBS,2,,1,4,10,,0,2.1739130434782600,BUY
+Dollar Tree,DLTR,0,,0,0,8,,0,25.0,BUY
+Rockwell Automation,ROK,0,,1,0,0,,0,0.25,SELL
+Monolithic Power Systems,MPWR,0,,0,0,2,,0,7.0,BUY
+Equifax,EFX,0,,2,0,6,,0,2.7142857142857100,BUY
+Baker Hughes,BKR,2,,1,4,12,,0,2.4347826086956500,BUY
+West Pharmaceutical,WST,0,,0,0,3,,0,10.0,BUY
+Quanta Services,PWR,0,,1,2,6,,0,3.5,BUY
+Dollar General,DG,0,,0,0,1,,0,4.0,BUY
+PSEG,PEG,0,,0,0,7,,0,22.0,BUY
+Ansys,ANSS,0,,2,0,2,,0,1.0,SELL
+GlobalFoundries,GFS,1,,1,2,36,,0,12.333333333333300,BUY
+Archer Daniels Midland (ADM),ADM,0,,1,0,0,,0,0.25,SELL
+Xylem,XYL,0,,1,0,7,,0,5.5,BUY
+Fortive,FTV,1,,1,0,5,,0,2.2857142857142900,BUY
+ResMed,RMD,0,,0,3,8,,0,7.0,BUY
+Coinbase,COIN,0,,28,24,47,,0,1.5229357798165100,BUY
+Take 2 Interactive,TTWO,0,,0,5,17,,0,9.5,BUY
+HP,HPQ,0,,1,2,6,,0,3.5,BUY
+Dupont De Nemours,DD,0,,1,21,37,,0,5.32,BUY
+Snap,SNAP,0,,3,0,3,,0,1.0,SELL
+Pinterest,PINS,1,,2,3,10,,0,2.227272727272730,BUY
+Brown Forman,BF-A,0,,1,0,1,,0,1.0,SELL
+Corning,GLW,0,,1,4,3,,0,1.75,BUY
+Diamondback Energy,FANG,0,,1,0,8,,0,6.25,BUY
+Keysight,KEYS,1,,1,0,3,,0,1.4285714285714300,BUY
+Cloudflare,NET,0,,4,8,10,,0,1.8571428571428600,BUY
+The Hartford,HIG,0,,3,0,8,,0,2.5,BUY
+Zimmer Biomet,ZBH,0,,6,29,25,,0,2.1875,BUY
+Devon Energy,DVN,0,,0,49,50,,0,4.0,BUY
+Mettler-Toledo,MTD,0,,1,3,2,,0,1.4285714285714300,BUY
+Discover Financial Services,DFS,1,,2,3,4,,5,2.3846153846153800,BUY
+Splunk,SPLK,0,,0,24,5,,0,1.6,BUY
+Delta Air Lines,DAL,0,,0,0,6,,0,19.0,BUY
+CBRE Group,CBRE,0,,0,3,2,,1,3.25,BUY
+Cardinal Health,CAH,0,,1,0,0,,0,0.25,SELL
+Tractor Supply,TSCO,0,,2,9,12,,0,2.875,BUY
+Roblox,RBLX,0,,2,0,8,,0,3.5714285714285700,BUY
+Edison International,EIX,0,,19,29,14,,0,0.8275862068965520,SELL
+Church & Dwight,CHD,0,,3,10,4,,0,1.15,BUY
+WEC Energy Group,WEC,0,,2,0,2,,0,1.0,SELL
+AvalonBay Communities,AVB,0,,0,0,3,,0,10.0,BUY
+Warner Bros. Discovery,WBD,0,,2,0,7,,0,3.142857142857140,BUY
+ULTA Beauty,ULTA,0,,0,0,2,,0,7.0,BUY
+T. Rowe Price,TROW,0,,5,4,0,,0,0.25,SELL
+Wabtec,WAB,0,,1,0,6,,0,4.75,BUY
+Weyerhaeuser,WY,2,,0,6,10,,0,2.3636363636363600,BUY
+Howmet Aerospace,HWM,0,,1,0,5,,0,4.0,BUY
+American Water Works,AWK,0,,0,0,6,,0,19.0,BUY
+SBA Communications,SBAC,0,,0,0,10,,0,31.0,BUY
+Rocket Companies,RKT,0,,4,0,0,,0,0.07692307692307690,SELL
+Broadridge Financial Solutions,BR,0,,0,0,2,,0,7.0,BUY
+NVR,NVR,1,,2,1,2,,0,0.7272727272727270,SELL
+Raymond James,RJF,0,,0,6,2,,0,1.8571428571428600,BUY
+Illumina,ILMN,0,,9,18,30,,0,2.369565217391300,BUY
+Tradeweb,TW,1,,1,0,8,,0,3.5714285714285700,BUY
+Fifth Third Bank,FITB,0,,0,0,3,,0,10.0,BUY
+HEICO,HEI,1,,3,0,11,,0,2.6153846153846200,BUY
+Dover,DOV,1,,2,3,4,,5,2.3846153846153800,BUY
+Equity Residential,EQR,0,,1,10,3,,0,1.4285714285714300,BUY
+Align Technology,ALGN,0,,0,0,3,,0,10.0,BUY
+Brown &amp; Brown,BRO,0,,1,4,5,,0,2.5,BUY
+Vertiv Holdings,VRT,0,,3,0,6,,0,1.9,BUY
+PulteGroup,PHM,0,,5,0,11,,0,2.125,BUY
+Blue Owl Capital,OWL,0,,0,2,7,,0,8.0,BUY
+eBay,EBAY,1,,2,3,4,,0,1.2307692307692300,BUY
+State Street Corporation,STT,0,,2,44,24,,0,2.2941176470588200,BUY
+First Citizens BancShares,FCNCA,0,,0,0,2,,0,7.0,BUY
+Builders FirstSource,BLDR,0,,0,0,7,,0,22.0,BUY
+M&T Bank,MTB,0,,0,0,4,,0,13.0,BUY
+J. B. Hunt,JBHT,0,,0,0,1,,0,4.0,BUY
+DTE Energy,DTE,0,,0,0,8,,0,25.0,BUY
+Alnylam Pharmaceuticals,ALNY,0,,0,0,7,,0,22.0,BUY
+UWM Holdings,UWMC,0,,0,0,1,,0,4.0,BUY
+Rollins,ROL,0,,0,1,6,,0,10.0,BUY
+Expedia Group,EXPE,0,,0,11,13,,0,4.25,BUY
+Deckers Brands,DECK,0,,0,4,9,,0,6.4,BUY
+PTC,PTC,0,,0,0,4,,0,13.0,BUY
+Symbotic,SYM,0,,0,0,10,,0,31.0,BUY
+Entergy,ETR,0,,3,0,6,,0,1.9,BUY
+Carnival Corporation,CCL,0,,4,0,9,,0,2.1538461538461500,BUY
+Molina Healthcare,MOH,0,,7,11,18,,0,2.0,BUY
+Fleetcor,FLT,0,,0,6,10,,0,5.285714285714290,BUY
+International Flavors & Fragrances,IFF,0,,1,0,0,,0,0.25,SELL
+W. R. Berkley,WRB,0,,0,4,2,,0,2.2,BUY
+Alexandria Real Estate Equities,ARE,0,,0,0,5,,0,16.0,BUY
+Live Nation,LYV,0,,1,0,4,,0,3.25,BUY
+FirstEnergy,FE,1,,1,4,3,,0,1.2727272727272700,BUY
+Teledyne,TDY,1,,2,3,4,,0,1.2307692307692300,BUY
+VeriSign,VRSN,0,,1,1,1,,0,1.0,SELL
+Iron Mountain,IRM,0,,2,3,11,,0,3.7,BUY
+Baxter,BAX,0,,4,0,7,,0,1.6923076923076900,BUY
+Invitation Homes,INVH,1,,2,3,5,,0,1.4615384615384600,BUY
+Hewlett Packard Enterprise,HPE,0,,0,0,1,,0,4.0,BUY
+Darden Restaurants,DRI,0,,0,0,2,,0,7.0,BUY
+Tyson Foods,TSN,0,,2,0,1,,0,0.5714285714285710,SELL
+Walgreens Boots Alliance,WBA,0,,1,0,1,,0,1.0,SELL
+Genuine Parts Company,GPC,0,,0,0,3,,0,10.0,BUY
+Steel Dynamics,STLD,0,,1,0,0,,0,0.25,SELL
+Sirius XM,SIRI,0,,0,0,2,,0,7.0,BUY
+Waters Corporation,WAT,0,,1,7,0,,0,0.7272727272727270,SELL
+DraftKings,DKNG,0,,4,2,22,,0,4.6,BUY
+Zoom,ZM,0,,1,0,1,,0,1.0,SELL
+Axon Enterprise,AXON,0,,0,0,4,,0,13.0,BUY
+Targa Resources,TRGP,0,,2,0,12,,1,5.714285714285710,BUY
+Clorox,CLX,0,,6,0,5,,0,0.8421052631578950,SELL
+Cboe,CBOE,0,,1,6,5,,0,2.2,BUY
+PPL,PPL,0,,2,3,3,,0,1.3,BUY
+Western Digital,WDC,1,,2,3,4,,0,1.2307692307692300,BUY
+LabCorp,LH,0,,1,4,30,,0,11.875,BUY
+Eversource Energy,ES,1,,2,3,4,,5,2.3846153846153800,BUY
+Warner Music Group,WMG,0,,0,0,4,,0,13.0,BUY
+Hubbell,HUBB,0,,2,4,4,,0,1.5454545454545500,BUY
+Akamai,AKAM,1,,2,3,4,,5,2.090909090909090,BUY
+Kellogg's,K,0,,2,8,0,,0,0.6,SELL
+Markel,MKL,0,,1,2,1,,0,1.0,SELL
+Principal,PFG,0,,3,7,0,,0,0.47058823529411800,SELL
+Cooper Companies,COO,1,,2,3,4,,0,1.2307692307692300,BUY
+Booz Allen Hamilton,BAH,0,,0,0,4,,0,13.0,BUY
+Expeditors,EXPD,2,,19,4,2,,0,0.33766233766233800,SELL
+Coterra Energy,CTRA,0,,1,34,36,,0,3.763157894736840,BUY
+Southwest Airlines,LUV,2,,3,4,3,,0,1.0,SELL
+Ventas,VTR,1,,2,3,7,,0,1.9230769230769200,BUY
+FactSet,FDS,1,,2,7,1,,0,0.6470588235294120,SELL
+Erie Indemnity,ERIE,0,,0,0,3,,0,10.0,BUY
+Tyler Technologies,TYL,0,,0,3,10,,0,8.5,BUY
+McCormick & Company,MKC,0,,3,0,2,,0,0.7,SELL
+LPL Financial,LPLA,0,,0,6,3,,0,2.2857142857142900,BUY
+Ameren,AEE,0,,0,0,4,,0,13.0,BUY
+Ball Corporation,BALL,0,,1,0,1,,0,1.0,SELL
+NetApp,NTAP,1,,2,11,4,,0,1.1428571428571400,BUY
+Westlake Chemical,WLK,0,,0,0,4,,0,13.0,BUY
+Jacobs Engineering,J,2,,1,3,6,,0,1.6818181818181800,BUY
+Huntington Bancshares,HBAN,0,,0,0,1,,0,4.0,BUY
+Cincinnati Financial,CINF,0,,1,5,3,,0,1.6666666666666700,BUY
+Entegris,ENTG,0,,0,2,6,,0,7.0,BUY
+Omnicom,OMC,0,,1,3,5,,0,2.7142857142857100,BUY
+Hologic,HOLX,0,,0,0,8,,0,25.0,BUY
+CenterPoint Energy,CNP,0,,1,3,7,,0,3.5714285714285700,BUY
+Freddie Mac,FMCCT,0,,2,0,0,,0,0.14285714285714300,SELL
+Dynatrace,DT,0,,2,0,5,,0,2.2857142857142900,BUY
+Abiomed,ABMD,0,,1,0,6,,0,4.75,BUY
+Textron,TXT,0,,1,4,4,,0,2.125,BUY
+Samsara,IOT,0,,0,5,4,,0,3.0,BUY
+Atmos Energy,ATO,0,,0,0,4,,0,13.0,BUY
+BioMarin Pharmaceutical,BMRN,0,,1,0,4,,0,3.25,BUY
+Reliance Steel &amp; Aluminum,RS,0,,0,0,3,,0,10.0,BUY
+IDEX,IEX,1,,2,3,4,,0,1.2307692307692300,BUY
+CMS Energy,CMS,0,,0,4,8,,0,5.8,BUY
+Jabil,JBL,0,,0,0,8,,0,25.0,BUY
+Hormel Foods,HRL,0,,5,13,3,,0,0.7931034482758620,SELL
+EPAM Systems,EPAM,1,,2,3,4,,0,1.2307692307692300,BUY
+Regions Financial,RF,1,,1,20,39,,0,5.111111111111110,BUY
+Skyworks Solutions,SWKS,0,,0,0,2,,0,7.0,BUY
+Loews Corporation,L,0,,0,0,1,,0,4.0,BUY
+Best Buy,BBY,0,,8,7,7,,0,0.90625,SELL
+Celanese,CE,0,,2,9,6,,0,1.75,BUY
+Sun Communities,SUI,1,,2,3,4,,0,1.2307692307692300,BUY
+Northern Trust,NTRS,1,,2,3,4,,5,2.3846153846153800,BUY
+Avantor,AVTR,0,,0,0,8,,0,25.0,BUY
+Avery Dennison,AVY,0,,1,1,6,,0,4.0,BUY
+Synchrony,SYF,0,,4,0,2,,0,0.5384615384615380,SELL
+Vistra,VST,0,,0,0,7,,0,22.0,BUY
+Snap-on,SNA,0,,1,3,4,,0,2.2857142857142900,BUY
+Watsco,WSO,0,,1,3,4,,0,2.2857142857142900,BUY
+Essex Property Trust,ESS,0,,8,31,26,,0,1.9642857142857100,BUY
+Leidos,LDOS,0,,0,0,3,,0,10.0,BUY
+GoDaddy,GDDY,0,,0,2,6,,1,8.0,BUY
+MGM Resorts,MGM,0,,0,0,11,,0,34.0,BUY
+Masco,MAS,0,,2,6,9,,0,2.6153846153846200,BUY
+AppLovin,APP,0,,1,0,5,,0,4.0,BUY
+Carlisle Companies,CSL,0,,0,3,17,,0,13.75,BUY
+TPG Capital,TPG,0,,0,0,2,,0,7.0,BUY
+Bentley Systems,BSY,0,,0,3,5,,0,4.75,BUY
+Lennox,LII,0,,7,38,16,,0,1.45,BUY
+Manhattan Associates,MANH,0,,0,0,5,,0,16.0,BUY
+Mid-America Apartment Communities,MAA,0,,2,9,5,,0,1.5625,BUY
+SS&C Technologies,SSNC,0,,0,9,23,,0,7.9,BUY
+First Solar,FSLR,0,,0,0,10,,0,31.0,BUY
+Teradyne,TER,0,,0,0,1,,0,4.0,BUY
+Fox Corporation,FOX,0,,1,0,0,,0,0.25,SELL
+Lamb Weston,LW,0,,3,0,6,,0,1.9,BUY
+Domino's Pizza,DPZ,0,,5,36,57,,0,4.0,BUY
+Rivian,RIVN,1,,2,3,4,,0,1.2307692307692300,BUY
+CF Industries,CF,1,,1,8,4,,0,1.4,BUY
+Citizens Financial Group,CFG,0,,0,0,1,,0,4.0,BUY
+Graco,GGG,0,,0,0,6,,0,19.0,BUY
+Packaging Corporation of America,PKG,0,,0,0,2,,0,7.0,BUY
+Carlyle Group,CG,0,,2,23,42,,0,5.0,BUY
+Nordson,NDSN,0,,0,2,3,,0,4.0,BUY
+AMH (American Homes 4 Rent),AMH,0,,0,0,6,,0,19.0,BUY
+Viatris,VTRS,0,,3,0,3,,0,1.0,SELL
+POOLCORP,POOL,0,,1,6,3,,0,1.6,BUY
+Saia,SAIA,2,,1,4,10,,0,2.1739130434782600,BUY
+News Corp,NWS,0,,2,0,5,,0,2.2857142857142900,BUY
+EQT Corporation,EQT,0,,2,0,4,,0,1.8571428571428600,BUY
+J.M. Smucker Company,SJM,0,,0,9,3,,0,1.9,BUY
+Quest Diagnostics,DGX,0,,2,4,3,,0,1.45,BUY
+Franklin Resources,BEN,0,,24,19,6,,0,0.41304347826087000,SELL
+Host Hotels & Resorts,HST,0,,1,9,21,,0,5.615384615384620,BUY
+Neurocrine Biosciences,NBIX,0,,0,0,3,,0,10.0,BUY
+Insulet,PODD,0,,0,4,13,,0,8.8,BUY
+Stanley Black &amp; Decker,SWK,0,,4,39,21,,0,1.9807692307692300,BUY
+Nutanix,NTNX,2,,2,4,8,,0,1.6923076923076900,BUY
+Conagra Brands,CAG,0,,0,0,3,,0,10.0,BUY
+Kimco Realty,KIM,0,,2,3,4,,0,1.6,BUY
+Enphase Energy,ENPH,0,,0,0,4,,0,13.0,BUY
+Owens Corning,OC,0,,0,0,8,,0,25.0,BUY
+Fidelity National Financial,FNF,0,,0,0,2,,0,7.0,BUY
+RPM International,RPM,0,,1,4,4,,0,2.125,BUY
+United Airlines Holdings,UAL,0,,0,0,2,,0,7.0,BUY
+Okta,OKTA,1,,2,3,6,,0,1.6923076923076900,BUY
+Hyatt Hotels,H,0,,0,3,1,,0,1.75,BUY
+Molson Coors,TAP,0,,0,0,2,,0,7.0,BUY
+Gen Digital,GEN,1,,2,3,4,,5,2.3846153846153800,BUY
+Incyte,INCY,0,,4,0,5,,0,1.2307692307692300,BUY
+Campbell Soup,CPB,1,,3,10,1,,0,0.6086956521739130,SELL
+W. P. Carey,WPC,0,,3,3,20,,0,4.923076923076920,BUY
+Albemarle,ALB,1,,2,3,1,,0,0.5384615384615380,SELL
+Marathon Oil,MRO,0,,2,0,9,,0,4.0,BUY
+Equity LifeStyle Properties,ELS,1,,2,3,4,,0,1.2307692307692300,BUY
+Zillow,Z,0,,1,7,12,,0,4.0,BUY
+Roku,ROKU,2,,3,4,8,,0,1.5172413793103400,BUY
+Bunge,BG,0,,2,0,5,,0,2.2857142857142900,BUY
+TransUnion,TRU,0,,1,30,38,,0,4.264705882352940,BUY
+Williams-Sonoma,WSM,0,,1,0,1,,0,1.0,SELL
+Pure Storage,PSTG,1,,2,3,6,,0,1.6923076923076900,BUY
+KeyCorp (KeyBank),KEY,0,,0,0,2,,0,7.0,BUY
+Revvity,RVTY,0,,0,5,6,,0,4.0,BUY
+UiPath,PATH,1,,2,3,4,,0,1.2307692307692300,BUY
+Trimble,TRMB,1,,2,3,4,,5,2.3846153846153800,BUY
+Celsius Holdings,CELH,0,,0,0,3,,0,10.0,BUY
+Lincoln Electric,LECO,0,,1,0,2,,0,1.75,BUY
+Dick's Sporting Goods,DKS,0,,0,12,9,,0,3.076923076923080,BUY
+Affirm,AFRM,0,,5,10,3,,0,0.7692307692307690,SELL
+Amerco,UHAL,0,,0,0,2,,0,7.0,BUY
+Interpublic Group,IPG,0,,0,0,2,,0,7.0,BUY
+UDR Apartments,UDR,0,,4,0,5,,0,1.2307692307692300,BUY
+Burlington Stores,BURL,0,,1,0,4,,0,3.25,BUY
+LKQ Corporation,LKQ,0,,0,0,8,,0,25.0,BUY
+Zebra Technologies,ZBRA,0,,2,2,6,,0,2.3333333333333300,BUY
+Twilio,TWLO,2,,2,4,4,,0,1.2307692307692300,BUY
+CNA Financial,CNA,0,,1,0,1,,0,1.0,SELL
+Alliant Energy,LNT,0,,0,0,7,,0,22.0,BUY
+Albertsons,ACI,1,,2,3,4,,0,1.2307692307692300,BUY
+AspenTech,AZPN,0,,0,3,2,,0,2.5,BUY
+NRG Energy,NRG,0,,0,3,3,,0,3.25,BUY
+Elastic NV,ESTC,0,,0,0,5,,0,16.0,BUY
+Unity Software,U,0,,0,0,1,,0,4.0,BUY
+Karuna Therapeutics,KRTX,0,,0,0,5,,0,16.0,BUY
+Jack Henry &amp; Associates,JKHY,0,,0,0,1,,0,4.0,BUY
+AECOM,ACM,0,,4,0,10,,0,2.3846153846153800,BUY
+Sarepta Therapeutics,SRPT,0,,0,0,4,,0,13.0,BUY
+Juniper Networks,JNPR,0,,0,10,4,,0,2.090909090909090,BUY
+Teleflex,TFX,0,,0,0,9,,0,28.0,BUY
+Avangrid,AGR,0,,1,3,0,,0,0.5714285714285710,SELL
+TopBuild,BLD,0,,2,0,5,,0,2.2857142857142900,BUY
+A. O. Smith,AOS,0,,1,0,1,,0,1.0,SELL
+Regency Centers,REG,0,,0,0,8,,0,25.0,BUY
+Exact Sciences,EXAS,0,,0,0,4,,0,13.0,BUY
+Morningstar,MORN,1,,2,3,1,,0,0.5384615384615380,SELL
+US Foods,USFD,0,,0,2,7,,0,8.0,BUY
+International Paper,IP,0,,1,4,3,,0,1.75,BUY
+Rexford Industrial,REXR,1,,2,3,4,,5,2.3846153846153800,BUY
+Evergy,EVRG,1,,2,3,4,,0,1.2307692307692300,BUY
+Globe Life,GL,0,,0,0,7,,0,22.0,BUY
+Performance Food Group,PFGC,0,,0,4,34,,0,21.4,BUY
+XPO Logistics,XPO,0,,0,7,14,,0,6.25,BUY
+Ovintiv,OVV,0,,0,24,45,,0,6.4,BUY
+HF Sinclair,DINO,0,,0,5,5,,0,2.4,BUY
+ZoomInfo,ZI,0,,0,0,1,,0,4.0,BUY
+Charles River Laboratories,CRL,0,,0,0,4,,0,13.0,BUY
+Paycom,PAYC,1,,2,3,4,,0,1.2307692307692300,BUY
+Wynn Resorts,WYNN,0,,0,0,3,,0,10.0,BUY
+CarMax,KMX,0,,4,0,3,,0,0.7692307692307690,SELL
+Ryan Specialty Group,RYAN,0,,1,0,3,,0,2.5,BUY
+Repligen,RGEN,0,,0,0,4,,0,13.0,BUY
+Universal Health Services,UHS,0,,9,25,19,,0,1.5660377358490600,BUY
+Emcor,EME,0,,1,0,10,,0,7.75,BUY
+Equitable Holdings,EQH,0,,0,0,5,,0,16.0,BUY
+AES,AES,0,,0,0,5,,0,16.0,BUY
+Floor &amp; Decor,FND,0,,2,13,4,,0,1.3,BUY
+Dropbox,DBX,0,,1,3,4,,0,2.2857142857142900,BUY
+Reinsurance Group of America,RGA,0,,0,3,6,,1,6.25,BUY
+Coty,COTY,0,,0,0,6,,0,19.0,BUY
+GitLab,GTLB,0,,0,0,3,,0,10.0,BUY
+Amdocs,DOX,0,,0,1,4,,0,7.0,BUY
+Ceridian,CDAY,0,,0,6,9,,0,4.857142857142860,BUY
+Ally,ALLY,0,,3,0,4,,0,1.3,BUY
+Legend Biotech,LEGN,0,,0,2,9,,0,10.0,BUY
+Western Midstream,WES,0,,2,5,5,,0,1.75,BUY
+F5 Networks,FFIV,0,,0,0,2,,0,7.0,BUY
+Lamar Advertising,LAMR,0,,0,2,1,,0,2.0,BUY
+Plains All American Pipeline,PAA,0,,0,0,1,,0,4.0,BUY
+Catalent,CTLT,0,,0,0,2,,0,7.0,BUY
+Bio-Techne,TECH,0,,1,1,8,,0,5.2,BUY
+Huntington Ingalls Industries,HII,0,,1,9,3,,0,1.4615384615384600,BUY
+DocuSign,DOCU,0,,2,0,1,,0,0.5714285714285710,SELL
+NiSource,NI,1,,0,3,10,,0,4.857142857142860,BUY
+Advanced Drainage Systems,WMS,0,,0,0,3,,0,10.0,BUY
+Qorvo,QRVO,0,,3,0,4,,0,1.3,BUY
+Camden Property Trust,CPT,0,,4,18,27,,0,3.225806451612900,BUY
+Procore,PCOR,1,,2,3,11,,0,2.8461538461538500,BUY
+ITT,ITT,1,,2,3,4,,0,1.2307692307692300,BUY
+U.S. Steel,X,0,,3,0,2,,0,0.7,SELL
+Toll Brothers,TOL,0,,0,0,4,,0,13.0,BUY
+DaVita,DVA,1,,2,3,4,,5,2.3846153846153800,BUY
+Bruker,BRKR,0,,1,0,4,,0,3.25,BUY
+Casey's General Stores,CASY,0,,0,3,6,,0,5.5,BUY
+Permian Resources,PR,0,,0,0,11,,0,34.0,BUY
+Penske Automotive,PAG,0,,0,0,1,,0,4.0,BUY
+American Financial Group,AFG,0,,1,0,7,,0,5.5,BUY
+Cleveland-Cliffs,CLF,0,,0,0,4,,0,13.0,BUY
+United Therapeutics,UTHR,0,,0,0,8,,0,25.0,BUY
+Match Group,MTCH,0,,0,0,5,,0,16.0,BUY
+Westrock,WRK,0,,0,0,1,,0,4.0,BUY
+The Mosaic Company,MOS,0,,0,0,1,,0,4.0,BUY
+Chesapeake Energy,CHK,0,,0,0,5,,0,16.0,BUY
+Toast,TOST,0,,3,28,42,,0,4.078947368421050,BUY
+Five Below,FIVE,0,,0,3,15,,0,12.25,BUY
+Henry Schein,HSIC,0,,1,1,5,,0,3.4,BUY
+Boston Properties,BXP,0,,1,0,4,,0,3.25,BUY
+Healthpeak Properties,PEAK,1,,2,3,4,,5,2.3846153846153800,BUY
+CubeSmart,CUBE,0,,1,12,14,,0,3.4375,BUY
+Penumbra,PEN,0,,2,2,10,,0,3.6666666666666700,BUY
+Fortune Brands Innovations,FBIN,0,,0,0,2,,0,7.0,BUY
+American Airlines,AAL,1,,2,5,10,,0,2.4,BUY
+Knight-Swift,KNX,0,,0,0,5,,0,16.0,BUY
+Bath &amp; Body Works,BBWI,0,,1,9,5,,0,1.9230769230769200,BUY
+Service Corporation International,SCI,0,,0,0,2,,0,7.0,BUY
+Essential Utilities,WTRG,0,,0,0,5,,0,16.0,BUY
+East West Bancorp,EWBC,0,,0,0,4,,0,13.0,BUY
+Eastman Chemical,EMN,0,,2,0,4,,0,1.8571428571428600,BUY
+The Toro Company,TTC,0,,0,0,1,,0,4.0,BUY
+WillScot,WSC,0,,0,1,6,,0,10.0,BUY
+Clean Harbors,CLH,0,,0,1,7,,1,13.0,BUY
+Ralph Lauren,RL,0,,1,5,11,,0,4.333333333333330,BUY
+Caesars Entertainment,CZR,0,,0,0,7,,0,22.0,BUY
+Annaly Capital Management,NLY,0,,1,0,8,,0,6.25,BUY
+Paramount Global,PARA,0,,2,0,1,,0,0.5714285714285710,SELL
+Bio-Rad Laboratories,BIO,0,,0,0,3,,0,10.0,BUY
+Tapestry,TPR,0,,0,15,43,,0,9.0625,BUY
+e.l.f. Cosmetics,ELF,0,,0,0,2,,0,7.0,BUY
+WESCO International,WCC,0,,0,0,5,,1,19.0,BUY
+AGCO,AGCO,1,,2,3,4,,0,1.2307692307692300,BUY
+Apache Corporation,APA,2,,2,4,8,,0,1.6923076923076900,BUY
+Guidewire Software,GWRE,0,,1,1,9,,0,5.8,BUY
+Robinhood,HOOD,0,,2,7,3,,0,1.2142857142857100,BUY
+Kinsale Capital Group,KNSL,0,,0,2,4,,0,5.0,BUY
+Paylocity,PCTY,0,,0,0,5,,0,16.0,BUY
+Unum,UNM,0,,2,0,8,,0,3.5714285714285700,BUY
+Medpace,MEDP,0,,2,0,5,,0,2.2857142857142900,BUY
+Crown Holdings,CCK,0,,0,2,8,,0,9.0,BUY
+Regal Rexnord,RRX,0,,0,0,7,,0,22.0,BUY
+Tetra Tech,TTEK,1,,2,1,3,,0,1.0,SELL
+Trex,TREX,0,,1,0,3,,0,2.5,BUY
+Churchill Downs,CHDN,0,,0,1,6,,0,10.0,BUY
+Tenet Healthcare,THC,0,,0,1,13,,1,22.0,BUY
+Skechers,SKX,0,,0,0,5,,0,16.0,BUY
+Etsy,ETSY,2,,2,11,13,,0,2.0,BUY
+Chemed,CHE,0,,2,0,11,,0,4.857142857142860,BUY
+Assurant,AIZ,0,,0,0,4,,0,13.0,BUY
+TD Synnex,SNX,0,,0,0,1,,0,4.0,BUY
+BJ's Wholesale Club,BJ,0,,0,0,3,,0,10.0,BUY
+C. H. Robinson,CHRW,0,,1,0,1,,0,1.0,SELL
+Informatica,INFA,1,,2,3,4,,0,1.2307692307692300,BUY
+Tempur Sealy,TPX,0,,0,1,5,,1,10.0,BUY
+Texas Roadhouse,TXRH,0,,0,0,8,,0,25.0,BUY
+Curtiss-Wright,CW,0,,0,1,5,,0,8.5,BUY
+ShockWave Medical,SWAV,0,,0,2,6,,0,7.0,BUY
+AptarGroup,ATR,0,,0,5,13,,0,7.5,BUY
+SEI Investments,SEIC,1,,0,0,0,,0,0.25,SELL
+Core &amp; Main,CNM,0,,1,2,8,,0,4.5,BUY
+Houlihan Lokey,HLI,0,,1,0,3,,0,2.5,BUY
+Robert Half,RHI,0,,2,3,0,,0,0.4,SELL
+WEX,WEX,1,,2,5,5,,0,1.5,BUY
+Jefferies Financial Group,JEF,0,,0,0,4,,0,13.0,BUY
+Vail Resorts,MTN,0,,1,3,3,,0,1.8571428571428600,BUY
+Lattice Semiconductor,LSCC,0,,0,0,3,,0,10.0,BUY
+Federal Realty Investment Trust,FRT,0,,0,0,6,,0,19.0,BUY
+Natera,NTRA,0,,5,0,9,,0,1.75,BUY
+Wingstop Restaurants,WING,0,,4,28,51,,0,4.439024390243900,BUY
+Carvana,CVNA,0,,2,0,2,,0,1.0,SELL
+MicroStrategy,MSTR,1,,2,3,4,,5,2.3846153846153800,BUY
+Coca-Cola Consolidated,COKE,0,,0,0,3,,0,10.0,BUY
+ImmunoGen,IMGN,0,,0,11,22,,0,6.5,BUY
+MarketAxess,MKTX,0,,1,4,2,,0,1.5294117647058800,BUY
+Jones Lang LaSalle,JLL,0,,3,4,14,,0,3.357142857142860,BUY
+Woodward,WWD,0,,1,3,6,,0,3.142857142857140,BUY
+APi Group,APG,0,,0,0,7,,0,22.0,BUY
+Eagle Materials,EXP,0,,3,1,8,,0,2.3636363636363600,BUY
+Lithia Motors,LAD,0,,2,0,3,,0,1.4285714285714300,BUY
+AppFolio,APPF,0,,0,0,6,,0,19.0,BUY
+Primerica,PRI,0,,0,3,1,,1,2.5,BUY
+Universal Display Corporation,OLED,1,,2,3,4,,0,1.2307692307692300,BUY
+SentinelOne,S,1,,2,3,6,,0,1.6923076923076900,BUY
+Coherent,COHR,0,,1,0,6,,0,4.75,BUY
+BorgWarner,BWA,1,,2,3,4,,0,1.2307692307692300,BUY
+Bill.com,BILL,1,,2,3,4,,0,1.2307692307692300,BUY
+Ciena,CIEN,0,,0,0,10,,0,31.0,BUY
+Comfort Systems,FIX,0,,0,2,1,,0,2.0,BUY
+Gentex,GNTX,0,,2,3,2,,0,1.0,SELL
+Donaldson,DCI,0,,1,2,1,,0,1.0,SELL
+Nextracker,NXT,0,,0,0,3,,0,10.0,BUY
+Americold,COLD,0,,0,0,5,,0,16.0,BUY
+National Instruments,NATI,0,,0,4,0,,0,1.0,SELL
+Vaxcyte,PCVX,0,,0,0,2,,0,7.0,BUY
+New York Times,NYT,1,,2,3,4,,0,1.2307692307692300,BUY
+RBC Bearings,RBC,1,,1,0,3,,0,1.4285714285714300,BUY
+Apellis Pharmaceuticals,APLS,0,,0,0,4,,0,13.0,BUY
+Webster Financial,WBS,0,,0,0,7,,0,22.0,BUY
+Elanco,ELAN,1,,2,3,4,,5,2.3846153846153800,BUY
+Lear Corporation,LEA,1,,0,4,6,,0,2.875,BUY
+CACI,CACI,1,,2,3,4,,5,2.3846153846153800,BUY
+Lucid Motors,LCID,0,,2,8,12,,0,3.0,BUY
+Aramark,ARMK,0,,1,3,10,,0,4.857142857142860,BUY
+Old Republic International,ORI,0,,0,0,2,,0,7.0,BUY
+Ubiquiti,UI,1,,2,3,3,,0,1.0,SELL
+First Horizon National,FHN,0,,0,0,3,,0,10.0,BUY
+Cytokinetics,CYTK,0,,0,0,7,,0,22.0,BUY
+Pinnacle West Capital,PNW,0,,1,0,1,,0,1.0,SELL
+Icahn Enterprises,IEP,2,,1,4,1,,0,1.0,SELL
+Murphy USA,MUSA,0,,1,1,4,,0,2.8,BUY
+Graphic Packaging,GPK,0,,1,3,6,,0,3.142857142857140,BUY
+BWX Technologies,BWXT,1,,2,2,6,,0,1.75,BUY
+Simpson Manufacturing Company,SSD,0,,0,4,3,,0,2.8,BUY
+Dolby,DLB,1,,2,3,4,,0,1.2307692307692300,BUY
+Onto Innovation,ONTO,0,,0,1,5,,0,8.5,BUY
+Middleby,MIDD,1,,2,1,6,,5,3.1818181818181800,BUY
+SoFi,SOFI,2,,3,4,6,,0,1.3103448275862100,BUY
+Cerevel Therapeutics,CERE,0,,0,0,1,,0,4.0,BUY
+Stifel,SF,0,,0,2,2,,0,3.0,BUY
+Duolingo,DUOL,0,,1,5,3,,0,1.6666666666666700,BUY
+Voya Financial,VOYA,0,,2,3,6,,0,2.2,BUY
+Light &amp; Wonder,LNW,0,,1,2,5,,0,3.0,BUY
+Berry Global,BERY,0,,0,2,6,,0,7.0,BUY
+BellRing Brands,BRBR,0,,0,3,10,,0,8.5,BUY
+Amkor Technology,AMKR,0,,0,0,5,,0,16.0,BUY
+Norwegian Cruise Line,NCLH,0,,0,0,2,,0,7.0,BUY
+Chewy,CHWY,2,,1,5,17,,0,3.0,BUY
+Endeavor Group,EDR,0,,4,0,5,,0,1.2307692307692300,BUY
+Acadia Healthcare,ACHC,0,,1,2,2,,0,1.5,BUY
+Gap Inc.,GPS,0,,3,0,4,,0,1.3,BUY
+Acuity Brands,AYI,0,,0,0,6,,0,19.0,BUY
+Oshkosh Corporation,OSK,0,,0,6,9,,0,4.857142857142860,BUY
+Globus Medical,GMED,0,,1,7,5,,0,2.090909090909090,BUY
+Phillips-Van Heusen,PVH,0,,0,0,3,,0,10.0,BUY
+HealthSouth,EHC,0,,2,0,8,,0,3.5714285714285700,BUY
+Dentsply Sirona,XRAY,0,,0,0,3,,0,10.0,BUY
+Ingredion,INGR,0,,0,3,3,,0,3.25,BUY
+Altair Engineering,ALTR,1,,2,2,5,,0,1.5,BUY
+MKS Instruments,MKSI,0,,0,1,5,,0,8.5,BUY
+Generac Power Systems,GNRC,2,,1,7,14,,0,2.5,BUY
+KBR,KBR,1,,2,0,6,,0,1.9,BUY
+Invesco,IVZ,1,,2,9,3,,5,1.7894736842105300,BUY
+Axalta,AXTA,0,,4,22,27,,0,2.9714285714285700,BUY
+Masimo,MASI,1,,2,3,4,,5,2.090909090909090,BUY
+Universal Forest Products,UFPI,0,,2,2,2,,0,1.0,SELL
+Confluent,CFLT,0,,2,0,4,,0,1.8571428571428600,BUY
+Crane Co.,CR,0,,0,0,2,,0,7.0,BUY
+Southwestern Energy,SWN,0,,2,11,4,,0,1.3333333333333300,BUY
+Ionis Pharmaceuticals,IONS,0,,2,4,7,,1,2.6363636363636400,BUY
+Applied Industrial Technologies,AIT,0,,0,3,5,,0,4.75,BUY
+DoubleVerify,DV,0,,0,0,4,,0,13.0,BUY
+First Industrial Realty Trust,FR,0,,3,5,11,,0,2.6,BUY
+Klaviyo,KVYO,0,,2,4,10,,0,3.1818181818181800,BUY
+SiteOne Landscape Supply,SITE,0,,0,0,4,,0,13.0,BUY
+Landstar System,LSTR,0,,0,0,1,,0,4.0,BUY
+NOV,NOV,0,,2,5,8,,0,2.5,BUY
+FTI Consulting,FCN,1,,2,3,4,,0,1.2307692307692300,BUY
+Credit Acceptance,CACC,1,,1,2,4,,5,3.3333333333333300,BUY
+Range Resources,RRC,0,,3,10,8,,0,1.75,BUY
+Hasbro,HAS,1,,2,3,33,,0,7.923076923076920,BUY
+Ryman Hospitality Properties,RHP,0,,0,0,6,,0,19.0,BUY
+Mohawk Industries,MHK,0,,2,3,3,,0,1.3,BUY
+Brixmor Property Group,BRX,0,,0,0,1,,0,4.0,BUY
+H&amp;R Block,HRB,0,,1,0,1,,0,1.0,SELL
+Exelixis,EXEL,0,,1,2,13,,0,7.0,BUY
+Watts Water Technologies,WTS,0,,0,7,8,,0,4.0,BUY
+MSA Safety,MSA,1,,2,1,2,,5,2.090909090909090,BUY
+Levi Strauss,LEVI,0,,2,0,6,,0,2.7142857142857100,BUY
+Intra-Cellular Therapies,ITCI,0,,0,0,2,,0,7.0,BUY
+Darling Ingredients,DAR,0,,0,0,5,,0,16.0,BUY
+SharkNinja,SN,0,,0,2,4,,0,5.0,BUY
+The Ensign Group,ENSG,0,,0,1,4,,0,7.0,BUY
+SAIC,SAIC,0,,1,4,1,,0,1.0,SELL
+FMC,FMC,0,,7,12,42,,0,4.088235294117650,BUY
+Mattel,MAT,2,,2,4,4,,0,1.2307692307692300,BUY
+HealthEquity,HQY,0,,0,0,11,,0,34.0,BUY
+SPS Commerce,SPSC,0,,0,4,18,,0,11.8,BUY
+Commerce Bancshares,CBSH,0,,0,5,0,,0,1.0,SELL
+VF Corporation,VFC,0,,1,0,1,,0,1.0,SELL
+OGE Energy,OGE,0,,0,22,3,,0,1.391304347826090,BUY
+Wyndham Hotels &amp; Resorts,WH,0,,0,0,7,,0,22.0,BUY
+Cullen/Frost Bankers,CFR,0,,1,0,3,,0,2.5,BUY
+Inspire Medical Systems,INSP,0,,0,0,11,,0,34.0,BUY
+New Fortress Energy,NFE,2,,0,8,20,,0,3.5,BUY
+Antero Resources,AR,0,,2,7,5,,0,1.6428571428571400,BUY
+CCC Intelligent Solutions,CCCS,0,,0,0,3,,0,10.0,BUY
+Evercore,EVR,1,,0,0,0,,0,0.25,SELL
+Comerica,CMA,0,,2,7,9,,0,2.5,BUY
+GXO Logistics,GXO,0,,1,10,54,,0,12.357142857142900,BUY
+Fluor Corporation,FLR,0,,0,0,3,,0,10.0,BUY
+Matador Resources,MTDR,0,,0,1,27,,0,41.5,BUY
+Pilgrim's Pride,PPC,0,,0,1,2,,0,4.0,BUY
+Starwood Property Trust,STWD,1,,2,3,4,,0,1.2307692307692300,BUY
+Chord Energy,CHRD,0,,1,1,7,,0,4.6,BUY
+Post Holdings,POST,1,,2,3,4,,0,1.2307692307692300,BUY
+Weatherford International,WFRD,2,,0,4,21,,0,4.15,BUY
+Summit Materials,SUM,1,,2,3,4,,5,2.3846153846153800,BUY
+Boyd Gaming,BYD,0,,7,6,34,,0,3.892857142857140,BUY
+Freshworks,FRSH,0,,0,0,10,,0,31.0,BUY
+Civitas Resources,CIVI,1,,2,3,5,,0,1.4615384615384600,BUY
+PBF Energy,PBF,0,,0,0,5,,0,16.0,BUY
+Western Alliance Bancorporation,WAL,1,,2,3,4,,5,2.3846153846153800,BUY
+RLI Corp.,RLI,0,,0,0,1,,0,4.0,BUY
+Qualys,QLYS,0,,3,4,4,,0,1.2142857142857100,BUY
+New Relic,NEWR,0,,0,12,1,,0,1.2307692307692300,BUY
+Thor Industries,THO,0,,0,0,4,,0,13.0,BUY
+Pinnacle Financial Partners,PNFP,0,,0,0,2,,0,7.0,BUY
+AutoNation,AN,0,,1,2,3,,0,2.0,BUY
+First American,FAF,0,,0,0,4,,0,13.0,BUY
+Planet Fitness,PLNT,0,,1,5,9,,0,3.6666666666666700,BUY
+Shift4 Payments,FOUR,1,,2,3,5,,0,1.4615384615384600,BUY
+Cognex,CGNX,0,,2,0,4,,0,1.8571428571428600,BUY
+Smartsheet,SMAR,0,,0,0,4,,0,13.0,BUY
+ADT,ADT,0,,0,0,2,,0,7.0,BUY
+Olin,OLN,1,,2,7,5,,0,1.3529411764705900,BUY
+Insight Enterprises,NSIT,0,,0,2,1,,0,2.0,BUY
+Avis Budget Group,CAR,0,,1,0,3,,0,2.5,BUY
+South State Corp,SSB,0,,0,0,5,,0,16.0,BUY
+Choice Hotels International,CHH,0,,0,0,2,,0,7.0,BUY
+Banco Popular,BPOP,1,,1,2,4,,0,1.6666666666666700,BUY
+Healthcare Realty,HR,0,,0,6,3,,0,2.2857142857142900,BUY
+Rambus,RMBS,0,,1,0,4,,0,3.25,BUY
+Crocs,CROX,2,,2,4,11,,0,2.0384615384615400,BUY
+Selective Insurance,SIGI,0,,1,13,5,,0,1.7058823529411800,BUY
+Whirlpool,WHR,1,,3,0,2,,0,0.5384615384615380,SELL
+Arrow Electronics,ARW,0,,1,3,1,,0,1.0,SELL
+Hamilton Lane,HLNE,0,,0,5,1,,0,1.5,BUY
+Frontier Communications,FYBR,0,,1,2,5,,1,3.5,BUY
+Littelfuse,LFUS,0,,0,1,1,,0,2.5,BUY
+Commercial Metals Company,CMC,0,,0,0,5,,0,16.0,BUY
+BridgeBio Pharma,BBIO,0,,0,0,4,,0,13.0,BUY
+Aaon,AAON,0,,0,0,1,,0,4.0,BUY
+Nexstar Media Group,NXST,0,,0,0,8,,0,25.0,BUY
+TriNet,TNET,0,,1,3,4,,0,2.2857142857142900,BUY
+Reynolds Consumer,REYN,0,,4,0,6,,0,1.4615384615384600,BUY
+Murphy Oil,MUR,1,,2,3,4,,5,2.3846153846153800,BUY
+Wayfair,W,1,,2,3,4,,0,1.2307692307692300,BUY
+Hexcel,HXL,0,,0,8,6,,0,3.0,BUY
+Brunswick Corporation,BC,0,,0,0,4,,0,13.0,BUY
+Prosperity Bancshares,PB,0,,0,0,2,,0,7.0,BUY
+Antero Midstream,AM,0,,1,0,0,,0,0.25,SELL
+Zions Bancorporation,ZION,0,,2,14,3,,0,1.1428571428571400,BUY
+MACOM,MTSI,2,,1,4,7,,0,1.7826086956521700,BUY
+The AZEK Company,AZEK,0,,0,0,9,,0,28.0,BUY
+Bright Horizons,BFAM,0,,1,4,2,,0,1.375,BUY
+Timken Company,TKR,0,,1,0,3,,0,2.5,BUY
+Allegro MicroSystems,ALGM,0,,0,0,5,,0,16.0,BUY
+Concentrix,CNXC,0,,0,2,3,,0,4.0,BUY
+ChampionX,CHX,0,,0,0,5,,0,16.0,BUY
+OneMain Financial,OMF,0,,0,0,6,,0,19.0,BUY
+Novanta,NOVT,0,,0,0,1,,0,4.0,BUY
+Option Care Health,OPCH,0,,0,0,4,,0,13.0,BUY
+Wintrust Financial,WTFC,0,,0,0,11,,0,34.0,BUY
+Vontier,VNT,0,,4,0,10,,0,2.3846153846153800,BUY
+MSC Industrial Direct,MSM,0,,0,0,5,,0,16.0,BUY
+Taylor Morrison,TMHC,0,,0,0,6,,0,19.0,BUY
+NewMarket Corp,NEU,0,,0,0,1,,0,4.0,BUY
+Mueller Industries,MLI,1,,2,3,4,,0,1.2307692307692300,BUY
+Sonoco,SON,0,,0,0,5,,0,16.0,BUY
+Installed Building Products,IBP,0,,0,0,4,,0,13.0,BUY
+Meritage Homes,MTH,0,,0,4,5,,0,4.0,BUY
+Allison Transmission,ALSN,0,,5,0,3,,0,0.625,SELL
+Tenable,TENB,0,,0,0,7,,0,22.0,BUY
+Braze,BRZE,0,,0,2,14,,0,15.0,BUY
+Lancaster Colony Corporation,LANC,0,,0,0,6,,0,19.0,BUY
+Zurn Water Solutions,ZWS,0,,2,0,7,,0,3.142857142857140,BUY
+10x Genomics,TXG,0,,1,0,7,,0,5.5,BUY
+Five9,FIVN,0,,0,0,8,,0,25.0,BUY
+EnLink Midstream,ENLC,0,,0,0,6,,0,19.0,BUY
+MasTec,MTZ,0,,0,0,6,,0,19.0,BUY
+BOK Financial,BOKF,0,,0,0,1,,0,4.0,BUY
+Element Solutions,ESI,0,,1,0,3,,0,2.5,BUY
+ESAB,ESAB,1,,2,4,4,,0,1.2142857142857100,BUY
+Flowserve,FLS,0,,1,3,5,,0,2.7142857142857100,BUY
+Beacon Roofing Supply,BECN,0,,1,0,4,,0,3.25,BUY
+Boise Cascade,BCC,0,,1,2,1,,0,1.0,SELL
+Atkore,ATKR,1,,2,3,5,,0,1.4615384615384600,BUY
+Abercrombie &amp; Fitch,ANF,0,,5,21,17,,0,1.972972972972970,BUY
+MGIC Investment,MTG,0,,0,0,3,,0,10.0,BUY
+FirstCash,FCFS,0,,0,0,1,,0,4.0,BUY
+Varonis,VRNS,0,,2,8,9,,0,2.4,BUY
+Lyft,LYFT,1,,2,3,4,,5,2.3846153846153800,BUY
+Affiliated Managers Group,AMG,0,,1,1,3,,0,2.2,BUY
+Vornado Realty Trust,VNO,0,,5,5,1,,0,0.42857142857142900,SELL
+Synovus,SNV,0,,0,3,8,,1,7.75,BUY
+Sprouts Farmers Market,SFM,0,,1,5,1,,0,1.0,SELL
+Ryder,R,0,,1,0,2,,0,1.75,BUY
+Immunovant,IMVT,1,,2,3,14,,0,3.5384615384615400,BUY
+Doximity,DOCS,0,,2,7,2,,0,1.0,SELL
+Macy's,M,0,,0,0,1,,0,4.0,BUY
+Clearwater Analytics,CWAN,0,,1,2,8,,0,4.5,BUY
+Rithm Capital,RITM,0,,0,0,6,,0,19.0,BUY
+DT Midstream,DTM,0,,3,3,3,,0,1.0,SELL
+National Storage,NSA,1,,2,3,4,,0,1.2307692307692300,BUY
+EXL Service,EXLS,0,,0,0,6,,0,19.0,BUY
+Sunoco,SUN,0,,0,2,3,,0,4.0,BUY
+Global Business Travel Group,GBTG,0,,0,0,1,,0,4.0,BUY
+Casella Waste Systems,CWST,1,,2,3,3,,1,1.2307692307692300,BUY
+Leonardo DRS,DRS,0,,0,0,4,,0,13.0,BUY
+Polaris,PII,0,,0,10,2,,0,1.5454545454545500,BUY
+Sealed Air,SEE,0,,0,0,7,,0,22.0,BUY
+Chart Industries,GTLS,0,,1,0,8,,0,6.25,BUY
+Workiva,WK,0,,0,0,7,,0,22.0,BUY
+Kirby Corporation,KEX,0,,0,0,1,,0,4.0,BUY
+Rayonier,RYN,0,,0,3,2,,0,2.5,BUY
+UGI Corporation,UGI,0,,2,0,2,,0,1.0,SELL
+Allegheny Technologies,ATI,0,,0,0,5,,0,16.0,BUY
+Alight,ALIT,0,,0,0,9,,0,28.0,BUY
+Sensata Technologies,ST,0,,4,0,5,,0,1.2307692307692300,BUY
+Flowers Foods,FLO,0,,0,0,0,,0,1.0,SELL
+Alcoa,AA,1,,2,0,0,,0,0.1,SELL
+Dun &amp; Bradstreet,DNB,0,,0,3,5,,1,5.5,BUY
+Revolution Medicines,RVMD,0,,0,1,10,,0,16.0,BUY
+PowerSchool,PWSC,0,,2,0,5,,0,2.2857142857142900,BUY
+Maximus,MMS,0,,0,1,1,,0,2.5,BUY
+Valvoline,VVV,0,,0,4,4,,0,3.4,BUY
+Harley-Davidson,HOG,0,,0,0,5,,0,16.0,BUY
+SPX Corporation,SPXC,0,,0,0,5,,0,16.0,BUY
+Kite Realty,KRG,0,,3,6,9,,0,2.125,BUY
+Valmont Industries,VMI,0,,0,0,4,,0,13.0,BUY
+Apartment Income REIT,AIRC,0,,0,0,9,,0,28.0,BUY
+Federal Signal,FSS,0,,0,10,1,,0,1.2727272727272700,BUY
+Euronet Worldwide,EEFT,1,,0,1,6,,5,7.0,BUY
+Silgan Holdings,SLGN,0,,1,1,6,,0,4.0,BUY
+Aurora Innovation,AUR,0,,1,1,1,,0,1.0,SELL
+Bank OZK,OZK,0,,1,5,2,,0,1.3333333333333300,BUY
+Hanover Insurance Group,THG,0,,0,0,9,,0,28.0,BUY
+Air Lease Corporation,AL,0,,0,0,3,,0,10.0,BUY
+Columbia Sportswear,COLM,0,,2,8,2,,0,1.0,SELL
+Academy Sports,ASO,0,,0,0,5,,0,16.0,BUY
+Phillips Edison &amp; Company,PECO,0,,2,0,3,,0,1.4285714285714300,BUY
+Alpha Metallurgical Resources,AMR,0,,0,0,2,,0,7.0,BUY
+Louisiana-Pacific,LPX,0,,1,0,8,,0,6.25,BUY
+Dutch Bros,BROS,0,,0,16,22,,0,4.882352941176470,BUY
+IPG Photonics,IPGP,0,,1,0,7,,0,5.5,BUY
+Kyndryl,KD,0,,2,0,4,,0,1.8571428571428600,BUY
+United Bankshares,UBSI,0,,0,0,5,,0,16.0,BUY
+Restoration Hardware,RH,0,,2,8,4,,0,1.4,BUY
+MDC Holdings,MDC,0,,3,0,3,,0,1.0,SELL
+Interparfums,IPAR,0,,0,0,3,,0,10.0,BUY
+Home BancShares,HOMB,1,,0,4,7,,0,3.25,BUY
+Teradata,TDC,1,,1,2,6,,5,4.0,BUY
+Old National Bank,ONB,0,,0,0,6,,0,19.0,BUY
+Cadence Bancorp,CADE,0,,3,0,9,,0,2.8,BUY
+Halozyme Therapeutics,HALO,0,,0,0,7,,0,22.0,BUY
+QuidelOrtho,QDEL,0,,4,0,4,,0,1.0,SELL
+Blueprint Medicines,BPMC,0,,0,0,4,,0,13.0,BUY
+F.N.B. Corporation,FNB,0,,0,0,2,,0,7.0,BUY
+Ollie's Bargain Outlet,OLLI,0,,1,0,0,,0,0.25,SELL
+Western Union,WU,0,,4,0,0,,0,0.07692307692307690,SELL
+Alaska Airlines,ALK,2,,0,4,5,,0,1.75,BUY
+Denbury,DEN,0,,0,4,1,,0,1.6,BUY
+MSG Sports,MSGS,0,,0,0,0,,0,1.0,SELL
+Balchem,BCPC,0,,0,0,1,,0,4.0,BUY
+Merit Medical,MMSI,0,,0,3,30,,0,23.5,BUY
+Idacorp,IDA,0,,0,0,1,,0,4.0,BUY
+Ashland,ASH,0,,1,2,3,,0,2.0,BUY
+Lincoln National Corporation,LNC,0,,0,0,0,,0,1.0,SELL
+Glaukos,GKOS,0,,1,2,8,,0,4.5,BUY
+IAC/InterActiveCorp,IAC,0,,0,0,6,,0,19.0,BUY
+Chemours,CC,0,,1,6,2,,0,1.3,BUY
+ASGN,ASGN,0,,0,0,2,,0,7.0,BUY
+PennyMac,PFSI,1,,2,3,4,,0,1.2307692307692300,BUY
+Hilton Grand Vacations,HGV,0,,0,1,5,,0,8.5,BUY
+KB Home,KBH,0,,1,6,5,,0,2.2,BUY
+Stericycle,SRCL,0,,0,0,4,,0,13.0,BUY
+Syneos Health,SYNH,0,,2,0,4,,0,1.8571428571428600,BUY
+Armstrong World Industries,AWI,0,,0,0,1,,0,4.0,BUY
+Franklin Electric,FELE,0,,0,5,1,,0,1.5,BUY
+Axsome Therapeutics,AXSM,0,,1,0,4,,0,3.25,BUY
+Enact Holdings,ACT,1,,2,3,4,,0,1.2307692307692300,BUY
+Hostess Brands,TWNK,0,,0,0,3,,0,10.0,BUY
+HashiCorp,HCP,1,,2,3,4,,0,1.2307692307692300,BUY
+GATX,GATX,0,,4,0,11,,0,2.6153846153846200,BUY
+Equitrans Midstream,ETRN,0,,2,0,2,,0,1.0,SELL
+American Equity Investment Life Holding,AEL,1,,0,19,11,,5,2.9565217391304300,BUY
+First Financial Bankshares,FFIN,0,,0,0,0,,0,1.0,SELL
+Patterson-UTI Energy,PTEN,0,,0,4,7,,1,5.8,BUY
+Skyline Champion,SKY,1,,2,3,4,,5,2.3846153846153800,BUY
+R1 RCM,RCM,0,,0,0,6,,0,19.0,BUY
+Radian Group,RDN,0,,4,0,8,,0,1.9230769230769200,BUY
+Sotera Health,SHC,0,,0,0,1,,0,4.0,BUY
+Boston Beer Company,SAM,1,,2,3,4,,5,2.3846153846153800,BUY
+National Beverage,FIZZ,0,,0,0,2,,0,7.0,BUY
+Organon,OGN,0,,0,0,4,,0,13.0,BUY
+Mr. Cooper Group,COOP,0,,0,0,8,,0,25.0,BUY
+Asbury Automotive Group,ABG,0,,0,0,1,,0,4.0,BUY
+Schneider,SNDR,0,,0,0,7,,0,22.0,BUY
+GameStop,GME,0,,1,0,3,,0,2.5,BUY
+Iridium Communications,IRDM,0,,0,0,4,,1,16.0,BUY
+National Fuel Gas,NFG,0,,0,0,6,,0,19.0,BUY
+Blackbaud,BLKB,1,,2,3,4,,0,1.2307692307692300,BUY
+Terex,TEX,0,,0,0,4,,0,13.0,BUY
+Freshpet,FRPT,0,,0,0,6,,0,19.0,BUY
+SM Energy,SM,0,,0,0,4,,0,13.0,BUY
+Axcelis Technologies,ACLS,0,,0,0,3,,0,10.0,BUY
+Insperity,NSP,0,,0,0,6,,0,19.0,BUY
+Envista,NVST,0,,1,4,3,,0,1.75,BUY
+Squarespace,SQSP,0,,0,6,9,,0,4.857142857142860,BUY
+Curaleaf,CURLF,0,,2,0,7,,0,3.142857142857140,BUY
+Sallie Mae,SLM,0,,0,3,10,,0,8.5,BUY
+Southwest Gas,SWX,0,,2,0,0,,0,0.14285714285714300,SELL
+Herc Holdings,HRI,0,,1,2,4,,0,2.5,BUY
+Magnolia Oil &amp; Gas,MGY,0,,0,0,1,,0,4.0,BUY
+Cabot Corporation,CBT,0,,2,0,3,,0,1.4285714285714300,BUY
+Cirrus Logic,CRUS,2,,2,4,18,,0,2.8461538461538500,BUY
+Huntsman Corporation,HUN,0,,4,0,5,,0,1.2307692307692300,BUY
+Power Integrations,POWI,0,,0,6,14,,0,7.0,BUY
+Acushnet Holdings,GOLF,0,,0,0,8,,0,25.0,BUY
+Valley Bank,VLY,0,,4,0,1,,0,0.3076923076923080,SELL
+Fannie Mae,FNMAL,58,,2,1,2,,0,0.04395604395604400,SELL
+ACADIA Pharmaceuticals,ACAD,0,,0,0,3,,0,10.0,BUY
+Glacier Bancorp,GBCI,0,,0,0,5,,0,16.0,BUY
+Badger Meter,BMI,0,,1,3,1,,0,1.0,SELL
+Mirati Therapeutics,MRTX,0,,0,11,3,,0,1.75,BUY
+H.B. Fuller,FUL,0,,1,2,1,,0,1.0,SELL
+Pegasystems,PEGA,0,,1,6,5,,0,2.2,BUY
+American Eagle Outfitters,AEO,0,,0,0,0,,0,1.0,SELL
+Insmed,INSM,0,,0,0,9,,0,28.0,BUY
+Arrowhead Pharmaceuticals,ARWR,0,,0,0,1,,0,4.0,BUY
+Commvault,CVLT,0,,0,3,2,,0,2.5,BUY
+Surgery Partners,SGRY,1,,2,3,5,,0,1.4615384615384600,BUY
+Synaptics,SYNA,0,,2,0,6,,0,2.7142857142857100,BUY
+Avnet,AVT,0,,3,0,1,,0,0.4,SELL
+Portland General Electric,POR,0,,0,4,5,,0,4.0,BUY
+New Jersey Resources,NJR,0,,0,0,0,,0,1.0,SELL
+CorVel Corporation,CRVL,0,,2,0,2,,0,1.0,SELL
+Joby Aviation,JOBY,1,,2,3,4,,0,1.2307692307692300,BUY
+MDU Resources,MDU,0,,1,0,1,,0,1.0,SELL
+Matson,MATX,0,,0,0,1,,0,4.0,BUY
+Asana,ASAN,0,,13,32,23,,0,1.4166666666666700,BUY
+Lumentum,LITE,0,,2,4,7,,0,2.3636363636363600,BUY
+Advance Auto Parts,AAP,0,,3,60,10,,0,1.3,BUY
+Jackson Financial,JXN,1,,2,3,4,,0,1.2307692307692300,BUY
+Arcosa,ACA,1,,2,3,4,,0,1.2307692307692300,BUY
+Ormat Technologies,ORA,0,,0,3,4,,0,4.0,BUY
+EnerSys,ENS,0,,0,1,2,,0,4.0,BUY
+Goodyear,GT,0,,3,2,3,,0,1.0,SELL
+Wendy’s Company,WEN,0,,0,0,5,,0,16.0,BUY
+Otter Tail,OTTR,0,,1,1,0,,0,0.4,SELL
+Exponent,EXPO,0,,0,0,4,,0,13.0,BUY
+Advanced Energy,AEIS,0,,0,6,4,,0,2.7142857142857100,BUY
+Kilroy Realty,KRC,0,,0,0,11,,0,34.0,BUY
+Haemonetics,HAE,1,,1,2,2,,0,1.0,SELL
+DXC Technology,DXC,0,,3,5,16,,0,3.6,BUY
+EngageSmart,ESMT,1,,2,3,4,,0,1.2307692307692300,BUY
+Howard Hughes Holdings,HHH,0,,0,0,3,,0,10.0,BUY
+Columbia Banking System,COLB,0,,0,0,5,,0,16.0,BUY
+UMB Financial,UMBF,0,,0,2,2,,1,4.0,BUY
+Grand Canyon Education,LOPE,0,,0,0,5,,0,16.0,BUY
+Vertex,VERX,0,,1,2,6,,0,3.5,BUY
+Progyny,PGNY,0,,0,0,8,,0,25.0,BUY
+NCR Corporation,NCR,0,,5,0,9,,0,1.75,BUY
+Box,BOX,0,,3,0,7,,0,2.2,BUY
+Helmerich &amp; Payne,HP,0,,2,0,1,,0,0.5714285714285710,SELL
+Amicus Therapeutics,FOLD,0,,0,1,4,,0,7.0,BUY
+Simply Good Foods,SMPL,0,,0,2,6,,0,7.0,BUY
+Lantheus Holdings,LNTH,0,,0,1,6,,0,10.0,BUY
+Urban Outfitters,URBN,0,,1,29,24,,0,3.090909090909090,BUY
+PJT Partners,PJT,0,,3,3,15,,0,3.769230769230770,BUY
+AllianceBernstein,AB,1,,2,3,5,,5,2.6153846153846200,BUY
+YETI Holdings,YETI,0,,0,12,37,,0,9.538461538461540,BUY
+Silicon Labs,SLAB,0,,0,0,6,,0,19.0,BUY
+Ultragenyx,RARE,0,,0,0,8,,0,25.0,BUY
+Azenta,AZTA,1,,2,3,7,,0,1.9230769230769200,BUY
+Macerich,MAC,1,,2,3,4,,0,1.2307692307692300,BUY
+Group 1 Automotive,GPI,0,,0,0,3,,0,10.0,BUY
+U.S. Cellular,USM,0,,2,2,1,,0,0.6666666666666670,SELL
+Rush Enterprises,RUSHA,0,,0,0,1,,0,4.0,BUY
+StepStone Group,STEP,1,,2,3,4,,5,2.3846153846153800,BUY
+Kemper,KMPR,0,,1,10,13,,0,3.5714285714285700,BUY
+TFS Financial,TFSL,1,,2,3,4,,0,1.2307692307692300,BUY
+Jfrog,FROG,0,,0,2,8,,0,9.0,BUY
+BlackLine,BL,0,,3,0,1,,0,0.4,SELL
+Verra Mobility,VRRM,0,,0,9,5,,0,2.5,BUY
+Moelis &amp; Company,MC,0,,3,0,0,,0,0.1,SELL
+Cogent Communications,CCOI,0,,0,3,5,,0,4.75,BUY
+Brink's,BCO,2,,1,4,6,,0,1.6521739130434800,BUY
+iRhythm,IRTC,0,,1,6,34,,0,10.9,BUY
+ManpowerGroup,MAN,0,,2,6,2,,0,1.0,SELL
+Hancock Whitney,HWC,0,,0,6,3,,0,2.2857142857142900,BUY
+EchoStar,SATS,1,,2,2,4,,1,1.5,BUY
+Modine Manufacturing,MOD,0,,0,0,6,,0,19.0,BUY
+Instructure Holdings,INST,0,,0,0,4,,0,13.0,BUY
+WD-40 Company,WDFC,0,,0,0,1,,0,4.0,BUY
+BGC Group,BGC,0,,0,0,1,,0,4.0,BUY
+SpringWorks Therapeutics,SWTX,0,,0,0,3,,0,10.0,BUY
+PotlatchDeltic,PCH,0,,0,0,4,,0,13.0,BUY
+Encore Wire,WIRE,1,,2,3,1,,5,1.6923076923076900,BUY
+Integer Holdings,ITGR,0,,0,0,6,,0,19.0,BUY
+Paycor,PYCR,0,,0,9,3,,0,1.9,BUY
+Tidewater,TDW,0,,0,0,3,,1,13.0,BUY
+nCino,NCNO,0,,1,0,2,,0,1.75,BUY
+QuantumScape,QS,0,,4,3,1,,0,0.4375,SELL
+Gates Industrial Corp,GTES,0,,0,21,11,,0,2.5,BUY
+AeroVironment,AVAV,0,,0,1,6,,0,10.0,BUY
+Fluence Energy,FLNC,0,,0,0,3,,0,10.0,BUY
+Seaboard,SEB,0,,0,0,0,,0,1.0,SELL
+Axonics Modulation Tech,AXNX,0,,0,7,5,,0,2.875,BUY
+Kadant,KAI,1,,1,0,4,,0,1.8571428571428600,BUY
+Rapid7,RPD,1,,2,8,7,,5,2.5,BUY
+Alteryx,AYX,1,,2,3,4,,0,1.2307692307692300,BUY
+CVR Energy,CVI,0,,4,0,0,,0,0.07692307692307690,SELL
+CSW Industrials,CSWI,0,,2,0,4,,0,1.8571428571428600,BUY
+Quaker Houghton,KWR,0,,0,0,3,,0,10.0,BUY
+Independence Realty Trust,IRT,0,,1,3,16,,0,7.428571428571430,BUY
+Black Hills,BKH,0,,1,0,0,,0,0.25,SELL
+Sprinklr,CXM,0,,0,0,5,,0,16.0,BUY
+Evolent Health,EVH,0,,0,0,9,,0,28.0,BUY
+Peabody Energy,BTU,1,,2,3,4,,0,1.2307692307692300,BUY
+Under Armour,UA,0,,0,0,2,,0,7.0,BUY
+Select Medical Holdings,SEM,1,,2,3,4,,0,1.2307692307692300,BUY
+Newell Brands,NWL,0,,0,0,1,,0,4.0,BUY
+Dycom Industries,DY,1,,2,3,7,,0,1.9230769230769200,BUY
+M/I Homes,MHO,1,,2,3,4,,0,1.2307692307692300,BUY
+Allete,ALE,0,,3,14,2,,0,0.875,SELL
+Penn National Gaming,PENN,0,,2,0,5,,0,2.2857142857142900,BUY
+Cohen &amp; Steers,CNS,0,,1,0,1,,0,1.0,SELL
+Neogen,NEOG,1,,2,1,1,,0,0.45454545454545500,SELL
+GMS,GMS,1,,2,3,4,,0,1.2307692307692300,BUY
+Visteon,VC,0,,1,6,6,,0,2.5,BUY
+New York Community Bank,NYCB,0,,0,0,2,,0,7.0,BUY
+Tri Pointe Homes,TPH,0,,0,3,6,,0,5.5,BUY
+Credo Technology,CRDO,0,,2,0,7,,0,3.142857142857140,BUY
+Kontoor Brands,KTB,0,,0,1,6,,0,10.0,BUY
+Nelnet,NNI,0,,0,0,0,,0,1.0,SELL
+Avient,AVNT,1,,2,2,3,,0,1.0,SELL
+Remitly,RELY,0,,1,2,6,,0,3.5,BUY
+Brighthouse Financial,BHF,0,,2,6,0,,0,0.5384615384615380,SELL
+Cousins Properties,CUZ,0,,2,4,15,,0,4.545454545454550,BUY
+Wolfspeed,WOLF,0,,2,0,6,,0,2.7142857142857100,BUY
+Itron,ITRI,0,,0,0,4,,0,13.0,BUY
+Green Thumb Industries,GTII.CN,0,,1,1,3,,0,2.2,BUY
+Sanmina,SANM,0,,1,0,0,,0,0.25,SELL
+ArcBest,ARCB,0,,1,3,6,,0,3.142857142857140,BUY
+ONE Gas,OGS,0,,1,0,2,,0,1.75,BUY
+Teladoc Health,TDOC,0,,0,0,2,,0,7.0,BUY
+Liberty Energy,LBRT,0,,0,0,6,,0,19.0,BUY
+ServisFirst Bancshares,SFBS,0,,0,0,0,,0,1.0,SELL
+Spirit AeroSystems,SPR,0,,1,9,9,,0,2.8461538461538500,BUY
+EnPro Industries,NPO,0,,0,0,8,,0,25.0,BUY
+Ameris Bancorp,ABCB,0,,0,1,4,,0,7.0,BUY
+Sprout Social,SPT,0,,0,0,4,,0,13.0,BUY
+Inari Medical,NARI,0,,0,1,5,,0,8.5,BUY
+Enovis,ENOV,0,,3,0,13,,0,4.0,BUY
+CBIZ,CBZ,0,,0,0,0,,0,1.0,SELL
+International Bancshares Corp,IBOC,0,,0,0,0,,0,1.0,SELL
+Graham Holdings,GHC,0,,0,0,0,,0,1.0,SELL
+California Resources Corporation,CRC,0,,0,0,5,,0,16.0,BUY
+St. Joe Company,JOE,0,,1,0,1,,0,1.0,SELL
+UniFirst,UNF,0,,3,0,2,,0,0.7,SELL
+Red Rock Resorts,RRR,0,,0,0,5,,0,16.0,BUY
+Integra LifeSciences,IART,0,,3,2,4,,0,1.25,BUY
+Krystal Biotech,KRYS,0,,0,0,8,,0,25.0,BUY
+United Community Bank,UCBI,1,,2,4,2,,5,1.8571428571428600,BUY
+John Bean Technologies,JBT,0,,1,0,4,,0,3.25,BUY
+Spire Energy,SR,0,,2,0,0,,0,0.14285714285714300,SELL
+Shake Shack,SHAK,0,,0,0,5,,0,16.0,BUY
+ACI Worldwide,ACIW,0,,0,0,7,,0,22.0,BUY
+DigitalBridge Group,DBRG,0,,0,0,7,,1,25.0,BUY
+McGrath RentCorp,MGRC,0,,0,0,4,,0,13.0,BUY
+Hillenbrand,HI,0,,0,0,4,,0,13.0,BUY
+Steve Madden,SHOO,0,,0,5,2,,0,2.0,BUY
+Prestige Consumer Healthcare,PBH,0,,0,0,2,,0,7.0,BUY
+Belden,BDC,2,,2,1,5,,0,1.391304347826090,BUY
+Savers Value Village,SVV,1,,2,3,4,,0,1.2307692307692300,BUY
+Warrior Met Coal,HCC,0,,0,0,1,,0,4.0,BUY
+Ziff Davis,ZD,0,,0,2,2,,0,3.0,BUY
+ScottsMiracle-Gro,SMG,0,,0,0,8,,0,25.0,BUY
+SeaWorld Entertainment,SEAS,0,,0,4,8,,0,5.8,BUY
+RingCentral,RNG,1,,2,3,4,,0,1.2307692307692300,BUY
+Alarm.com,ALRM,1,,2,2,3,,1,1.25,BUY
+IDEAYA Biosciences,IDYA,0,,0,0,11,,0,34.0,BUY
+Korn Ferry,KFY,0,,0,1,3,,0,5.5,BUY
+PNM Resources,PNM,0,,0,0,1,,0,4.0,BUY
+Walker &amp; Dunlop,WD,0,,0,0,3,,0,10.0,BUY
+CNX Resources,CNX,0,,3,0,3,,0,1.0,SELL
+Leggett &amp; Platt,LEG,0,,1,2,0,,0,0.5,SELL
+Dish Network,DISH,1,,2,8,2,,1,1.0,SELL
+Diodes Incorporated,DIOD,0,,3,0,6,,0,1.9,BUY
+Intapp,INTA,0,,1,0,11,,0,8.5,BUY
+Arch Resources,ARCH,0,,0,0,6,,0,19.0,BUY
+Amedisys,AMED,0,,0,0,5,,0,16.0,BUY
+Griffon Corporation,GFF,0,,0,0,4,,0,13.0,BUY
+Globalstar,GSAT,2,,1,4,7,,0,1.7826086956521700,BUY
+C3 AI,AI,0,,11,20,18,,0,1.3888888888888900,BUY
+Sunrun,RUN,2,,1,4,12,,0,2.4347826086956500,BUY
+Marqeta,MQ,0,,1,7,12,,0,4.0,BUY
+Tegna,TGNA,1,,2,3,3,,0,1.0,SELL
+Federated Hermes,FHI,0,,0,3,3,,0,3.25,BUY
+Nordstrom,JWN,0,,4,6,2,,0,0.6842105263157900,SELL
+Oscar Health,OSCR,0,,2,9,11,,0,2.6875,BUY
+Yelp,YELP,1,,2,3,1,,0,0.5384615384615380,SELL
+Associated Banc-Corp,ASB,0,,0,12,6,,0,2.3846153846153800,BUY
+TripAdvisor,TRIP,0,,3,7,6,,0,1.5294117647058800,BUY
+FormFactor,FORM,1,,2,3,4,,5,2.3846153846153800,BUY
+CNO Financial Group,CNO,1,,1,4,1,,0,0.7272727272727270,SELL
+DigitalOcean,DOCN,0,,1,4,6,,0,2.875,BUY
+Carpenter Technology,CRS,0,,0,0,2,,0,7.0,BUY
+Goosehead Insurance,GSHD,0,,0,0,9,,0,28.0,BUY
+Vishay Intertechnology,VSH,0,,0,0,0,,0,1.0,SELL
+CLEAR Secure,YOU,0,,4,0,3,,0,0.7692307692307690,SELL
+Marriott Vacations Worldwide,VAC,0,,0,0,3,,0,10.0,BUY
+Brady,BRC,0,,0,0,1,,0,4.0,BUY
+Livent,LTHM,0,,3,16,10,,0,1.8076923076923100,BUY
+Crestwood Equity Partners,CEQP,0,,0,0,0,,0,1.0,SELL
+Physicians Realty Trust,DOC,0,,1,0,0,,0,0.25,SELL
+Virtu Financial,VIRT,1,,0,0,2,,0,1.75,BUY
+Travel + Leisure,TNL,0,,2,1,3,,0,1.375,BUY
+MP Materials,MP,0,,0,2,15,,0,16.0,BUY
+Greif,GEF,0,,0,1,2,,0,4.0,BUY
+Kohl's,KSS,0,,0,0,1,,0,4.0,BUY
+NorthWestern Corporation,NWE,0,,3,0,0,,0,0.1,SELL
+Axos Financial,AX,0,,0,0,3,,0,10.0,BUY
+Artisan Partners,APAM,0,,1,3,1,,0,1.0,SELL
+Cavco Industries,CVCO,0,,0,0,4,,0,13.0,BUY
+Innospec,IOSP,1,,2,3,4,,5,2.3846153846153800,BUY
+SITE Centers,SITC,1,,2,3,4,,5,2.3846153846153800,BUY
+TransMedics Group,TMDX,0,,0,1,7,,0,11.5,BUY
+Envestnet,ENV,0,,0,1,4,,0,7.0,BUY
+Dream Finders Homes,DFH,0,,2,6,0,,0,0.5384615384615380,SELL
+AMN Healthcare Services,AMN,0,,0,5,4,,0,3.0,BUY
+Worthington Industries,WOR,0,,1,3,0,,0,0.5714285714285710,SELL
+Corporate Office Properties Trust,OFC,0,,0,0,0,,0,1.0,SELL
+Tanger Factory Outlet Centers,SKT,0,,1,7,4,,0,1.8181818181818200,BUY
+Impinj,PI,0,,4,0,9,,0,2.1538461538461500,BUY
+Cathay General Bancorp,CATY,0,,1,6,3,,0,1.6,BUY
+J&amp;J Snack Foods,JJSF,0,,0,0,3,,0,10.0,BUY
+Hub Group,HUBG,1,,2,5,7,,0,1.8,BUY
+Fastly,FSLY,0,,12,16,4,,0,0.5471698113207550,SELL
+BancFirst,BANF,1,,2,3,4,,0,1.2307692307692300,BUY
+Carter's,CRI,0,,1,2,0,,0,0.5,SELL
+Cable One,CABO,0,,1,0,3,,0,2.5,BUY
+NuStar Energy,NS,0,,2,0,3,,0,1.4285714285714300,BUY
+ViaSat,VSAT,0,,0,0,2,,0,7.0,BUY
+Albany International,AIN,0,,0,0,5,,0,16.0,BUY
+Upstart,UPST,0,,5,4,2,,0,0.55,SELL
+Texas Capital Bancshares,TCBI,0,,3,0,1,,0,0.4,SELL
+American States Water,AWR,0,,8,4,0,,0,0.1724137931034480,SELL
+LCI Industries,LCII,0,,5,0,4,,0,0.8125,SELL
+Cactus Inc,WHD,0,,1,14,9,,0,2.3333333333333300,BUY
+Genworth Financial,GNW,0,,1,0,3,,0,2.5,BUY
+Century Communities,CCS,0,,0,1,1,,0,2.5,BUY
+ImmunityBio,IBRX,0,,0,0,7,,0,22.0,BUY
+CONSOL Energy,CEIX,0,,0,0,1,,0,4.0,BUY
+Mister Car Wash,MCW,0,,1,1,4,,0,2.8,BUY
+LGI Homes,LGIH,0,,9,6,6,,0,0.7352941176470590,SELL
+SL Green Realty,SLG,1,,4,7,2,,5,1.2608695652173900,BUY
+Piper Sandler,PIPR,0,,0,0,1,,0,4.0,BUY
+Cal-Maine Foods,CALM,0,,3,0,6,,0,1.9,BUY
+Hertz,HTZ,2,,1,6,2,,0,1.12,BUY
+Hagerty,HGTY,0,,0,0,0,,0,1.0,SELL
+Coursera,COUR,1,,2,3,5,,0,1.4615384615384600,BUY
+Helen of Troy,HELE,0,,0,0,2,,0,7.0,BUY
+Patterson Companies,PDCO,0,,1,0,2,,0,1.75,BUY
+First Interstate BancSystem,FIBK,0,,0,0,2,,0,7.0,BUY
+Rhythm Pharmaceuticals,RYTM,0,,0,0,4,,0,13.0,BUY
+Ginkgo Bioworks,DNA,0,,1,0,7,,0,5.5,BUY
+Guardant Health,GH,0,,0,2,14,,0,15.0,BUY
+Plug Power,PLUG,0,,1,0,2,,0,1.75,BUY
+Fox Factory Holding,FOXF,0,,0,1,6,,0,10.0,BUY
+CarGurus,CARG,0,,1,3,7,,0,3.5714285714285700,BUY
+Certara,CERT,0,,0,0,1,,0,4.0,BUY
+Foot Locker,FL,0,,0,0,0,,0,1.0,SELL
+ESCO Technologies,ESE,0,,1,0,5,,0,4.0,BUY
+Flywire,FLYW,0,,4,1,13,,0,2.9285714285714300,BUY
+LiveRamp,RAMP,0,,1,0,11,,0,8.5,BUY
+ICF International,ICFI,0,,0,1,3,,0,5.5,BUY
+California Water Service,CWT,0,,2,0,1,,0,0.5714285714285710,SELL
+Premier,PINC,1,,2,3,4,,0,1.2307692307692300,BUY
+First Hawaiian Bank,FHB,0,,2,1,0,,0,0.25,SELL
+Empire State Realty Trust,ESRT,0,,2,0,0,,0,0.14285714285714300,SELL
+Evertec,EVTC,0,,4,2,7,,0,1.6,BUY
+Hayward,HAYW,0,,2,0,7,,0,3.142857142857140,BUY
+Kosmos Energy,KOS,0,,0,0,2,,0,7.0,BUY
+InterDigital,IDCC,2,,3,4,2,,0,0.896551724137931,SELL
+Arvinas,ARVN,0,,0,1,14,,0,22.0,BUY
+Rocket Pharmaceuticals,RCKT,0,,0,0,5,,0,16.0,BUY
+Plexus,PLXS,0,,0,0,2,,0,7.0,BUY
+Sensient Technologies,SXT,0,,0,0,4,,0,13.0,BUY
+Life Time Group,LTH,1,,2,3,2,,0,0.7692307692307690,SELL
+Alamo Group,ALG,0,,0,0,1,,0,4.0,BUY
+HASI (Hannon Armstrong),HASI,0,,0,2,7,,0,8.0,BUY
+Bumble,BMBL,2,,0,5,12,,0,2.7142857142857100,BUY
+Hercules Capital,HTGC,0,,0,0,4,,0,13.0,BUY
+Werner Enterprises,WERN,0,,4,25,21,,0,2.3421052631578900,BUY
+Pactiv Evergreen,PTVE,0,,0,0,4,,0,13.0,BUY
+Frontdoor,FTDR,1,,2,3,4,,5,2.3846153846153800,BUY
+Dorman Products,DORM,0,,0,4,6,,0,2.7142857142857100,BUY
+ABM Industries,ABM,0,,0,5,1,,0,1.5,BUY
+CONMED,CNMD,0,,0,1,5,,0,8.5,BUY
+Alliance Resource Partners,ARLP,0,,0,0,2,,0,7.0,BUY
+WSFS Financial,WSFS,0,,0,0,1,,0,4.0,BUY
+Gibraltar Industries,ROCK,0,,0,0,3,,0,10.0,BUY
+Stride (K12 Education),LRN,0,,0,9,18,,0,6.4,BUY
+Bloom Energy,BE,0,,0,0,5,,0,16.0,BUY
+RXO,RXO,0,,1,0,3,,0,2.5,BUY
+Crinetics Pharmaceuticals,CRNX,0,,0,0,7,,0,22.0,BUY
+RadNet,RDNT,0,,1,0,3,,0,2.5,BUY
+Douglas Emmett,DEI,0,,4,16,13,,0,1.9310344827586200,BUY
+Construction Partners,ROAD,0,,0,7,4,,0,2.5,BUY
+Amphastar Pharmaceuticals,AMPH,0,,0,3,5,,0,4.75,BUY
+Progress Software,PRGS,0,,1,0,7,,0,5.5,BUY
+Atlantic Union Bankshares,AUB,0,,0,0,0,,0,1.0,SELL
+Integral Ad Science,IAS,1,,2,3,5,,0,1.4615384615384600,BUY
+Shoals Technologies,SHLS,1,,2,3,4,,0,1.2307692307692300,BUY
+International Seaways,INSW,0,,0,0,3,,0,10.0,BUY
+NMI Holdings,NMIH,0,,1,0,7,,0,5.5,BUY
+Fulton Financial,FULT,0,,0,6,2,,0,1.8571428571428600,BUY
+MYR Group,MYRG,0,,0,0,2,,0,7.0,BUY
+Boot Barn Holdings,BOOT,0,,0,0,4,,0,13.0,BUY
+Materion,MTRN,0,,0,0,3,,0,10.0,BUY
+Verano Holdings,VRNOF,0,,0,0,0,,0,1.0,SELL
+Wheels Up,UP,0,,0,3,2,,0,2.5,BUY
+USA Compression Partners,USAC,0,,4,0,1,,0,0.3076923076923080,SELL
+Archrock,AROC,0,,3,0,6,,0,1.9,BUY
+Resideo Technologies,REZI,0,,0,0,0,,0,1.0,SELL
+Spectrum Brands,SPB,1,,2,2,3,,0,1.0,SELL
+GoodRx,GDRX,0,,1,9,4,,0,1.6923076923076900,BUY
+SkyWest,SKYW,0,,0,1,2,,0,4.0,BUY
+N-Able,NABL,0,,0,2,1,,0,2.0,BUY
+Topgolf Callaway Brands,MODG,0,,1,3,6,,0,3.142857142857140,BUY
+SiTime,SITM,0,,0,0,8,,0,25.0,BUY
+PROCEPT BioRobotics,PRCT,0,,0,0,6,,0,19.0,BUY
+Papa John's Pizza,PZZA,0,,1,0,2,,0,1.75,BUY
+Q2,QTWO,1,,2,2,37,,0,9.5,BUY
+Perficient,PRFT,0,,0,4,2,,0,2.2,BUY
+First Advantage,FA,0,,0,0,0,,0,1.0,SELL
+PGT Innovations,PGTI,0,,0,0,2,,0,7.0,BUY
+Indivior PLC,INDV,0,,1,0,2,,0,1.75,BUY
+Bank of Hawaii,BOH,0,,2,1,1,,0,0.625,SELL
+Arbor Realty Trust,ABR,0,,6,0,5,,0,0.8421052631578950,SELL
+Grocery Outlet,GO,0,,2,6,2,,0,1.0,SELL
+Newmark,NMRK,0,,0,0,0,,0,1.0,SELL
+Jamf,JAMF,0,,2,0,4,,0,1.8571428571428600,BUY
+TreeHouse Foods,THS,0,,0,4,1,,0,1.6,BUY
+Eastern Bankshares,EBC,0,,1,0,0,,0,0.25,SELL
+Appian,APPN,0,,7,8,6,,0,0.9,SELL
+Community Bank System,CBU,0,,3,1,4,,0,1.2727272727272700,BUY
+Highwoods Properties,HIW,0,,1,16,11,,0,2.5,BUY
+Pacific Premier Bancorp,PPBI,0,,0,0,1,,0,4.0,BUY
+Primo Water,PRMW,0,,0,1,3,,0,5.5,BUY
+PriceSmart,PSMT,0,,0,0,4,,0,13.0,BUY
+Agilon Health,AGL,0,,0,0,4,,0,13.0,BUY
+CVB Financial,CVBF,0,,0,0,1,,0,4.0,BUY
+Privia Health Group,PRVA,0,,0,0,7,,0,22.0,BUY
+Bloomin' Brands,BLMN,0,,0,8,3,,0,2.0,BUY
+Green Brick Partners,GRBK,0,,0,2,0,,0,1.0,SELL
+Alkami Technology,ALKT,0,,0,0,4,,0,13.0,BUY
+AvidXchange,AVDX,0,,0,0,5,,0,16.0,BUY
+Sterling Construction,STRL,0,,0,0,2,,0,7.0,BUY
+Strategic Education,STRA,0,,0,0,8,,0,25.0,BUY
+ICU Medical,ICUI,0,,0,0,5,,0,16.0,BUY
+Intellia Therapeutics,NTLA,0,,0,0,4,,0,13.0,BUY
+TG Therapeutics,TGTX,0,,1,0,2,,0,1.75,BUY
+Independent Bank Corp (Massachusetts),INDB,0,,2,0,2,,0,1.0,SELL
+Veritiv,VRTV,0,,1,0,12,,0,9.25,BUY
+Central Garden &amp; Pet,CENT,0,,0,0,1,,0,4.0,BUY
+Energizer Holdings,ENR,0,,2,0,2,,0,1.0,SELL
+Ironwood Pharmaceuticals,IRWD,0,,0,0,4,,0,13.0,BUY
+Xerox,XRX,0,,2,1,0,,0,0.25,SELL
+Victory Capital,VCTR,1,,1,1,4,,0,1.75,BUY
+AssetMark,AMK,1,,2,3,4,,5,2.3846153846153800,BUY
+Agilysys,AGYS,1,,2,3,8,,0,2.1538461538461500,BUY
+Gulfport Energy,GPOR,0,,0,2,7,,0,8.0,BUY
+Denali Therapeutics,DNLI,0,,0,0,6,,0,19.0,BUY
+Patrick Industries,PATK,0,,1,1,5,,0,3.4,BUY
+Corcept Therapeutics,CORT,0,,0,3,4,,0,4.0,BUY
+Cushman &amp; Wakefield,CWK,0,,0,0,5,,0,16.0,BUY
+Simmons First National,SFNC,1,,2,3,4,,5,2.3846153846153800,BUY
+Minerals Technologies,MTX,0,,0,1,3,,0,5.5,BUY
+Hecla Mining,HL,0,,2,1,9,,0,3.625,BUY
+Kratos Defense &amp; Security Solutions,KTOS,0,,0,0,3,,0,10.0,BUY
+Calix,CALX,0,,0,0,1,,0,4.0,BUY
+Par Pacific Holdings,PARR,0,,0,15,5,,0,1.9375,BUY
+Sovos Brands,SOVO,0,,0,0,7,,0,22.0,BUY
+Chesapeake Utilities,CPK,0,,1,0,4,,0,3.25,BUY
+O-I Glass,OI,0,,4,12,17,,0,2.56,BUY
+LifeStance Health Group,LFST,0,,0,0,2,,0,7.0,BUY
+Krispy Kreme,DNUT,0,,5,17,9,,0,1.3636363636363600,BUY
+Beam Therapeutics,BEAM,0,,0,0,2,,0,7.0,BUY
+The Bancorp,TBBK,0,,0,0,3,,0,10.0,BUY
+OSI Systems,OSIS,1,,2,3,6,,0,1.6923076923076900,BUY
+Banc of California,BANC,0,,1,0,2,,0,1.75,BUY
+Tronox,TROX,0,,4,4,2,,0,0.6470588235294120,SELL
+Riot Blockchain,RIOT,0,,0,2,8,,0,9.0,BUY
+Opendoor,OPEN,1,,2,9,2,,0,0.8421052631578950,SELL
+Rogers Corporation,ROG,0,,0,0,1,,0,4.0,BUY
+Mercury General,MCY,0,,0,0,1,,0,4.0,BUY
+PagerDuty,PD,0,,0,0,3,,0,10.0,BUY
+AAR,AIR,0,,0,0,9,,0,28.0,BUY
+LiveWire Group,LVWR,0,,0,0,0,,0,1.0,SELL
+Dave & Buster's,PLAY,0,,0,0,4,,0,13.0,BUY
+Six Flags,SIX,0,,3,0,9,,0,2.8,BUY
+Mueller Water Products,MWA,0,,0,4,2,,0,2.2,BUY
+Mirion Technologies,MIR,1,,2,3,4,,0,1.2307692307692300,BUY
+Janus International Group,JBI,0,,0,0,3,,0,10.0,BUY
+Twist Bioscience,TWST,0,,0,0,5,,0,16.0,BUY
+Telephone and Data Systems,TDS,0,,0,1,2,,0,4.0,BUY
+Urban Edge Properties,UE,0,,4,2,1,,0,0.4,SELL
+Driven Brands,DRVN,0,,0,4,7,,0,5.2,BUY
+Outfront Media,OUT,1,,2,0,1,,0,0.4,SELL
+Galaxy Digital Holdings,7LX.F,0,,0,0,1,,0,4.0,BUY
+Trinity Industries,TRN,0,,0,1,2,,0,4.0,BUY
+Trulieve Cannabis,TRUL.CN,0,,1,0,2,,0,1.75,BUY
+Callon Petroleum,CPE,0,,0,3,3,,0,3.25,BUY
+Ambarella,AMBA,0,,3,0,4,,0,1.3,BUY
+Comstock Resources,CRK,0,,4,13,10,,0,1.6923076923076900,BUY
+Four Corners Property Trust,FCPT,1,,0,2,8,,0,4.5,BUY
+Udemy,UDMY,1,,0,15,16,,0,3.3684210526315800,BUY
+ePlus,PLUS,0,,1,1,2,,0,1.6,BUY
+Cedar Fair,FUN,0,,0,0,6,,0,19.0,BUY
+Vericel,VCEL,0,,1,0,5,,0,4.0,BUY
+IonQ,IONQ,2,,3,4,14,,0,2.1379310344827600,BUY
+First Financial Bank,FFBC,0,,1,0,3,,0,2.5,BUY
+Zeta Global,ZETA,0,,0,0,11,,0,34.0,BUY
+Ardelyx,ARDX,0,,0,0,5,,1,19.0,BUY
+Park National Corp,PRK,0,,3,0,0,,0,0.1,SELL
+Seacoast Banking,SBCF,0,,0,0,4,,0,13.0,BUY
+Rocket Lab,RKLB,0,,0,2,6,,0,7.0,BUY
+Oceaneering International,OII,1,,2,3,4,,5,2.3846153846153800,BUY
+StoneX Group,SNEX,0,,0,0,2,,0,7.0,BUY
+Iovance Biotherapeutics,IOVA,0,,0,0,2,,0,7.0,BUY
+Bowlero,BOWL,0,,0,0,4,,0,13.0,BUY
+VIAVI Solutions,VIAV,1,,0,9,12,,5,4.6923076923076900,BUY
+Masonite,DOOR,0,,2,0,5,,0,2.2857142857142900,BUY
+Victoria's Secret &amp; Co,VSCO,0,,3,0,2,,0,0.7,SELL
+TowneBank,TOWN,1,,2,3,0,,0,0.3076923076923080,SELL
+SolarWinds,SWI,0,,3,3,2,,0,0.7692307692307690,SELL
+Celldex Therapeutics,CLDX,0,,0,1,3,,0,5.5,BUY
+Myriad Genetics,MYGN,0,,1,3,4,,0,2.2857142857142900,BUY
+Sonos,SONO,0,,2,0,6,,0,2.7142857142857100,BUY
+Recursion Pharmaceuticals,RXRX,0,,0,0,4,,0,13.0,BUY
+Array Technologies,ARRY,0,,2,0,7,,0,3.142857142857140,BUY
+Stepan Company,SCL,0,,0,0,1,,0,4.0,BUY
+Laureate Education,LAUR,0,,0,0,3,,0,10.0,BUY
+Kennametal,KMT,0,,2,3,0,,0,0.4,SELL
+Dana,DAN,1,,2,3,4,,0,1.2307692307692300,BUY
+Rover,ROVR,1,,2,5,2,,0,0.8,SELL
+Granite Construction,GVA,0,,3,0,0,,0,0.1,SELL
+Hilltop Holdings,HTH,0,,0,2,0,,0,1.0,SELL
+Kymera Therapeutics,KYMR,0,,0,0,1,,0,4.0,BUY
+Federal Agricultural Mortgage,AGM,0,,0,0,5,,0,16.0,BUY
+First Merchants Corporation,FRME,0,,0,0,3,,0,10.0,BUY
+H&amp;E Equipment Services,HEES,0,,0,0,1,,0,4.0,BUY
+Brinker International,EAT,0,,2,0,4,,0,1.8571428571428600,BUY
+Jetblue Airways,JBLU,0,,1,0,0,,0,0.25,SELL
+MillerKnoll,MLKN,0,,3,0,1,,0,0.4,SELL
+PTC Therapeutics,PTCT,0,,0,0,2,,0,7.0,BUY
+Winnebago Industries,WGO,0,,0,0,4,,0,13.0,BUY
+Hims &amp; Hers Health,HIMS,0,,0,0,1,,0,4.0,BUY
+LegalZoom,LZ,0,,1,0,5,,0,4.0,BUY
+Office Depot,ODP,2,,2,4,9,,0,1.8076923076923100,BUY
+Medical Properties Trust,MPW,0,,3,0,1,,0,0.4,SELL
+Expro Group,XPRO,1,,2,1,3,,0,1.0,SELL
+Verint Systems,VRNT,0,,0,2,3,,0,4.0,BUY
+Paymentus,PAY,0,,1,6,2,,0,1.3,BUY
+Talos Energy,TALO,0,,0,0,4,,0,13.0,BUY
+Huron Consulting,HURN,0,,2,0,7,,0,3.142857142857140,BUY
+Sylvamo,SLVM,1,,2,1,1,,5,1.8181818181818200,BUY
+Schrödinger,SDGR,0,,0,0,5,,0,16.0,BUY
+Primoris Services Corporation,PRIM,0,,0,1,1,,0,2.5,BUY
+BankUnited,BKU,0,,2,6,1,,0,0.7692307692307690,SELL
+Buckle,BKE,0,,1,0,0,,0,0.25,SELL
+HNI Corporation,HNI,0,,0,0,2,,0,7.0,BUY
+Upwork,UPWK,0,,0,0,2,,0,7.0,BUY
+eXp World Holdings,EXPI,0,,0,0,2,,0,7.0,BUY
+SJW Group,SJW,0,,2,0,1,,0,0.5714285714285710,SELL
+Adtalem Global Education,ATGE,0,,0,0,7,,0,22.0,BUY
+Edgewell Personal Care,EPC,0,,0,0,0,,0,1.0,SELL
+Veracyte,VCYT,0,,5,0,6,,0,1.1875,BUY
+John Wiley &amp; Sons,WLY,0,,0,0,1,,0,4.0,BUY
+Photronics,PLAB,1,,2,3,4,,0,1.2307692307692300,BUY
+Syndax Pharmaceuticals,SNDX,0,,0,0,2,,0,7.0,BUY
+Kinetik,KNTK,1,,2,3,4,,5,2.3846153846153800,BUY
+Acadia Realty Trust,AKR,0,,0,0,2,,0,7.0,BUY
+NeoGenomics,NEO,0,,0,0,8,,0,25.0,BUY
+EverCommerce,EVCM,0,,2,0,7,,0,3.142857142857140,BUY
+Navient,NAVI,0,,2,0,1,,0,0.5714285714285710,SELL
+Harmony Biosciences,HRMY,0,,2,0,2,,0,1.0,SELL
+Morphic Therapeutic,MORF,0,,0,0,6,,0,19.0,BUY
+Independent Bank Group,IBTX,1,,0,1,4,,0,2.8,BUY
+Inhibrx,INBX,2,,1,4,9,,0,2.0434782608695700,BUY
+Mercury Systems,MRCY,0,,3,3,2,,0,0.7692307692307690,SELL
+MGP Ingredients,MGPI,0,,0,0,1,,0,4.0,BUY
+Veeco,VECO,0,,0,0,4,,0,13.0,BUY
+Atmus Filtration Technologies,ATMU,0,,0,0,4,,0,13.0,BUY
+Kodiak Gas Services,KGS,0,,0,0,3,,0,10.0,BUY
+Donnelley Financial Solutions,DFIN,0,,0,0,4,,0,13.0,BUY
+Tennant Company,TNC,0,,0,0,2,,0,7.0,BUY
+WaFd Bank,WAFD,0,,0,0,2,,0,7.0,BUY
+Standex,SXI,1,,2,0,4,,0,1.3,BUY
+Upbound Group,UPBD,1,,0,4,8,,0,3.625,BUY
+UCT (Ultra Clean Holdings),UCTT,0,,0,0,3,,0,10.0,BUY
+Keros Therapeutics,KROS,0,,0,0,6,,0,19.0,BUY
+Getty Images,GETY,0,,0,4,4,,0,3.4,BUY
+Pacific Biosciences,PACB,0,,0,0,4,,0,13.0,BUY
+Cinemark Theatres,CNK,0,,6,10,22,,0,2.6551724137931000,BUY
+Payoneer,PAYO,1,,2,3,4,,0,1.2307692307692300,BUY
+Sonic Automotive,SAH,1,,2,0,1,,0,0.4,SELL
+National Western Life,NWLI,0,,0,0,0,,0,1.0,SELL
+Delek US,DK,0,,19,9,26,,0,1.3134328358209000,BUY
+The Cheesecake Factory,CAKE,0,,18,27,14,,0,0.8536585365853660,SELL
+IES Holdings,IESC,0,,0,0,0,,0,1.0,SELL
+Stagwell,STGW,1,,2,3,6,,5,2.8461538461538500,BUY
+Cracker Barrel,CBRL,0,,1,0,1,,0,1.0,SELL
+Atlas Energy Solutions,AESI,0,,0,0,9,,1,31.0,BUY
+Barnes Group,B,0,,0,0,4,,0,13.0,BUY
+The Andersons,ANDE,0,,0,0,5,,0,16.0,BUY
+Renasant Corp,RNST,0,,0,0,2,,0,7.0,BUY
+Merchants Bancorp,MBIN,0,,0,0,2,,0,7.0,BUY
+Amneal Pharmaceuticals,AMRX,0,,0,0,2,,0,7.0,BUY
+Vista Outdoor,VSTO,2,,1,4,10,,0,2.1739130434782600,BUY
+MeridianLink,MLNK,0,,3,3,1,,0,0.5384615384615380,SELL
+Hillman Solutions,HLMN,0,,3,1,4,,0,1.2727272727272700,BUY
+Enerpac Tool Group,EPAC,0,,0,0,3,,0,10.0,BUY
+PC Connection,CNXN,1,,2,3,4,,0,1.2307692307692300,BUY
+RxSight,RXST,0,,0,0,6,,0,19.0,BUY
+Vicor,VICR,1,,2,3,4,,5,2.3846153846153800,BUY
+NV5 Global,NVEE,0,,1,0,7,,0,5.5,BUY
+Bread Financial,BFH,0,,4,7,3,,0,0.85,SELL
+OFG Bancorp,OFG,0,,0,0,1,,0,4.0,BUY
+InvenTrust Properties,IVT,0,,1,0,2,,0,1.75,BUY
+Eve Air Mobility,EVEX,0,,0,0,0,,0,1.0,SELL
+American Assets Trust,AAT,0,,0,0,0,,0,1.0,SELL
+Dynavax Technologies,DVAX,1,,2,3,4,,5,2.3846153846153800,BUY
+Triumph Financial,TFIN,0,,1,0,1,,0,1.0,SELL
+WesBanco,WSBC,0,,0,0,2,,0,7.0,BUY
+Madison Square Garden,MSGE,0,,0,0,6,,0,19.0,BUY
+Compass,COMP,0,,2,0,11,,0,4.857142857142860,BUY
+FB Financial,FBK,1,,2,3,4,,5,2.3846153846153800,BUY
+Apollo Medical Holdings,AMEH,0,,0,0,0,,0,1.0,SELL
+Virtus Investment Partners,VRTS,0,,0,0,1,,0,4.0,BUY
+CleanSpark,CLSK,0,,1,1,5,,0,3.4,BUY
+Arhaus,ARHS,1,,2,1,7,,0,2.090909090909090,BUY
+Stewart Information Services,STC,0,,0,0,3,,0,10.0,BUY
+Compass Diversified Holdings,CODI,0,,0,0,1,,0,4.0,BUY
+Global Industrial Company,GIC,0,,0,0,0,,0,1.0,SELL
+Enovix,ENVX,0,,0,0,6,,0,19.0,BUY
+Trustmark,TRMK,0,,0,5,1,,0,1.5,BUY
+PROS,PRO,0,,6,0,6,,0,1.0,SELL
+Warby Parker,WRBY,0,,0,5,4,,0,3.0,BUY
+AZZ,AZZ,0,,0,0,4,,0,13.0,BUY
+Custom Truck One Source,CTOS,0,,0,1,4,,0,7.0,BUY
+Vector Group,VGR,0,,0,0,0,,0,1.0,SELL
+Lakeland Financial Corp,LKFN,1,,2,3,4,,0,1.2307692307692300,BUY
+Live Oak Bank,LOB,0,,1,2,2,,0,1.5,BUY
+Gentherm,THRM,0,,4,0,6,,0,1.4615384615384600,BUY
+Shutterstock,SSTK,0,,0,1,2,,0,4.0,BUY
+Global Partners LP,GLP,1,,2,3,4,,0,1.2307692307692300,BUY
+Weis Markets,WMK,0,,2,0,3,,0,1.4285714285714300,BUY
+NextGen Healthcare,NXGN,0,,1,0,1,,0,1.0,SELL
+NBT Bancorp,NBTB,0,,0,2,2,,0,3.0,BUY
+CoreCivic,CXW,0,,0,0,5,,0,16.0,BUY
+Grosvenor Capital Management,GCMG,1,,2,3,2,,0,0.7692307692307690,SELL
+Semrush,SEMR,1,,2,3,4,,0,1.2307692307692300,BUY
+Peloton,PTON,1,,4,15,7,,0,1.1935483870967700,BUY
+NAPCO Security Technologies,NSSC,0,,0,0,4,,0,13.0,BUY
+Xometry,XMTR,0,,0,3,4,,0,4.0,BUY
+Olaplex,OLPX,0,,6,19,28,,0,2.736842105263160,BUY
+Ingevity,NGVT,0,,0,0,1,,0,4.0,BUY
+Extreme Networks,EXTR,0,,1,0,4,,0,3.25,BUY
+AtriCure,ATRC,0,,0,0,6,,0,19.0,BUY
+Amplitude,AMPL,0,,0,0,2,,0,7.0,BUY
+Hanesbrands,HBI,0,,0,0,0,,0,1.0,SELL
+Jeld-Wen,JELD,0,,2,0,2,,0,1.0,SELL
+Ready Capital,RC,0,,0,0,5,,0,16.0,BUY
+Kura Oncology,KURA,0,,0,0,5,,0,16.0,BUY
+Marten Transport,MRTN,0,,0,0,2,,0,7.0,BUY
+Enova International,ENVA,0,,2,0,9,,0,4.0,BUY
+Sabre,SABR,1,,2,3,2,,0,0.7692307692307690,SELL
+Ingles Markets,IMKTA,0,,1,0,2,,0,1.75,BUY
+National Vision Holdings,EYE,0,,0,0,3,,0,10.0,BUY
+Customers Bancorp,CUBI,0,,0,1,5,,1,10.0,BUY
+Forestar Group,FOR,0,,0,0,4,,0,13.0,BUY
+OPENLANE Corporate,KAR,0,,0,0,3,,0,10.0,BUY
+Tandem Diabetes Care,TNDM,0,,0,0,3,,0,10.0,BUY
+RPC,RES,1,,1,1,4,,0,1.75,BUY
+Alpine Immune Sciences,ALPN,0,,0,0,6,,0,19.0,BUY
+Distribution Solutions Group,DSGR,0,,2,0,4,,0,1.8571428571428600,BUY
+Supernus Pharmaceuticals,SUPN,1,,2,3,4,,5,2.3846153846153800,BUY
+Excelerate Energy,EE,0,,2,0,3,,0,1.4285714285714300,BUY
+JBG SMITH,JBGS,0,,4,0,1,,0,0.3076923076923080,SELL
+La-Z-Boy,LZB,0,,0,0,0,,0,1.0,SELL
+Vital Energy,VTLE,0,,5,0,4,,0,0.8125,SELL
+Cohu,COHU,0,,0,0,5,,0,16.0,BUY
+Banner Bank,BANR,0,,0,1,3,,0,5.5,BUY
+NETSCOUT,NTCT,2,,5,4,2,,0,0.7428571428571430,SELL
+Owens &amp; Minor,OMI,0,,1,4,1,,0,1.0,SELL
+Veris Residential,VRE,0,,0,0,1,,0,4.0,BUY
+Jack in the Box,JACK,0,,3,0,6,,0,1.9,BUY
+Oxford Industries,OXM,0,,0,0,1,,0,4.0,BUY
+Radius Global Infrastructure,RADI,0,,0,0,2,,0,7.0,BUY
+Powell Industries,POWL,0,,0,0,1,,0,4.0,BUY
+Knowles,KN,0,,0,0,0,,0,1.0,SELL
+Archer Aviation,ACHR,2,,1,4,7,,0,1.7826086956521700,BUY
+Northwest Bank,NWBI,0,,0,0,0,,0,1.0,SELL
+Enterprise Financial Services Corp,EFSC,0,,0,0,3,,0,10.0,BUY
+STAAR Surgical,STAA,0,,0,9,2,,0,1.6,BUY
+Protagonist Therapeutics,PTGX,0,,0,0,4,,0,13.0,BUY
+Grindr,GRND,0,,0,0,0,,0,1.0,SELL
+City Holding Company,CHCO,0,,1,0,0,,0,0.25,SELL
+TTM Technologies,TTMI,0,,0,0,5,,0,16.0,BUY
+Phreesia,PHR,1,,2,3,4,,0,1.2307692307692300,BUY
+Harmonic,HLIT,0,,2,0,19,,0,8.285714285714290,BUY
+Utz Brands,UTZ,0,,0,0,13,,0,40.0,BUY
+American Woodmark,AMWD,0,,3,4,1,,0,0.5714285714285710,SELL
+Sage Therapeutics,SAGE,0,,0,0,2,,0,7.0,BUY
+Hawaiian Electric Industries,HE,0,,1,0,0,,0,0.25,SELL
+The Greenbrier Companies,GBX,1,,1,1,2,,0,1.0,SELL
+Palomar Holdings,PLMR,0,,1,0,13,,0,10.0,BUY
+Horace Mann Educators,HMN,0,,0,1,2,,0,4.0,BUY
+BRP Group,BRP,1,,2,4,4,,1,1.4285714285714300,BUY
+Thoughtworks,TWKS,0,,0,6,1,,0,1.4285714285714300,BUY
+Allegiant Air,ALGT,0,,5,0,4,,0,0.8125,SELL
+PHINIA,PHIN,0,,0,0,1,,0,4.0,BUY
+Omnicell,OMCL,0,,1,2,3,,0,2.0,BUY
+XPEL,XPEL,0,,0,0,3,,0,10.0,BUY
+Dorian LPG,LPG,0,,0,0,4,,0,13.0,BUY
+Cannae Holdings,CNNE,0,,0,0,1,,0,4.0,BUY
+Addus HomeCare,ADUS,0,,0,0,3,,0,10.0,BUY
+Pacira Biosciences,PCRX,0,,0,0,9,,0,28.0,BUY
+Steelcase,SCS,1,,2,3,4,,5,2.3846153846153800,BUY
+CTS Corporation,CTS,0,,0,0,1,,0,4.0,BUY
+AvePoint,AVPT,0,,0,0,1,,0,4.0,BUY
+Lindsay Corporation,LNN,1,,2,3,4,,5,2.3846153846153800,BUY
+Universal Corporation,UVV,0,,1,0,0,,0,0.25,SELL
+Heartland Financial USA,HTLF,0,,0,0,2,,0,7.0,BUY
+VIZIO,VZIO,0,,0,0,2,,0,7.0,BUY
+Geo Group,GEO,2,,2,4,10,,0,1.9230769230769200,BUY
+First Bancorp,FBNC,1,,0,0,3,,0,2.5,BUY
+Taboola.com,TBLA,0,,0,1,7,,0,11.5,BUY
+MaxLinear,MXL,0,,0,7,4,,0,2.5,BUY
+Frontier Airlines,ULCC,0,,0,12,20,,0,5.615384615384620,BUY
+U.S. Physical Therapy,USPH,0,,0,0,4,,0,13.0,BUY
+PROG Holdings,PRG,1,,2,1,3,,5,2.3636363636363600,BUY
+Marcus &amp; Millichap,MMI,0,,4,0,0,,0,0.07692307692307690,SELL
+Helix Energy Solutions,HLX,0,,0,0,3,,0,10.0,BUY
+World Kinect,WKC,0,,1,1,1,,0,1.0,SELL
+EyePoint Pharmaceuticals,EYPT,0,,0,0,7,,0,22.0,BUY
+ZipRecruiter,ZIP,1,,2,4,3,,0,1.0,SELL
+Maravai LifeSciences,MRVI,0,,0,0,2,,0,7.0,BUY
+National Healthcare,NHC,0,,1,0,1,,0,1.0,SELL
+CSG International,CSGS,0,,0,1,3,,0,5.5,BUY
+Stock Yards Bancorp,SYBT,0,,0,0,0,,0,1.0,SELL
+Arcus Biosciences,RCUS,0,,0,0,2,,0,7.0,BUY
+Helios Technologies,HLIO,0,,0,0,2,,0,7.0,BUY
+Liberty Latin America,LILA,0,,0,0,0,,0,1.0,SELL
+G-III Apparel Group,GIII,0,,1,3,1,,0,1.0,SELL
+Kennedy Wilson,KW,0,,1,1,1,,0,1.0,SELL
+Genesis Energy  L.P.,GEL,0,,1,0,6,,0,4.75,BUY
+Sally Beauty Holdings,SBH,0,,1,2,0,,0,0.5,SELL
+Forward Air,FWRD,0,,2,8,16,,0,3.8,BUY
+Kforce,KFRC,0,,0,0,0,,0,1.0,SELL
+Day One Biopharmaceuticals,DAWN,0,,1,0,2,,0,1.75,BUY
+Lumen,LUMN,1,,2,3,4,,5,2.3846153846153800,BUY
+First Commonwealth Financial Corp,FCF,0,,1,0,4,,0,3.25,BUY
+Agios Pharmaceuticals,AGIO,0,,0,2,2,,0,3.0,BUY
+POINT Biopharma,PNT,0,,2,0,4,,0,1.8571428571428600,BUY
+NW Natural,NWN,0,,0,0,0,,0,1.0,SELL
+Monarch Casino &amp; Resort,MCRI,0,,0,2,2,,0,3.0,BUY
+LeMaitre Vascular,LMAT,0,,0,0,5,,0,16.0,BUY
+UFP Technologies,UFPT,0,,0,0,1,,0,4.0,BUY
+Cadre,CDRE,1,,2,3,4,,0,1.2307692307692300,BUY
+Leslie's,LESL,0,,0,0,1,,0,4.0,BUY
+Couchbase,BASE,0,,3,1,8,,0,2.3636363636363600,BUY
+Orion Engineered Carbons,OEC,0,,0,2,6,,0,7.0,BUY
+Corsair Gaming,CRSR,0,,1,0,5,,0,4.0,BUY
+Tango Therapeutics,TNGX,0,,0,0,2,,0,7.0,BUY
+Tootsie Roll Industries,TR,0,,0,0,0,,0,1.0,SELL
+The Chefs' Warehouse,CHEF,1,,2,3,5,,0,1.4615384615384600,BUY
+Calumet Specialty Products Partners,CLMT,0,,0,0,1,,0,4.0,BUY
+First Watch Restaurant,FWRG,0,,0,6,23,,0,10.857142857142900,BUY
+Hope Bancorp,HOPE,0,,0,3,0,,0,1.0,SELL
+4D Molecular Therapeutics,FDMT,0,,0,1,7,,0,11.5,BUY
+Stellar Bancorp,STEL,1,,2,3,4,,0,1.2307692307692300,BUY
+Kaman,KAMN,0,,1,0,1,,0,1.0,SELL
+Suburban Propane Partners,SPH,0,,1,0,0,,0,0.25,SELL
+Triumph Group,TGI,0,,1,1,5,,0,3.4,BUY
+Sterling Check,STER,0,,1,0,1,,0,1.0,SELL
+PAR Technology,PAR,0,,1,0,7,,0,5.5,BUY
+Green Plains,GPRE,0,,0,2,3,,0,4.0,BUY
+National Bank Holdings,NBHC,0,,0,2,1,,0,2.0,BUY
+Mirum Pharmaceuticals,MIRM,0,,0,0,4,,0,13.0,BUY
+Elme Communities,ELME,0,,0,2,1,,0,2.0,BUY
+First Busey,BUSE,0,,2,0,9,,0,4.0,BUY
+Magnite,MGNI,0,,1,0,9,,0,7.0,BUY
+Pathward Financial,CASH,0,,0,0,4,,0,13.0,BUY
+NextDecade Corp,NEXT,0,,0,0,3,,0,10.0,BUY
+Hawkins,HWKN,0,,0,0,1,,0,4.0,BUY
+Semtech,SMTC,0,,0,0,6,,0,19.0,BUY
+ANGI Homeservices,ANGI,0,,3,0,6,,0,1.9,BUY
+Alexander &amp; Baldwin,ALEX,0,,0,0,3,,0,10.0,BUY
+Cars.com,CARS,0,,2,0,4,,0,1.8571428571428600,BUY
+Saul Centers,BFS,0,,0,0,3,,0,10.0,BUY
+Wabash National,WNC,1,,2,3,4,,0,1.2307692307692300,BUY
+Sana Biotechnology,SANA,0,,1,2,3,,0,2.0,BUY
+Guess,GES,0,,1,3,2,,0,1.4285714285714300,BUY
+Rush Street Interactive,RSI,0,,0,0,4,,0,13.0,BUY
+Sweetgreen,SG,0,,1,0,4,,0,3.25,BUY
+Zuora,ZUO,0,,1,1,4,,0,2.8,BUY
+Soho House & Co,SHCO,0,,0,1,3,,0,5.5,BUY
+1st Source,SRCE,1,,2,3,4,,0,1.2307692307692300,BUY
+Cricut,CRCT,0,,6,0,0,,0,0.05263157894736840,SELL
+Safety Insurance,SAFT,0,,0,0,0,,0,1.0,SELL
+Chase Corporation,CCF,1,,2,3,4,,5,2.3846153846153800,BUY
+UNITI,UNIT,0,,2,4,1,,1,1.0,SELL
+PDF Solutions,PDFS,0,,0,0,3,,0,10.0,BUY
+S&amp;T Bancorp,STBA,0,,0,0,0,,0,1.0,SELL
+Skyward Specialty Insurance Group,SKWD,0,,0,0,6,,0,19.0,BUY
+Vir Biotechnology,VIR,0,,0,2,6,,0,7.0,BUY
+Columbus McKinnon,CMCO,0,,0,0,2,,0,7.0,BUY
+Energy Fuels,UUUU,0,,2,0,5,,0,2.2857142857142900,BUY
+Westamerica Bancorporation,WABC,0,,0,2,0,,0,1.0,SELL
+V2X,VVX,0,,0,1,2,,1,5.5,BUY
+Alignment Healthcare,ALHC,0,,0,0,8,,0,25.0,BUY
+Advantage Solutions,ADV,0,,1,2,2,,0,1.5,BUY
+Avid Technology,AVID,0,,0,5,1,,0,1.5,BUY
+Gogo Inflight Internet,GOGO,0,,0,0,3,,0,10.0,BUY
+Trupanion,TRUP,2,,1,4,12,,0,2.4347826086956500,BUY
+Playa Hotels &amp; Resorts,PLYA,0,,1,0,3,,0,2.5,BUY
+Apogee Enterprises,APOG,1,,0,2,0,,0,0.5,SELL
+ADMA Biologics,ADMA,0,,2,0,16,,0,7.0,BUY
+Vivid Seats,SEAT,0,,0,0,5,,0,16.0,BUY
+Deciphera Pharmaceuticals,DCPH,0,,0,0,6,,0,19.0,BUY
+Encore Capital Group,ECPG,1,,2,1,3,,0,1.0,SELL
+Diamond Offshore Drilling,DO,0,,0,0,4,,0,13.0,BUY
+Infinera,INFN,0,,0,0,5,,0,16.0,BUY
+Scholar Rock Holding,SRRK,0,,1,0,3,,0,2.5,BUY
+Everbridge,EVBG,0,,2,3,3,,0,1.3,BUY
+Provident Financial Services,PFS,0,,1,0,3,,0,2.5,BUY
+REV Group,REVG,0,,1,0,0,,0,0.25,SELL
+ANI Pharmaceuticals,ANIP,0,,0,0,3,,0,10.0,BUY
+Hyster-Yale Materials Handling,HY,0,,0,0,3,,0,10.0,BUY
+Ryerson,RYI,0,,0,0,5,,0,16.0,BUY
+Perdoceo Education,PRDO,0,,0,0,2,,0,7.0,BUY
+Relay Therapeutics,RLAY,0,,0,0,8,,0,25.0,BUY
+Caleres,CAL,1,,2,1,4,,5,2.6363636363636400,BUY
+NerdWallet,NRDS,0,,1,2,4,,0,2.5,BUY
+Xencor,XNCR,0,,0,0,3,,0,10.0,BUY
+CIRCOR International,CIR,0,,0,0,4,,0,13.0,BUY
+EQRx,EQRX,0,,0,0,1,,0,4.0,BUY
+E2open,ETWO,0,,0,5,0,,0,1.0,SELL
+Luminar Technologies,LAZR,0,,0,0,2,,0,7.0,BUY
+TriCo Bancshares,TCBK,0,,0,1,3,,0,5.5,BUY
+Herbalife,HLF,0,,1,4,1,,0,1.0,SELL
+RPT Realty,RPT,0,,1,0,3,,0,2.5,BUY
+Diebold Nixdorf,DBD,0,,3,0,4,,0,1.3,BUY
+MiMedx Group,MDXG,0,,0,0,3,,0,10.0,BUY
+Scholastic,SCHL,0,,0,0,3,,0,10.0,BUY
+Camping World,CWH,1,,2,3,4,,0,1.2307692307692300,BUY
+Paragon 28,FNA,1,,2,3,4,,0,1.2307692307692300,BUY
+MFA Financial,MFA,0,,0,0,9,,0,28.0,BUY
+The Vita Coco Company,COCO,0,,0,4,6,,0,4.6,BUY
+BioCryst Pharmaceuticals,BCRX,0,,0,9,17,,0,6.1,BUY
+Nicolet Bankshares,NIC,0,,0,3,0,,0,1.0,SELL
+Ameresco,AMRC,0,,2,4,10,,0,3.1818181818181800,BUY
+Heritage-Crystal Clean,HCCI,0,,1,0,3,,0,2.5,BUY
+Golden Entertainment,GDEN,0,,0,0,7,,0,22.0,BUY
+Lemonade,LMND,2,,2,4,1,,0,0.8846153846153850,SELL
+Ichor Systems,ICHR,0,,1,0,4,,0,3.25,BUY
+Collegium Pharmaceutical,COLL,0,,0,1,15,,0,23.5,BUY
+Revolve,RVLV,0,,2,8,6,,0,1.8,BUY
+TaskUs,TASK,0,,2,3,2,,0,1.0,SELL
+Veritex Holdings,VBTX,0,,0,0,3,,0,10.0,BUY
+Kura Sushi USA,KRUS,0,,0,0,4,,0,13.0,BUY
+Hudson Pacific Properties,HPP,0,,1,0,1,,0,1.0,SELL
+Ecovyst,ECVT,0,,0,0,2,,0,7.0,BUY
+SMART Global Holdings,SGH,0,,0,0,3,,0,10.0,BUY
+Paramount Group,PGRE,0,,7,7,7,,0,1.0,SELL
+Sunnova,NOVA,0,,2,0,5,,0,2.2857142857142900,BUY
+Cytek Biosciences,CTKB,0,,0,0,4,,0,13.0,BUY
+Coeur Mining,CDE,0,,1,2,6,,0,3.5,BUY
+Koppers,KOP,0,,0,0,10,,0,31.0,BUY
+Benchmark Electronics,BHE,0,,0,0,2,,0,7.0,BUY
+Model N,MODN,0,,2,4,4,,0,1.5454545454545500,BUY
+NOW Inc.,DNOW,0,,0,1,1,,0,2.5,BUY
+Kronos Worldwide,KRO,0,,2,0,0,,0,0.14285714285714300,SELL
+WisdomTree,WT,0,,1,1,3,,0,2.2,BUY
+Sandy Spring Bank,SASR,0,,0,0,0,,0,1.0,SELL
+Armada Hoffler Properties,AHH,1,,2,3,4,,5,2.3846153846153800,BUY
+P10,PX,1,,0,0,2,,0,1.75,BUY
+Employers Holdings,EIG,0,,0,0,6,,0,19.0,BUY
+Digi International,DGII,1,,2,0,5,,0,1.6,BUY
+Kaiser Aluminum,KALU,0,,2,2,1,,0,0.6666666666666670,SELL
+Chegg,CHGG,0,,2,2,1,,0,0.6666666666666670,SELL
+Amylyx Pharmaceuticals,AMLX,0,,0,0,1,,0,4.0,BUY
+MacroGenics,MGNX,0,,0,0,3,,0,10.0,BUY
+Heartland Express,HTLD,0,,1,0,0,,0,0.25,SELL
+Brookdale Senior Living,BKD,0,,0,1,1,,0,2.5,BUY
+Quanex Building Products,NX,0,,0,0,1,,0,4.0,BUY
+SP Plus Corporation,SP,2,,2,4,4,,0,1.2307692307692300,BUY
+Innoviva,INVA,0,,1,1,1,,0,1.0,SELL
+indie Semiconductor,INDI,0,,0,0,4,,0,13.0,BUY
+AdaptHealth,AHCO,0,,1,3,4,,0,2.2857142857142900,BUY
+Grid Dynamics,GDYN,0,,1,0,4,,0,3.25,BUY
+Definitive Healthcare,DH,0,,0,0,4,,0,13.0,BUY
+TriMas,TRS,1,,2,3,4,,5,2.3846153846153800,BUY
+Hain Celestial,HAIN,1,,2,3,4,,5,2.3846153846153800,BUY
+AMC Entertainment,AMC,1,,2,3,4,,0,1.2307692307692300,BUY
+Geron,GERN,0,,1,0,7,,0,5.5,BUY
+FIGS,FIGS,0,,1,0,2,,0,1.75,BUY
+Bluelinx,BXC,0,,0,0,2,,0,7.0,BUY
+Embecta,EMBC,0,,2,0,0,,0,0.14285714285714300,SELL
+Bluegreen Vacations,BVH,0,,0,0,5,,0,16.0,BUY
+Perella Weinberg Partners,PWP,0,,1,0,2,,0,1.75,BUY
+Shentel,SHEN,1,,2,3,4,,0,1.2307692307692300,BUY
+VSE Corporation,VSEC,0,,0,0,5,,0,16.0,BUY
+Allscripts,MDRX,0,,0,4,1,,0,1.6,BUY
+ACM Research,ACMR,0,,0,0,4,,0,13.0,BUY
+Accolade,ACCD,0,,0,5,11,,0,6.5,BUY
+Arcturus Therapeutics,ARCT,0,,0,0,6,,0,19.0,BUY
+Peoples Bancorp,PEBO,1,,0,2,2,,0,1.5,BUY
+Blue Bird Corporation,BLBD,0,,0,0,6,,0,19.0,BUY
+United Natural Foods,UNFI,0,,1,7,0,,0,0.7272727272727270,SELL
+Middlesex Water Company,MSEX,0,,0,0,1,,0,4.0,BUY
+UMH Properties,UMH,0,,1,0,8,,0,6.25,BUY
+TechTarget,TTGT,0,,2,1,3,,0,1.375,BUY
+Berkshire Hills Bancorp,BHLB,0,,1,3,0,,0,0.5714285714285710,SELL
+Century Aluminum,CENX,0,,0,2,1,,0,2.0,BUY
+Altice USA,ATUS,0,,1,3,1,,0,1.0,SELL
+A10 Networks,ATEN,1,,2,3,4,,0,1.2307692307692300,BUY
+Hovnanian Enterprises,HOV,0,,3,0,1,,0,0.4,SELL
+Transcat,TRNS,0,,0,0,9,,0,28.0,BUY
+Montrose Environmental,MEG,1,,2,3,4,,0,1.2307692307692300,BUY
+Monro,MNRO,1,,2,3,4,,0,1.2307692307692300,BUY
+Sinclair Broadcast,SBGI,0,,1,0,3,,0,2.5,BUY
+Avidity Biosciences,RNA,0,,0,0,6,,0,19.0,BUY
+Avantax,AVTA,0,,2,3,1,,0,0.7,SELL
+Target Hospitality,TH,0,,0,0,5,,0,16.0,BUY
+LendingClub,LC,0,,0,2,4,,0,5.0,BUY
+American Axle &amp; Manufacturing,AXL,0,,0,4,5,,0,7.0,BUY
+Pliant Therapeutics,PLRX,0,,0,0,9,,0,28.0,BUY
+Compass Minerals,CMP,0,,0,0,6,,0,19.0,BUY
+Protolabs,PRLB,0,,2,1,6,,0,2.5,BUY
+QCR Holdings,QCRH,0,,0,0,4,,0,13.0,BUY
+OceanFirst Financial,OCFC,0,,1,0,2,,0,1.75,BUY
+Republic Bank,RBCAA,0,,1,0,0,,0,0.25,SELL
+Redfin,RDFN,0,,4,0,2,,0,0.5384615384615380,SELL
+Preferred Bank,PFBC,0,,0,1,1,,0,2.5,BUY
+AMERISAFE,AMSF,0,,0,0,2,,0,7.0,BUY
+SunCoke Energy,SXC,0,,0,0,0,,0,1.0,SELL
+Agiliti,AGTI,0,,3,4,18,,0,4.214285714285710,BUY
+Montauk Renewables,MNTK,0,,0,5,1,,0,1.5,BUY
+Air Transport Services Group,ATSG,0,,0,0,5,,0,16.0,BUY
+Chico's,CHS,0,,0,0,12,,0,37.0,BUY
+German American Bancorp,GABC,0,,0,2,2,,0,3.0,BUY
+Gorman-Rupp,GRC,0,,0,0,1,,0,4.0,BUY
+Origin Bancorp,OBK,1,,2,3,4,,5,2.3846153846153800,BUY
+ScanSource,SCSC,0,,1,1,1,,0,1.0,SELL
+Arko,ARKO,0,,0,0,3,,0,10.0,BUY
+Westrock Coffee,WEST,0,,0,0,4,,0,13.0,BUY
+NRC Health,NRC,0,,1,0,0,,0,0.25,SELL
+Beazer Homes USA,BZH,0,,0,1,3,,0,5.5,BUY
+Malibu Boats,MBUU,0,,0,2,5,,0,6.0,BUY
+Deluxe,DLX,0,,0,0,2,,0,7.0,BUY
+TTEC,TTEC,0,,1,1,1,,0,1.0,SELL
+Titan International,TWI,1,,2,3,0,,0,0.3076923076923080,SELL
+Select Energy Services,WTTR,0,,0,0,7,,0,22.0,BUY
+Weave Communications,WEAV,0,,0,0,5,,0,16.0,BUY
+PRA Group,PRAA,1,,2,3,4,,0,1.2307692307692300,BUY
+Southside Bancshares,SBSI,0,,0,0,1,,0,4.0,BUY
+USANA,USNA,0,,4,1,1,,0,0.35714285714285700,SELL
+PacWest Bancorp,PACW,2,,1,5,2,,0,1.125,BUY
+MannKind Corp,MNKD,0,,1,0,3,,0,2.5,BUY
+Black Rifle Coffee (BRC),BRCC,0,,0,3,4,,0,4.0,BUY
+Brookline Bancorp,BRKL,0,,0,0,2,,0,7.0,BUY
+Matthews International Corporation,MATW,0,,0,0,3,,0,10.0,BUY
+Byline Bancorp,BY,1,,2,3,4,,0,1.2307692307692300,BUY
+Olo,OLO,0,,0,3,4,,0,4.0,BUY
+Verve Therapeutics,VERV,0,,0,2,4,,0,5.0,BUY
+Quanterix,QTRX,0,,0,0,5,,0,16.0,BUY
+Avanos Medical,AVNS,0,,1,1,1,,0,1.0,SELL
+MRC Global,MRC,0,,2,0,6,,0,2.7142857142857100,BUY
+Standard Motor Products (SMP),SMP,0,,0,0,1,,0,4.0,BUY
+HCI Group,HCI,0,,0,0,9,,0,28.0,BUY
+Nu Skin,NUS,1,,2,3,4,,0,1.2307692307692300,BUY
+Open Lending,LPRO,0,,1,5,5,,0,2.3333333333333300,BUY
+TimkenSteel,TMST,0,,0,0,0,,0,1.0,SELL
+Guild Mortgage,GHLD,0,,5,0,1,,0,0.25,SELL
+Treace Medical Concepts,TMCI,0,,0,0,3,,0,10.0,BUY
+RAPT Therapeutics,RAPT,0,,0,0,8,,0,25.0,BUY
+ProPetro,PUMP,0,,1,7,3,,0,1.5454545454545500,BUY
+Paysafe,PSFE,0,,2,0,1,,0,0.5714285714285710,SELL
+Centerspace,CSR,1,,2,3,4,,0,1.2307692307692300,BUY
+Thermon Group,THR,1,,2,3,4,,0,1.2307692307692300,BUY
+Everi Holdings,EVRI,0,,1,0,10,,0,7.75,BUY
+IDT Corporation,IDT,0,,1,0,1,,0,1.0,SELL
+Accel Entertainment,ACEL,0,,0,1,2,,0,2.090909090909090,BUY
+Redwood Trust,RWT,0,,0,0,10,,0,31.0,BUY
+Eventbrite,EB,0,,0,0,4,,0,13.0,BUY
+loanDepot,LDI,0,,4,0,1,,0,0.3076923076923080,SELL
+Cresco Labs,CRLBF,2,,2,3,2,,0,1.0,SELL
+HireRight,HRT,0,,0,4,3,,0,2.8,BUY
+Gray Television,GTN,0,,1,1,3,,0,2.2,BUY
+BrightSphere Investment Group,BSIG,0,,0,0,3,,0,10.0,BUY
+Bel Fuse,BELFB,0,,1,0,4,,0,3.25,BUY
+Bank First,BFC,0,,0,3,1,,0,1.75,BUY
+Aspen Aerogels,ASPN,0,,2,0,13,,0,5.714285714285710,BUY
+Energy Recovery,ERII,0,,0,0,7,,0,22.0,BUY
+SI-BONE,SIBN,0,,1,0,5,,0,4.0,BUY
+MediaAlpha,MAX,0,,0,0,2,,0,7.0,BUY
+Cerence,CRNC,0,,0,3,3,,0,3.25,BUY
+Ramaco Resources,METC,1,,2,2,3,,0,1.0,SELL
+Nikola,NKLA,1,,75,3,4,,5,0.1336206896551720,SELL
+OPAL Fuels,OPAL,0,,1,0,5,,0,4.0,BUY
+BJ's Restaurants,BJRI,0,,0,0,3,,0,10.0,BUY
+BrightView,BV,0,,2,0,3,,0,1.4285714285714300,BUY
+ChargePoint,CHPT,0,,0,0,1,,0,4.0,BUY
+Astec Industries,ASTE,0,,0,2,1,,0,2.0,BUY
+Arlo Technologies,ARLO,0,,2,0,6,,0,2.7142857142857100,BUY
+ConnectOne Bancorp,CNOB,0,,0,0,4,,0,13.0,BUY
+HealthStream,HSTM,0,,2,0,7,,0,3.142857142857140,BUY
+Clear Channel Outdoor,CCO,0,,0,0,7,,0,22.0,BUY
+B&amp;G Foods,BGS,0,,1,0,0,,0,0.25,SELL
+Capitol Federal Savings Bank,CFFN,0,,2,0,0,,0,0.14285714285714300,SELL
+Universal Logistics Holdings,ULH,0,,0,0,0,,0,1.0,SELL
+Biolife Solutions,BLFS,0,,1,0,3,,0,2.5,BUY
+Varex Imaging,VREX,0,,0,0,1,,0,4.0,BUY
+U.S. Silica,SLCA,0,,3,10,1,,0,0.7,SELL
+Intercept Pharmaceuticals,ICPT,0,,0,7,1,,0,1.375,BUY
+ACELYRIN,SLRN,0,,0,3,4,,0,4.0,BUY
+Piedmont Office Realty Trust,PDM,0,,0,0,5,,0,16.0,BUY
+Zentalis Pharmaceuticals,ZNTL,0,,0,0,3,,0,10.0,BUY
+Sun Country Airlines,SNCY,0,,2,0,1,,0,0.5714285714285710,SELL
+Lakeland Bancorp,LBAI,0,,0,0,2,,0,7.0,BUY
+Hibbett Sports,HIBB,0,,2,1,30,,0,11.5,BUY
+Dime Community Bancshares,DCOM,0,,1,0,2,,0,1.75,BUY
+Universal Technical Institute,UTI,0,,0,0,18,,0,55.0,BUY
+Anywhere Real Estate,HOUS,0,,2,0,0,,0,0.14285714285714300,SELL
+Spirit Airlines,SAVE,0,,3,0,0,,0,0.1,SELL
+Unitil Corporation,UTL,0,,0,0,1,,0,4.0,BUY
+AMC Networks,AMCX,0,,3,0,0,,0,0.1,SELL
+Digimarc,DMRC,0,,1,0,0,,0,0.25,SELL
+PureCycle Technologies,PCT,0,,0,4,1,,0,1.6,BUY
+PubMatic,PUBM,0,,0,0,12,,0,37.0,BUY
+Conduent,CNDT,0,,2,0,5,,0,2.2857142857142900,BUY
+"Sturm, Ruger &amp; Co",RGR,2,,2,1,1,,0,0.8695652173913040,SELL
+Genco Shipping &amp; Trading,GNK,0,,0,0,2,,0,7.0,BUY
+Pediatrix Medical Group,MD,0,,1,2,1,,0,1.0,SELL
+InnovAge,INNV,0,,2,6,0,,0,0.5384615384615380,SELL
+SpartanNash,SPTN,0,,0,2,0,,0,1.0,SELL
+Haynes International,HAYN,0,,0,0,2,,0,7.0,BUY
+Steel Partners,SPLP,0,,1,0,1,,0,1.0,SELL
+Repay Holdings,RPAY,0,,1,0,4,,0,3.25,BUY
+Overstock.com,OSTK,2,,0,5,2,,0,1.2857142857142900,BUY
+Kelly Services,KELYA,1,,2,3,4,,0,1.2307692307692300,BUY
+NGL Energy Partners,NGL,0,,2,0,3,,0,1.4285714285714300,BUY
+CBL Properties,CBL,1,,2,3,4,,5,2.3846153846153800,BUY
+Simulations Plus,SLP,0,,0,0,3,,0,10.0,BUY
+The First Bancshares,FBMS,0,,1,0,0,,0,0.25,SELL
+World Acceptance Corporation,WRLD,0,,2,0,0,,0,0.14285714285714300,SELL
+Portillo's,PTLO,0,,0,0,5,,0,16.0,BUY
+Evolus,EOLS,0,,0,0,5,,0,16.0,BUY
+Methode Electronics,MEI,0,,0,0,0,,0,1.0,SELL
+CRA International,CRAI,0,,0,0,4,,0,13.0,BUY
+CVR Partners,UAN,0,,0,0,2,,0,7.0,BUY
+Centrus Energy,LEU,0,,0,0,6,,0,19.0,BUY
+Amalgamated Financial,AMAL,0,,0,0,4,,0,13.0,BUY
+Perimeter Solutions,PRM,0,,0,0,2,,0,7.0,BUY
+Ethan Allen,ETD,1,,2,3,4,,0,1.2307692307692300,BUY
+Fulgent Genetics,FLGT,0,,0,2,1,,0,2.0,BUY
+Barrett Business Services,BBSI,0,,0,0,2,,0,7.0,BUY
+CryoPort,CYRX,0,,0,4,15,,0,10.0,BUY
+fuboTV,FUBO,0,,1,3,3,,0,1.8571428571428600,BUY
+Yext,YEXT,0,,0,0,2,,0,7.0,BUY
+Amerant Bancorp,AMTB,1,,2,3,4,,5,2.3846153846153800,BUY
+Thryv,THRY,0,,1,0,4,,0,3.25,BUY
+Bristow Group,VTOL,0,,0,0,0,,0,1.0,SELL
+Interface,TILE,1,,2,1,1,,0,0.45454545454545500,SELL
+Olympic Steel,ZEUS,1,,2,3,4,,0,1.2307692307692300,BUY
+First Mid-Illinois Bancshares,FMBH,0,,0,0,4,,0,13.0,BUY
+Hawaiian Airlines,HA,0,,2,0,3,,0,1.4285714285714300,BUY
+Cross Country Healthcare,CCRN,0,,0,5,4,,0,3.0,BUY
+AST SpaceMobile,ASTS,1,,2,3,7,,0,1.9230769230769200,BUY
+Shoe Carnival,SCVL,0,,2,0,2,,0,1.0,SELL
+International Money Express,IMXI,1,,2,3,1,,0,0.5384615384615380,SELL
+Mission Produce,AVO,0,,0,0,6,,0,19.0,BUY
+REX American Resources,REX,0,,0,0,2,,0,7.0,BUY
+Community Trust Bancorp,CTBI,0,,3,0,0,,0,0.1,SELL
+Dine Brands Global,DIN,0,,0,0,6,,0,19.0,BUY
+Ducommun,DCO,0,,0,1,4,,0,7.0,BUY
+LanzaTech Global,LNZA,0,,0,0,1,,0,4.0,BUY
+Premier Financial,PFC,1,,2,3,4,,0,1.2307692307692300,BUY
+Ambac,AMBC,1,,2,1,1,,0,0.45454545454545500,SELL
+Brandywine Realty Trust,BDN,0,,1,2,1,,0,1.0,SELL
+Virgin Galactic,SPCE,0,,2,0,2,,0,1.0,SELL
+QuinStreet,QNST,0,,0,2,3,,0,4.0,BUY
+Alpha &amp; Omega Semiconductor,AOSL,0,,1,0,2,,0,1.75,BUY
+Eagle Bancorp,EGBN,0,,1,0,0,,0,0.25,SELL
+Tompkins Financial,TMP,0,,1,0,0,,0,0.25,SELL
+Matterport,MTTR,0,,0,0,0,,0,1.0,SELL
+Omega Flex,OFLX,0,,0,0,1,,0,4.0,BUY
+Pitney Bowes,PBI,0,,0,0,1,,0,4.0,BUY
+IGM Biosciences,IGMS,0,,0,0,5,,0,16.0,BUY
+MarineMax,HZO,0,,0,1,4,,0,7.0,BUY
+Enviri Corporation,NVRI,0,,2,0,3,,0,1.4285714285714300,BUY
+Wolverine World Wide,WWW,0,,1,6,1,,0,1.0,SELL
+Artivion,AORT,0,,0,0,5,,0,16.0,BUY
+Allogene Therapeutics,ALLO,0,,1,0,8,,0,6.25,BUY
+Enfusion,ENFN,1,,2,3,4,,0,1.2307692307692300,BUY
+Blend Labs,BLND,0,,1,26,9,,0,1.8,BUY
+Myers Industries,MYE,0,,1,1,1,,0,1.0,SELL
+Tiptree,TIPT,0,,0,0,0,,0,1.0,SELL
+Dril-Quip,DRQ,0,,3,0,0,,0,0.1,SELL
+OTC Markets Group,OTCM,0,,0,0,0,,0,1.0,SELL
+MultiPlan,MPLN,0,,2,0,3,,0,1.4285714285714300,BUY
+OPKO Health,OPK,2,,3,4,9,,0,1.6206896551724100,BUY
+Standard BioTools,LAB,0,,0,0,1,,0,4.0,BUY
+Healthcare Services Group,HCSG,0,,1,0,2,,0,1.75,BUY
+CECO Environmental,CECO,1,,2,3,9,,0,2.3846153846153800,BUY
+AdvanSix,ASIX,1,,1,0,3,,0,1.4285714285714300,BUY
+Viad,VVI,0,,0,0,5,,0,16.0,BUY
+Radius Recycling (Schnitzer Steel),RDUS,0,,0,1,0,,0,1.0,SELL
+Petco,WOOF,0,,2,0,4,,0,1.8571428571428600,BUY
+ProAssurance,PRA,1,,2,3,4,,5,2.3846153846153800,BUY
+Insteel Industries,IIIN,0,,3,0,3,,0,1.0,SELL
+National Energy Services Reunited,NESR,0,,1,0,1,,0,1.0,SELL
+Evolv Technologies,EVLV,0,,0,0,0,,0,1.0,SELL
+Covenant Logistics,CVLG,1,,2,3,1,,0,0.5384615384615380,SELL
+1-800-Flowers,FLWS,0,,1,1,2,,0,1.6,BUY
+Prime Medicine,PRME,0,,0,2,4,,0,5.0,BUY
+PureTech Health,PRTC,0,,0,0,5,,0,16.0,BUY
+Vimeo,VMEO,0,,0,0,4,,0,13.0,BUY
+Heritage Financial,HFWA,0,,1,0,3,,0,2.5,BUY
+Travere Therapeutics,TVTX,0,,1,0,2,,0,1.75,BUY
+E. W. Scripps Company,SSP,1,,0,2,4,,5,5.0,BUY
+Clean Energy Fuels,CLNE,1,,2,3,4,,0,1.2307692307692300,BUY
+EVgo,EVGO,0,,1,8,11,,0,3.5,BUY
+Silk Road Medical,SILK,0,,10,0,11,,0,1.096774193548390,BUY
+3D Systems,DDD,0,,3,0,0,,0,0.1,SELL
+Secureworks,SCWX,0,,1,0,0,,0,0.25,SELL
+OrthoPediatrics,KIDS,0,,0,1,3,,0,5.5,BUY
+i3 Verticals,IIIV,0,,1,0,7,,0,5.5,BUY
+Snap One,SNPO,0,,1,1,1,,0,1.0,SELL
+BigCommerce,BIGC,0,,0,24,19,,0,3.28,BUY
+Mativ Holdings,MATV,1,,2,0,3,,0,1.0,SELL
+Nevro,NVRO,0,,1,9,3,,0,1.4615384615384600,BUY
+A-Mark Precious Metals,AMRK,0,,0,0,1,,0,4.0,BUY
+Nextdoor,KIND,1,,2,3,2,,0,0.7692307692307690,SELL
+nLIGHT,LASR,0,,0,1,2,,0,4.0,BUY
+Planet Labs,PL,1,,2,3,4,,5,2.3846153846153800,BUY
+The Hackett Group,HCKT,0,,0,0,1,,0,4.0,BUY
+Vital Farms,VITL,0,,0,0,7,,0,22.0,BUY
+SmartRent,SMRT,1,,2,3,4,,0,1.2307692307692300,BUY
+Movado,MOV,0,,0,1,1,,0,2.5,BUY
+Mercantile Bank,MBWM,0,,0,1,1,,0,2.5,BUY
+Heidrick &amp; Struggles,HSII,0,,0,0,0,,0,1.0,SELL
+Atrion,ATRI,0,,2,0,0,,0,0.14285714285714300,SELL
+Preformed Line Products,PLPC,0,,0,0,0,,0,1.0,SELL
+Titan Machinery,TITN,1,,2,3,4,,0,1.2307692307692300,BUY
+Astronics Corporation,ATRO,0,,2,0,1,,0,0.5714285714285710,SELL
+Acco Brands,ACCO,0,,0,1,1,,0,2.5,BUY
+Smith &amp; Wesson,SWBI,0,,0,0,1,,0,4.0,BUY
+Argan,AGX,1,,2,3,0,,0,0.3076923076923080,SELL
+Great Southern Bancorp,GSBC,0,,0,0,0,,0,1.0,SELL
+HBT Financial,HBT,0,,1,0,4,,0,3.25,BUY
+Old Second Bancorp,OSBC,0,,0,0,3,,0,10.0,BUY
+Hudson Technologies,HDSN,0,,0,0,2,,0,7.0,BUY
+Chuy's,CHUY,0,,1,3,4,,0,2.2857142857142900,BUY
+B. Riley Financial,RILY,0,,0,0,0,,0,1.0,SELL
+Y-mAbs Therapeutics,YMAB,0,,2,1,3,,0,1.375,BUY
+The Manitowoc Company,MTW,0,,7,24,1,,0,0.6086956521739130,SELL
+Medifast,MED,0,,0,0,0,,0,1.0,SELL
+Univest,UVSP,0,,0,5,4,,0,3.0,BUY
+Cass Information Systems,CASS,1,,2,3,4,,0,1.2307692307692300,BUY
+Editas Medicine,EDIT,0,,1,5,5,,0,2.3333333333333300,BUY
+MetroCity Bankshares,MCBS,0,,2,0,0,,0,0.14285714285714300,SELL
+Mitek Systems,MITK,1,,2,3,4,,0,1.2307692307692300,BUY
+LSB Industries,LXU,0,,0,4,2,,0,2.2,BUY
+Groupon,GRPN,0,,2,1,1,,0,0.625,SELL
+Ocular Therapeutix,OCUL,0,,0,0,3,,0,10.0,BUY
+Holley,HLLY,2,,0,4,6,,0,1.9,BUY
+Nano Dimension,NNDM,0,,0,0,0,,0,1.0,SELL
+Praxis Precision Medicines,PRAX,0,,0,0,5,,0,16.0,BUY
+Health Catalyst,HCAT,0,,1,5,8,,0,3.3333333333333300,BUY
+RCI Hospitality Holdings,RICK,0,,1,0,1,,0,1.0,SELL
+REGENXBIO,RGNX,0,,1,3,4,,0,2.2857142857142900,BUY
+Alector,ALEC,0,,1,1,7,,0,4.6,BUY
+iRadimed,IRMD,0,,1,0,3,,0,2.5,BUY
+Eagle Bulk Shipping,EGLE,0,,0,5,0,,0,1.0,SELL
+Douglas Dynamics,PLOW,0,,0,0,1,,0,4.0,BUY
+ModivCare,MODV,0,,0,0,1,,0,4.0,BUY
+Havertys,HVT,0,,0,0,1,,0,4.0,BUY
+P3 Health Partners,PIII,0,,1,1,1,,0,1.0,SELL
+Applied Blockchain,APLD,0,,0,0,5,,0,16.0,BUY
+Fate Therapeutics,FATE,0,,3,6,4,,0,1.1875,BUY
+Arcutis Biotherapeutics,ARQT,0,,0,0,7,,0,22.0,BUY
+SunPower,SPWR,0,,8,13,1,,0,0.4473684210526320,SELL
+EZCorp,EZPW,1,,2,3,1,,0,0.5384615384615380,SELL
+FuelCell Energy,FCEL,0,,2,0,0,,0,0.14285714285714300,SELL
+OraSure Technologies,OSUR,0,,0,1,1,,0,2.5,BUY
+Pulmonx,LUNG,0,,1,0,8,,0,6.25,BUY
+National Presto Industries,NPK,0,,0,0,0,,0,1.0,SELL
+Diversified Energy,DEC.L,0,,0,0,3,,0,10.0,BUY
+Allied Motion Technologies,AMOT,0,,3,0,9,,0,2.8,BUY
+United Fire Group,UFCS,0,,4,2,2,,0,0.6,SELL
+Thorne HealthTech,THRN,0,,0,3,1,,0,1.75,BUY
+Denny's,DENN,1,,2,3,4,,0,1.2307692307692300,BUY
+Marinus Pharmaceuticals,MRNS,0,,0,0,1,,0,4.0,BUY
+ATN International,ATNI,0,,2,0,10,,0,4.428571428571430,BUY
+Nerdy,NRDY,0,,0,0,4,,0,13.0,BUY
+Horizon Bancorp,HBNC,0,,0,5,8,,0,5.0,BUY
+Clearwater Paper,CLW,0,,0,2,6,,0,7.0,BUY
+Cogent Biosciences,COGT,0,,0,0,7,,0,22.0,BUY
+Digital Turbine,APPS,2,,0,6,1,,0,1.1363636363636400,BUY
+Adaptive Biotechnologies,ADPT,0,,1,1,2,,0,1.6,BUY
+Ribbon Communications,RBBN,0,,0,0,3,,0,10.0,BUY
+Torrid,CURV,0,,0,12,16,,0,4.6923076923076900,BUY
+Franklin Covey,FC,0,,0,0,4,,0,13.0,BUY
+TXO Energy Partners,TXO,0,,0,0,5,,0,16.0,BUY
+Liquidity Services,LQDT,0,,0,0,1,,0,4.0,BUY
+Lexicon Pharmaceuticals,LXRX,0,,0,1,1,,0,2.5,BUY
+Mesa Laboratories,MLAB,0,,0,0,6,,0,19.0,BUY
+Designer Brands,DBI,0,,0,0,1,,0,4.0,BUY
+KalVista Pharmaceuticals,KALV,0,,0,0,2,,0,7.0,BUY
+PetIQ,PETQ,0,,0,0,3,,0,10.0,BUY
+Viant Technology,DSP,1,,2,1,3,,0,1.0,SELL
+Orthofix Medical,OFIX,1,,2,3,4,,0,1.2307692307692300,BUY
+MaxCyte,MXCT,0,,0,0,2,,0,7.0,BUY
+Columbia Care,CCHWF,0,,0,0,0,,0,1.0,SELL
+Xponential Fitness,XPOF,0,,0,0,1,,0,4.0,BUY
+TrustCo Bank,TRST,0,,3,0,1,,0,0.4,SELL
+ADTRAN,ADTN,1,,0,0,3,,0,2.5,BUY
+Great Lakes Dredge &amp; Dock Corp.,GLDD,0,,0,0,0,,0,1.0,SELL
+DXP Enterprises,DXPE,0,,1,0,3,,0,2.5,BUY
+Cambridge Bancorp,CATC,0,,0,0,1,,0,4.0,BUY
+York Water,YORW,1,,2,3,4,,5,2.3846153846153800,BUY
+CVRx,CVRX,0,,2,0,6,,0,2.7142857142857100,BUY
+Velocity Financial,VEL,0,,0,2,9,,0,10.0,BUY
+Carrols Restaurant Group,TAST,0,,0,0,4,,0,13.0,BUY
+Revance Therapeutics,RVNC,0,,0,0,4,,0,13.0,BUY
+Newpark Resources,NR,0,,0,0,4,,0,13.0,BUY
+Central Pacific Financial,CPF,0,,2,0,2,,0,1.0,SELL
+Tetra Technologies,TTI,0,,0,0,1,,0,4.0,BUY
+Stoneridge,SRI,0,,0,0,5,,0,16.0,BUY
+Consolidated Communications,CNSL,0,,2,1,2,,0,1.0,SELL
+Kimball Electronics,KE,0,,0,0,5,,0,16.0,BUY
+Heritage Commerce,HTBK,0,,0,0,4,,0,13.0,BUY
+Genie Energy,GNE,0,,0,0,0,,0,1.0,SELL
+Berry Corporation,BRY,0,,0,0,0,,0,1.0,SELL
+Bally's Corporation,BALY,0,,2,0,0,,0,0.14285714285714300,SELL
+Independent Bank (Michigan),IBCP,0,,0,2,0,,0,1.0,SELL
+Cantaloupe,CTLP,0,,0,0,4,,0,13.0,BUY
+CS Disco,LAW,0,,1,4,4,,0,2.125,BUY
+Community Health Systems,CYH,0,,0,0,2,,0,7.0,BUY
+Equity BancShares,EQBK,0,,0,0,0,,0,1.0,SELL
+SciPlay,SCPL,0,,2,0,3,,0,1.4285714285714300,BUY
+Aris Water Solutions,ARIS,1,,2,3,4,,5,2.3846153846153800,BUY
+MoneyLion,ML,0,,3,0,7,,0,2.2,BUY
+UroGen Pharma,URGN,0,,0,0,7,,0,22.0,BUY
+Lindblad Expeditions,LIND,0,,0,3,6,,0,5.5,BUY
+ZimVie,ZIMV,1,,2,3,0,,0,0.3076923076923080,SELL
+Nkarta,NKTX,0,,2,0,8,,0,3.5714285714285700,BUY
+Karat Packaging,KRT,0,,1,0,6,,0,4.75,BUY
+Biglari,BH,0,,0,0,1,,0,4.0,BUY
+AerSale,ASLE,1,,2,3,4,,5,2.3846153846153800,BUY
+Northfield Bancorp,NFBK,0,,0,0,3,,0,10.0,BUY
+HarborOne Bancorp,HONE,0,,1,0,3,,0,2.5,BUY
+CareDx,CDNA,0,,1,0,3,,0,2.5,BUY
+Enhabit,EHAB,0,,1,0,0,,0,0.25,SELL
+American Coastal Insurance Corporation,ACIC,0,,0,0,4,,5,28.0,BUY
+Atlanticus,ATLC,1,,2,3,4,,5,2.3846153846153800,BUY
+Shattuck Labs,STTK,0,,1,0,3,,0,2.5,BUY
+Camden National Bank,CAC,0,,1,0,1,,0,1.0,SELL
+Boston Omaha,BOC,0,,0,0,6,,0,19.0,BUY
+Esperion Therapeutics,ESPR,0,,0,0,1,,0,4.0,BUY
+Calavo Growers,CVGW,0,,1,1,1,,0,1.0,SELL
+Metropolitan Bank Holding,MCB,0,,0,0,1,,0,4.0,BUY
+Clover Health Investments,CLOV,0,,0,0,0,,0,1.0,SELL
+CommScope,COMM,1,,2,3,4,,0,1.2307692307692300,BUY
+Universal Insurance Holdings,UVE,0,,0,1,6,,0,10.0,BUY
+Capital City Bank Group,CCBG,0,,0,1,2,,0,4.0,BUY
+American National Bank &amp; Trust Company,AMNB,0,,0,0,0,,0,1.0,SELL
+Luther Burbank,LBC,0,,0,1,1,,0,2.5,BUY
+stem,STEM,0,,1,0,6,,0,4.75,BUY
+Limbach Holdings,LMB,0,,0,0,3,,0,10.0,BUY
+Xperi,XPER,2,,2,1,2,,0,1.0,SELL
+Entrada Therapeutics,TRDA,0,,0,0,4,,0,13.0,BUY
+Johnson Outdoors,JOUT,0,,1,0,0,,0,0.25,SELL
+Forrester Research,FORR,0,,0,1,0,,0,1.0,SELL
+Novavax,NVAX,0,,0,0,1,,0,4.0,BUY
+Southern Missouri Bancorp,SMBC,0,,0,1,0,,0,1.0,SELL
+First Foundation,FFWM,0,,1,0,4,,0,3.25,BUY
+Lyell Immunopharma,LYEL,0,,0,2,1,,0,2.0,BUY
+Hanmi Financial,HAFC,0,,0,2,1,,0,2.0,BUY
+Miller Industries,MLR,0,,1,0,2,,0,1.75,BUY
+NextNav,NN,1,,2,3,0,,0,0.3076923076923080,SELL
+Oil-Dri Corporation Of America,ODC,0,,0,0,0,,0,1.0,SELL
+The Pennant Group,PNTG,0,,2,1,3,,0,1.375,BUY
+Tutor Perini,TPC,0,,1,0,5,,0,4.0,BUY
+Microvision,MVIS,0,,0,0,0,,0,1.0,SELL
+CEVA,CEVA,0,,0,0,6,,0,19.0,BUY
+SES AI,SES,1,,2,3,4,,0,1.2307692307692300,BUY
+SandRidge Energy,SD,0,,2,0,2,,0,1.0,SELL
+GAMCO Investors,GAMI,0,,0,0,1,,0,4.0,BUY
+Unisys,UIS,0,,0,1,0,,0,1.0,SELL
+Peapack-Gladstone Financial,PGC,0,,0,0,2,,0,7.0,BUY
+Green Dot,GDOT,0,,3,0,3,,0,1.0,SELL
+Phibro Animal Health,PAHC,0,,0,0,1,,0,4.0,BUY
+GoPro,GPRO,0,,1,0,1,,0,1.0,SELL
+HomeTrust Bancshares,HTBI,0,,0,0,1,,0,4.0,BUY
+Aveanna Healthcare,AVAH,0,,1,0,0,,0,0.25,SELL
+LianBio,LIAN,0,,1,1,1,,0,1.0,SELL
+Diamond Hill Investment Group,DHIL,0,,0,0,0,,0,1.0,SELL
+RGP,RGP,0,,2,0,1,,0,0.5714285714285710,SELL
+Organogenesis,ORGO,0,,0,0,2,,0,7.0,BUY
+EverQuote,EVER,0,,0,0,4,,0,13.0,BUY
+Replimune,REPL,0,,0,0,5,,0,16.0,BUY
+SurModics,SRDX,0,,0,0,2,,0,7.0,BUY
+Washington Trust Bancorp,WASH,0,,1,4,1,,0,1.0,SELL
+SoundHound AI,SOUN,0,,0,0,7,,0,22.0,BUY
+First Financial,THFF,0,,3,0,1,,0,0.4,SELL
+Huuuge,HUG.WA,0,,1,0,3,,0,2.5,BUY
+Landsea Homes,LSEA,0,,3,0,4,,0,1.3,BUY
+Overseas Shipholding Group,OSG,2,,1,4,1,,0,1.0,SELL
+Alerus Financial,ALRS,1,,2,3,4,,0,1.2307692307692300,BUY
+Vaalco Energy,EGY,1,,2,3,2,,5,1.9230769230769200,BUY
+Mersana Therapeutics,MRSN,0,,1,5,1,,0,1.0,SELL
+Daily Journal,DJCO,0,,0,0,0,,0,1.0,SELL
+Marcus Corporation,MCS,0,,0,0,4,,0,13.0,BUY
+Kearny Financial,KRNY,0,,0,4,0,,0,1.0,SELL
+Greene County Bancorp,GCBC,0,,0,0,1,,0,4.0,BUY
+Avita Medical,RCEL,0,,0,0,5,,0,16.0,BUY
+Vishay Precision Group,VPG,0,,2,0,1,,0,0.5714285714285710,SELL
+Clearfield,CLFD,0,,1,0,5,,0,4.0,BUY
+Aehr Test Systems,AEHR,0,,2,0,1,,0,0.5714285714285710,SELL
+Faro Technologies,FARO,0,,1,0,3,,0,2.5,BUY
+NETGEAR,NTGR,0,,0,0,1,,0,4.0,BUY
+TrueBlue,TBI,2,,4,4,11,,0,1.65625,BUY
+Axogen,AXGN,0,,0,0,4,,0,13.0,BUY
+CNB Financial Corp,CCNE,0,,1,1,2,,0,1.6,BUY
+OneWater Marine,ONEW,0,,0,0,2,,0,7.0,BUY
+Domo,DOMO,0,,0,0,4,,0,13.0,BUY
+SkyWater Technology,SKYT,1,,2,3,4,,0,1.2307692307692300,BUY
+Value Line,VALU,0,,0,0,1,,0,4.0,BUY
+Zynex,ZYXI,0,,0,0,3,,0,10.0,BUY
+The RMR Group,RMR,1,,1,0,0,,0,0.14285714285714300,SELL
+Northeast Bank,NBN,0,,1,0,9,,0,7.0,BUY
+Nurix Therapeutics,NRIX,0,,0,0,7,,0,22.0,BUY
+NeuroPace,NPCE,0,,0,0,6,,0,19.0,BUY
+Turning Point Brands,TPB,0,,0,0,2,,0,7.0,BUY
+W&amp;T Offshore,WTI,0,,0,0,1,,0,4.0,BUY
+Fisker,FSR,0,,2,0,1,,0,0.5714285714285710,SELL
+Flushing Financial Corp,FFIC,1,,2,1,1,,5,1.8181818181818200,BUY
+Summit Financial Group,SMMF,0,,0,1,2,,0,4.0,BUY
+Funko,FNKO,0,,1,3,1,,0,1.0,SELL
+Entravision Communications,EVC,0,,1,0,1,,0,1.0,SELL
+Cerus,CERS,1,,2,3,1,,0,0.5384615384615380,SELL
+Phathom Pharmaceuticals,PHAT,0,,0,0,5,,0,16.0,BUY
+Avid Bioservices,CDMO,0,,0,0,1,,0,4.0,BUY
+Arrow Financial,AROW,1,,2,3,4,,0,1.2307692307692300,BUY
+MeiraGTx,MGTX,0,,0,0,3,,0,10.0,BUY
+Oppenheimer Holdings,OPY,0,,1,0,1,,0,1.0,SELL
+Valhi,VHI,0,,1,0,0,,0,0.25,SELL
+Voyager Therapeutics,VYGR,0,,0,0,5,,0,16.0,BUY
+OneSpan,OSPN,0,,1,0,2,,0,1.75,BUY
+Talkspace,TALK,0,,1,0,0,,0,0.25,SELL
+Beyond Meat,BYND,0,,6,2,0,,0,0.14285714285714300,SELL
+SomaLogic,SLGC,1,,2,3,4,,0,1.2307692307692300,BUY
+AirSculpt Technologies,AIRS,0,,0,0,1,,0,4.0,BUY
+America's Car-Mart,CRMT,0,,1,0,1,,0,1.0,SELL
+LSI Industries,LYTS,0,,0,0,4,,0,13.0,BUY
+Absci,ABSI,0,,1,0,4,,0,3.25,BUY
+Consensus Cloud Solutions,CCSI,0,,1,0,0,,0,0.25,SELL
+The Beauty Health Company,SKIN,0,,1,4,30,,0,11.875,BUY
+Emerald Holding,EEX,0,,0,0,3,,0,10.0,BUY
+LendingTree,TREE,0,,5,0,7,,0,1.375,BUY
+Stitch Fix,SFIX,0,,4,30,24,,0,2.395348837209300,BUY
+Acacia Research,ACTG,0,,0,0,0,,0,1.0,SELL
+Five Star Bancorp,FSBC,0,,0,0,3,,0,10.0,BUY
+Sharecare,SHCR,0,,1,0,3,,0,2.5,BUY
+Oil States International,OIS,0,,0,1,1,,0,2.5,BUY
+Star Group,SGU,0,,0,0,1,,0,4.0,BUY
+Seneca Foods,SENEA,0,,3,0,2,,0,0.7,SELL
+Bar Harbor Bankshares,BHB,0,,1,0,0,,0,0.25,SELL
+Daseke,DSKE,0,,0,0,2,,0,7.0,BUY
+Village Super Market,VLGEA,0,,1,0,0,,0,0.25,SELL
+iTeos Therapeutics,ITOS,0,,0,0,2,,0,7.0,BUY
+The Shyft Group,SHYF,0,,2,3,11,,1,4.0,BUY
+Artesian Resources,ARTNA,0,,3,0,0,,0,0.1,SELL
+Aviat Networks,AVNW,0,,1,0,4,,0,3.25,BUY
+Ranpak,PACK,0,,0,0,1,,0,4.0,BUY
+MidWestOne Financial Group,MOFG,0,,0,0,1,,0,4.0,BUY
+Shore Bancshares,SHBI,0,,0,0,2,,0,7.0,BUY
+Qurate Retail Group,QRTEA,0,,0,1,0,,0,1.0,SELL
+Humacyte,HUMA,0,,0,1,3,,0,5.5,BUY
+SmartFinancial (SmartBank),SMBK,0,,0,3,1,,1,2.5,BUY
+American Software,AMSWA,0,,0,0,1,,0,4.0,BUY
+Potbelly Corporation,PBPB,0,,0,0,7,,0,22.0,BUY
+LoveSac,LOVE,0,,0,0,5,,0,16.0,BUY
+Poseida Therapeutics,PSTX,0,,0,0,1,,0,4.0,BUY
+Marine Products Corporation,MPX,0,,0,1,0,,0,1.0,SELL
+National CineMedia,NCMI,0,,0,0,6,,0,19.0,BUY
+Xeris Pharmaceuticals,XERS,0,,0,0,2,,0,7.0,BUY
+Carriage Services,CSV,0,,0,0,8,,0,25.0,BUY
+CapStar Financial,CSTR,0,,0,5,0,,0,1.0,SELL
+Bandwidth,BAND,0,,0,20,13,,0,2.857142857142860,BUY
+Precigen,PGEN,0,,0,0,9,,0,28.0,BUY
+Red River Bancshares,RRBI,0,,2,0,5,,0,2.2857142857142900,BUY
+Alta Equipment Group,ALTG,0,,0,0,1,,0,4.0,BUY
+Tactile Medical,TCMD,0,,0,0,6,,0,19.0,BUY
+DocGo,DCGO,0,,1,0,2,,0,1.75,BUY
+GrafTech,EAF,0,,0,4,5,,0,4.0,BUY
+LiveVox,LVOX,0,,2,0,8,,0,3.5714285714285700,BUY
+Anika Therapeutics,ANIK,0,,0,1,1,,0,2.5,BUY
+8x8,EGHT,0,,6,22,21,,0,2.097560975609760,BUY
+Gannett,GCI,1,,2,3,2,,0,0.7692307692307690,SELL
+iRobot,IRBT,0,,4,0,3,,0,0.7692307692307690,SELL
+Zumiez,ZUMZ,1,,1,0,0,,0,0.14285714285714300,SELL
+PlayAGS,AGS,0,,1,0,4,,0,3.25,BUY
+TrueCar,TRUE,0,,0,2,1,,0,2.0,BUY
+OppFi,OPFI,0,,3,0,2,,0,0.7,SELL
+Harrow Health,HROW,0,,0,0,8,,0,25.0,BUY
+Mid Penn Bancorp,MPB,0,,2,0,4,,0,1.8571428571428600,BUY
+Core Scientific,CORZQ,0,,1,0,2,,0,1.75,BUY
+MasterCraft Boat,MCFT,0,,1,4,3,,0,1.75,BUY
+Macatawa Bank,MCBC,0,,0,0,2,,0,7.0,BUY
+Backblaze,BLZE,0,,0,0,3,,0,10.0,BUY
+23andMe,ME,0,,2,0,4,,0,1.8571428571428600,BUY
+Daktronics,DAKT,0,,0,0,1,,0,4.0,BUY
+Enterprise Bancorp,EBTC,0,,1,0,2,,0,1.75,BUY
+iHeartMedia,IHRT,0,,3,3,1,,0,0.5384615384615380,SELL
+Nautilus Biotechnology,NAUT,0,,1,0,4,,0,3.25,BUY
+Heron Therapeutics,HRTX,0,,1,0,4,,0,3.25,BUY
+Nature's Sunshine Products,NATR,0,,0,0,2,,0,7.0,BUY
+Guaranty Bancshares,GNTY,0,,0,0,1,,0,4.0,BUY
+Weight Watchers,WW,2,,1,4,3,,0,1.2608695652173900,BUY
+Rackspace Technology,RXT,0,,2,4,0,,0,0.45454545454545500,SELL
+Dynamic Materials Corporation,BOOM,0,,5,0,11,,0,2.125,BUY
+Solaris Oilfield Infrastructure,SOI,0,,0,2,1,,0,2.0,BUY
+Spok Holdings,SPOK,0,,1,0,4,,0,3.25,BUY
+Viemed Healthcare,VMD,0,,0,0,2,,0,7.0,BUY
+Genesco,GCO,0,,0,0,3,,0,10.0,BUY
+Limoneira,LMNR,0,,0,0,2,,0,7.0,BUY
+Willis Lease Finance Corporation,WLFC,0,,0,0,0,,0,1.0,SELL
+Civeo,CVEO,0,,0,0,6,,0,19.0,BUY
+Ascend Wellness (AWH),AAWH,0,,0,0,1,,0,4.0,BUY
+Tellurian,TELL,0,,1,0,6,,0,4.75,BUY
+Bridgewater Bancshares,BWB,0,,0,0,1,,0,4.0,BUY
+ON24,ONTF,1,,2,3,4,,0,1.2307692307692300,BUY
+Investors Title Company,ITIC,0,,1,0,0,,0,0.25,SELL
+RBB Bancorp,RBB,0,,0,0,0,,0,1.0,SELL
+Build-A-Bear,BBW,0,,0,0,3,,0,10.0,BUY
+IBEX,IBEX,0,,3,0,8,,0,2.5,BUY
+Aaron's,AAN,0,,1,2,2,,0,1.5,BUY
+Jakks Pacific,JAKK,0,,0,0,3,,0,10.0,BUY
+Park-Ohio Holdings,PKOH,0,,3,0,2,,0,0.7,SELL
+Semler Scientific,SMLR,1,,2,3,4,,5,2.3846153846153800,BUY
+RE/MAX Holdings,RMAX,0,,2,2,1,,0,0.6666666666666670,SELL
+Akebia Therapeutics,AKBA,0,,0,0,2,,0,7.0,BUY
+Forge Global,FRGE,0,,2,0,2,,0,1.0,SELL
+American Well,AMWL,1,,2,3,4,,5,2.090909090909090,BUY
+Transphorm,TGAN,0,,0,0,2,,0,7.0,BUY
+Farmers &amp; Merchants Bancorp,FMAO,0,,2,4,0,,0,0.45454545454545500,SELL
+Primis Financial,FRST,0,,0,0,7,,0,22.0,BUY
+American Vanguard,AVD,0,,1,0,2,,0,1.75,BUY
+Weyco Group,WEYS,0,,0,0,1,,0,4.0,BUY
+ACNB Corporation,ACNB,0,,0,0,1,,0,4.0,BUY
+Home Bancorp,HBCP,0,,2,0,3,,0,1.4285714285714300,BUY
+The Honest Company,HNST,0,,2,0,8,,0,3.5714285714285700,BUY
+Innodata,INOD,0,,0,0,0,,0,1.0,SELL
+Northwest Pipe Company,NWPX,0,,0,0,1,,0,4.0,BUY
+Lands' End,LE,1,,2,3,4,,0,1.2307692307692300,BUY
+Sanara MedTech,SMTI,0,,1,0,5,,0,4.0,BUY
+CompX International,CIX,0,,0,0,3,,0,10.0,BUY
+Solid Power,SLDP,0,,0,0,3,,0,10.0,BUY
+Tenaya Therapeutics,TNYA,0,,0,0,7,,0,22.0,BUY
+Financial Institutions,FISI,0,,0,0,1,,0,4.0,BUY
+Bank of Marin Bancorp,BMRC,0,,0,0,2,,0,7.0,BUY
+Playstudios,MYPS,0,,0,0,4,,0,13.0,BUY
+West Bancorporation,WTBA,0,,0,0,0,,0,1.0,SELL
+Park Aerospace,PKE,0,,1,0,1,,0,1.0,SELL
+Cooper Standard,CPS,0,,0,0,1,,0,4.0,BUY
+Citizens &amp; Northern Corp,CZNC,0,,4,0,1,,0,0.3076923076923080,SELL
+Senseonics Holdings,SENS,0,,1,0,1,,0,1.0,SELL
+Penseco Financial Services,PFIS,0,,2,0,7,,0,3.142857142857140,BUY
+Sutro Biopharma,STRO,0,,0,0,4,,0,13.0,BUY
+Telos,TLS,1,,2,3,4,,0,1.2307692307692300,BUY
+WideOpenWest,WOW,0,,1,1,2,,0,1.6,BUY
+Rayonier Advanced Materials,RYAM,0,,7,0,6,,0,0.8636363636363640,SELL
+El Pollo Loco,LOCO,1,,2,3,4,,5,2.3846153846153800,BUY
+Radiant Logistics,RLGT,0,,0,0,2,,0,7.0,BUY
+Rimini Street,RMNI,0,,1,0,4,,0,3.25,BUY
+2seventy bio,TSVT,0,,0,0,2,,0,7.0,BUY
+First Business Financial Services,FBIZ,0,,0,1,2,,0,4.0,BUY
+Tabula Rasa HealthCare,TRHC,0,,6,0,4,,0,0.6842105263157900,SELL
+Sierra Bancorp,BSRR,0,,0,0,2,,0,7.0,BUY
+TScan Therapeutics,TCRX,0,,0,0,3,,0,10.0,BUY
+Greenhill,GHL,0,,1,2,0,,0,0.5,SELL
+Newtek,NEWT,0,,1,0,3,,0,2.5,BUY
+Dave Inc.,DAVE,0,,3,0,1,,0,0.4,SELL
+Orrstown Financial Services,ORRF,0,,0,0,0,,0,1.0,SELL
+Akoya Biosciences,AKYA,0,,0,0,2,,0,7.0,BUY
+Latham Group,SWIM,0,,12,0,0,,0,0.02702702702702700,SELL
+Quad,QUAD,1,,2,3,2,,0,0.7692307692307690,SELL
+GoHealth,GOCO,1,,2,3,3,,0,1.0,SELL
+Microvast,MVST,1,,2,3,4,,0,1.2307692307692300,BUY
+SEACOR Marine,SMHI,0,,0,0,2,,0,7.0,BUY
+NI Holdings,NODK,0,,0,0,0,,0,1.0,SELL
+NACCO Industries,NC,0,,0,0,1,,0,4.0,BUY
+Tile Shop Holdings,TTSH,0,,0,0,0,,0,1.0,SELL
+Traeger,COOK,1,,2,3,4,,0,1.2307692307692300,BUY
+CSI Compressco,CCLP,0,,2,0,3,,0,1.4285714285714300,BUY
+OptimizeRx,OPRX,0,,3,0,6,,0,1.9,BUY
+Eastman Kodak Company,KODK,0,,2,0,1,,0,0.5714285714285710,SELL
+Scilex Holding,SCLX,0,,0,0,2,,0,7.0,BUY
+Nathan's Famous,NATH,0,,1,0,0,,0,0.25,SELL
+Enanta Pharmaceuticals,ENTA,0,,1,4,3,,0,1.75,BUY
+Utah Medical Products,UTMD,0,,0,0,1,,0,4.0,BUY
+Agenus,AGEN,2,,2,4,11,,0,2.0384615384615400,BUY
+Southern First Bancshares,SFST,0,,0,0,1,,0,4.0,BUY
+BigBear.ai,BBAI,0,,0,2,2,,0,3.0,BUY
+Newegg,NEGG,0,,0,0,3,,0,10.0,BUY
+Adicet Bio,ACET,0,,0,3,4,,0,4.0,BUY
+Cardlytics,CDLX,0,,6,0,3,,0,0.5263157894736840,SELL
+First Bancorp,FNLC,0,,0,0,0,,0,1.0,SELL
+C4 Therapeutics,CCCC,0,,0,0,3,,0,10.0,BUY
+Unity Bancorp,UNTY,0,,0,0,1,,0,4.0,BUY
+Ayr Wellness,AYRWF,0,,1,0,0,,0,0.25,SELL
+Erasca,ERAS,0,,1,1,4,,0,2.8,BUY
+Northrim BanCorp,NRIM,0,,0,0,2,,0,7.0,BUY
+Sterling Bancorp,SBT,0,,0,0,1,,0,4.0,BUY
+L.B. Foster,FSTR,1,,0,0,0,,0,0.25,SELL
+GEN Restaurant Group,GENK,0,,0,0,1,,0,4.0,BUY
+First Internet Bancorp,INBK,0,,1,0,0,,0,0.25,SELL
+MVB Financial,MVBF,0,,0,4,7,,0,5.2,BUY
+Willdan Group,WLDN,0,,0,0,2,,0,7.0,BUY
+Angel Oak REIT,AOMR,0,,0,0,3,,0,10.0,BUY
+Waterstone Financial,WSBF,0,,0,0,0,,0,1.0,SELL
+Offerpad,OPAD,0,,0,3,2,,0,2.5,BUY
+Third Coast Bancshares,TCBX,0,,0,0,3,,0,10.0,BUY
+Ooma,OOMA,1,,2,3,5,,0,1.4615384615384600,BUY
+Hooker Furniture,HOFT,0,,1,0,3,,0,2.5,BUY
+Luna Innovations,LUNA,1,,2,1,3,,5,2.3636363636363600,BUY
+AMMO,POWW,1,,0,0,2,,0,1.75,BUY
+J.Jill,JILL,1,,2,3,6,,0,1.6923076923076900,BUY
+Monte Rosa Therapeutics,GLUE,0,,0,0,2,,0,7.0,BUY
+NL Industries,NL,1,,2,3,4,,0,1.2307692307692300,BUY
+Matrix Service,MTRX,0,,0,0,4,,0,13.0,BUY
+Bank7,BSVN,0,,0,0,4,,0,13.0,BUY
+Civista Bancshares,CIVB,0,,0,0,3,,0,10.0,BUY
+HF Foods Group,HFFG,0,,1,0,1,,0,1.0,SELL
+Orange County Bancorp,OBT,0,,1,0,0,,0,0.25,SELL
+Coherus BioSciences,CHRS,0,,0,1,6,,0,10.0,BUY
+Hallador Energy Company,HNRG,0,,0,1,0,,0,1.0,SELL
+ShotSpotter,SSTI,0,,3,0,5,,0,1.6,BUY
+The Children's Place,PLCE,1,,0,0,4,,0,3.25,BUY
+Inspired Entertainment,INSE,1,,2,3,5,,0,1.4615384615384600,BUY
+Priority Technology Holdings,PRTH,0,,0,1,2,,0,4.0,BUY
+Accuray,ARAY,0,,1,0,1,,0,1.0,SELL
+Red Violet,RDVT,0,,1,0,2,,0,1.75,BUY
+AdTheorent,ADTH,0,,1,0,6,,0,4.75,BUY
+Ranger Energy Services,RNGR,0,,2,0,1,,0,0.5714285714285710,SELL
+eGain,EGAN,2,,2,1,1,,0,0.8695652173913040,SELL
+Kopin Corporation,KOPN,0,,0,0,3,,0,10.0,BUY
+Aeva Technologies,AEVA,0,,0,0,2,,0,7.0,BUY
+HomeStreet Bank,HMST,0,,2,0,1,,0,0.5714285714285710,SELL
+FutureFuel,FF,0,,0,0,1,,0,4.0,BUY
+Graham Corporation,GHM,0,,1,0,4,,0,3.25,BUY
+MISTRAS Group,MG,0,,0,0,3,,0,10.0,BUY
+Eos Energy Enterprises,EOSE,0,,0,0,3,,0,10.0,BUY
+Vera Bradley,VRA,0,,1,0,5,,0,4.0,BUY
+Regional Management,RM,0,,0,4,2,,0,2.2,BUY
+Intrepid Potash,IPI,0,,2,0,0,,0,0.14285714285714300,SELL
+908 Devices,MASS,1,,2,3,4,,0,1.2307692307692300,BUY
+RumbleON,RMBL,0,,0,0,3,,0,10.0,BUY
+AngioDynamics,ANGO,0,,0,0,8,,0,25.0,BUY
+Southern States Bancshares,SSBK,0,,0,1,0,,0,1.0,SELL
+Puma Biotechnology,PBYI,0,,0,0,1,,0,4.0,BUY
+Forum Energy Technologies,FET,0,,1,0,0,,0,0.25,SELL
+Superior Group of Companies,SGC,0,,0,0,2,,0,7.0,BUY
+G1 Therapeutics,GTHX,0,,0,0,5,,0,16.0,BUY
+PCB Bancorp,PCB,0,,0,0,0,,0,1.0,SELL
+Destination XL,DXLG,1,,2,3,4,,5,2.3846153846153800,BUY
+Kodiak Sciences,KOD,0,,4,17,2,,0,0.8,SELL
+Yellow Corporation,YELLQ,1,,2,3,4,,5,2.3846153846153800,BUY
+Arteris,AIP,1,,2,3,4,,5,2.3846153846153800,BUY
+Gencor Industries,GENC,0,,0,0,1,,0,4.0,BUY
+"NN, Inc.",NNBR,0,,0,0,2,,0,7.0,BUY
+BayCom (United Business Bank),BCML,0,,0,0,0,,0,1.0,SELL
+Porch Group,PRCH,0,,3,0,3,,0,1.0,SELL
+Amplify Energy,AMPY,0,,0,0,2,,0,7.0,BUY
+Southland Holdings,SLND,0,,2,1,1,,0,0.625,SELL
+Kaltura,KLTR,0,,2,0,1,,0,0.5714285714285710,SELL
+Asure Software,ASUR,0,,3,0,9,,0,2.8,BUY
+Smith-Midland,SMID,0,,1,0,0,,0,0.25,SELL
+Clarus,CLAR,0,,1,2,4,,0,2.5,BUY
+Escalade Sports,ESCA,0,,1,0,2,,0,1.75,BUY
+NuScale Power,SMR,0,,0,0,6,,0,19.0,BUY
+Lifecore Biomedical,LFCR,0,,0,0,1,,0,4.0,BUY
+Tillys,TLYS,1,,2,3,4,,0,1.2307692307692300,BUY
+Lantronix,LTRX,0,,0,0,6,,0,19.0,BUY
+Hippo,HIPO,1,,2,2,2,,0,0.75,SELL
+Ocwen,OCN,1,,2,3,4,,5,2.3846153846153800,BUY
+Blade Air Mobility,BLDE,0,,0,0,1,,0,4.0,BUY
+Fiesta Restaurant Group,FRGI,0,,0,0,4,,0,13.0,BUY
+Energy Vault,NRGV,0,,1,1,4,,0,2.8,BUY
+Codorus Valley Bancorp,CVLY,0,,0,0,1,,0,4.0,BUY
+Iteris,ITI,0,,0,0,3,,0,10.0,BUY
+Information Services Group,III,0,,0,0,5,,0,16.0,BUY
+Quantum-Si,QSI,0,,0,0,2,,0,7.0,BUY
+Commercial Vehicle Group (CVG),CVGI,0,,0,0,1,,0,4.0,BUY
+Sezzle,SEZL,0,,3,0,12,,0,3.7,BUY
+Timberland Bancorp,TSBK,0,,0,0,0,,0,1.0,SELL
+Sleep Number,SNBR,1,,2,3,4,,5,2.3846153846153800,BUY
+Performant Financial,PFMT,0,,0,0,1,,0,4.0,BUY
+Vanda Pharmaceuticals,VNDA,0,,1,0,0,,0,0.25,SELL
+LivePerson,LPSN,0,,1,0,0,,0,0.25,SELL
+MiX Telematics,MIXT,0,,2,0,5,,0,2.2857142857142900,BUY
+Twin Disc,TWIN,0,,1,0,4,,0,3.25,BUY
+Alico,ALCO,0,,4,0,6,,0,1.4615384615384600,BUY
+Rigel Pharmaceuticals,RIGL,0,,0,0,6,,0,19.0,BUY
+RCM Technologies,RCMT,0,,0,0,1,,0,4.0,BUY
+ThredUp,TDUP,0,,1,0,8,,0,6.25,BUY
+Sight Sciences,SGHT,0,,1,4,1,,0,1.0,SELL
+Augmedix,AUGX,0,,2,0,6,,0,2.7142857142857100,BUY
+Rekor Systems,REKR,0,,0,0,4,,0,13.0,BUY
+Stoke Therapeutics,STOK,0,,0,0,7,,0,22.0,BUY
+Gritstone bio,GRTS,0,,0,0,2,,0,7.0,BUY
+Central Valley Community Bancorp,CVCY,0,,0,1,3,,0,5.5,BUY
+Ponce Financial Group,PDLB,1,,2,3,4,,5,2.3846153846153800,BUY
+Plumas Bancorp,PLBC,0,,4,0,5,,0,1.2307692307692300,BUY
+Clipper Realty,CLPR,0,,3,0,3,,0,1.0,SELL
+Parke Bancorp,PKBK,0,,0,0,0,,0,1.0,SELL
+Omeros Corporation,OMER,0,,1,0,0,,0,0.25,SELL
+Middlefield Banc,MBCN,0,,0,0,0,,0,1.0,SELL
+Geospace Technologies,GEOS,0,,0,0,10,,0,31.0,BUY
+Innovid,CTV,1,,1,0,3,,0,1.4285714285714300,BUY
+Trinseo,TSE,1,,1,0,0,,0,0.14285714285714300,SELL
+Rocky Brands,RCKY,0,,1,0,3,,0,2.5,BUY
+CPI Card Group,PMTS,0,,0,0,1,,0,4.0,BUY
+Bankwell Financial Group,BWFG,0,,0,0,2,,0,7.0,BUY
+Outbrain,OB,0,,0,0,2,,0,7.0,BUY
+Omega Therapeutics,OMGA,0,,3,0,7,,0,2.2,BUY
+InfuSystem,INFU,0,,2,0,8,,0,3.5714285714285700,BUY
+Ouster,OUST,0,,0,0,4,,0,13.0,BUY
+Princeton Bancorp,BPRN,0,,0,0,3,,0,10.0,BUY
+California BanCorp,CALB,0,,0,0,1,,0,4.0,BUY
+Redwire,RDW,0,,0,0,4,,0,13.0,BUY
+Hyliion,HYLN,0,,2,2,0,,0,0.3333333333333330,SELL
+Turtle Beach Corp,HEAR,0,,0,0,2,,0,7.0,BUY
+Vacasa,VCSA,1,,2,3,4,,0,1.2307692307692300,BUY
+Stereotaxis,STXS,0,,0,0,6,,0,19.0,BUY
+Desktop Metal,DM,0,,1,0,2,,0,1.75,BUY
+American Public Education,APEI,1,,2,3,4,,5,2.3846153846153800,BUY
+Adverum Biotechnologies,ADVM,0,,1,0,4,,0,3.25,BUY
+Virco Manufacturing,VIRC,0,,2,0,1,,0,0.5714285714285710,SELL
+eHealth,EHTH,0,,2,4,2,,0,1.0,SELL
+FibroGen,FGEN,1,,4,0,0,,0,0.0625,SELL
+Karyopharm Therapeutics,KPTI,0,,0,10,20,,0,6.454545454545450,BUY
+The RealReal,REAL,1,,2,3,4,,5,2.3846153846153800,BUY
+Codexis,CDXS,0,,0,0,6,,0,19.0,BUY
+System1,SST,1,,2,3,1,,5,1.6923076923076900,BUY
+Rani Therapeutics,RANI,0,,0,0,4,,0,13.0,BUY
+Jushi Holdings,JUSHF,1,,2,3,4,,5,2.3846153846153800,BUY
+Syros Pharmaceuticals,SYRS,0,,0,0,3,,0,10.0,BUY
+Voxx International,VOXX,0,,0,0,2,,0,7.0,BUY
+Biodesix,BDSX,0,,0,0,1,,0,4.0,BUY
+Gossamer Bio,GOSS,0,,2,0,6,,0,2.7142857142857100,BUY
+Butterfly Network,BFLY,0,,0,0,0,,0,1.0,SELL
+BCB Bancorp,BCBP,0,,0,2,1,,0,2.0,BUY
+Lifetime Brands,LCUT,0,,1,0,8,,0,6.25,BUY
+Motorcar Parts of America,MPAA,0,,1,0,0,,0,0.25,SELL
+SelectQuote,SLQT,0,,1,0,3,,0,2.5,BUY
+ESSA Bancorp,ESSA,0,,6,4,7,,0,1.28125,BUY
+Aquestive Therapeutics,AQST,0,,0,0,2,,0,7.0,BUY
+RGC Resources,RGCO,0,,2,0,1,,0,0.5714285714285710,SELL
+LCNB,LCNB,1,,2,3,5,,0,1.4615384615384600,BUY
+HireQuest,HQI,0,,3,0,1,,0,0.4,SELL
+orion-group-holdings,ORN,0,,0,0,1,,0,4.0,BUY
+Townsquare Media,TSQ,0,,0,0,1,,0,4.0,BUY
+BlackSky Technology,BKSY,0,,0,0,4,,0,13.0,BUY
+1stdibs.Com,DIBS,0,,0,0,1,,0,4.0,BUY
+Provident Bancorp,PVBC,0,,0,1,2,,0,4.0,BUY
+Universal Stainless & Alloy Products,USAP,0,,0,0,3,,0,10.0,BUY
+bluebird bio,BLUE,0,,1,6,5,,0,2.2,BUY
+StarTek,SRT,0,,2,0,4,,0,1.8571428571428600,BUY
+Identiv,INVE,0,,0,0,4,,0,13.0,BUY
+Planet13,PLTH.CN,0,,2,13,1,,0,0.85,SELL
+Western New England Bancorp,WNEB,0,,0,0,1,,0,4.0,BUY
+Rigetti Computing,RGTI,0,,1,0,5,,0,4.0,BUY
+Comtech Telecommunications,CMTL,0,,1,0,1,,0,1.0,SELL
+Urban One,UONE,0,,2,0,1,,0,0.5714285714285710,SELL
+Vaxart,VXRT,1,,2,3,2,,0,0.7692307692307690,SELL
+Hawthorn Bancshares,HWBK,0,,0,0,0,,0,1.0,SELL
+Heritage Insurance,HRTG,2,,1,4,7,,0,1.7826086956521700,BUY
+C&amp;F Financial Corporation,CFFI,0,,1,0,0,,0,0.25,SELL
+PrimeEnergy Resources,PNRG,0,,0,0,0,,0,1.0,SELL
+Summit Midstream,SMLP,0,,2,0,0,,0,0.14285714285714300,SELL
+Lifeway Foods,LWAY,0,,0,1,3,,0,5.5,BUY
+Mondee,MOND,0,,0,1,4,,0,7.0,BUY
+WM Technology,MAPS,0,,1,0,2,,0,1.75,BUY
+eMagin,EMAN,0,,0,0,6,,0,19.0,BUY
+Hyzon Motors,HYZN,0,,0,8,2,,0,1.6666666666666700,BUY
+Investar Holding,ISTR,0,,0,0,3,,0,10.0,BUY
+PFSweb,PFSW,0,,0,0,1,,0,4.0,BUY
+Acme United,ACU,0,,1,0,2,,0,1.75,BUY
+National Bankshares,NKSH,0,,0,0,0,,0,1.0,SELL
+Inogen,INGN,0,,2,1,7,,0,2.875,BUY
+Duluth Holdings,DLTH,0,,1,0,4,,0,3.25,BUY
+TELA Bio,TELA,0,,0,0,3,,0,10.0,BUY
+Outset Medical,OM,0,,1,0,2,,0,1.75,BUY
+Mammoth Energy Services,TUSK,0,,0,0,2,,0,7.0,BUY
+Ames National Corp.,ATLO,0,,1,0,1,,0,1.0,SELL
+Vericity,VERY,0,,5,0,2,,0,0.4375,SELL
+Tingo Group,TIO,0,,0,0,0,,0,1.0,SELL
+Virginia National Bankshares,VABK,0,,1,1,0,,0,0.4,SELL
+Prelude Therapeutics,PRLD,0,,0,0,1,,0,4.0,BUY
+ESS Tech,GWH,0,,0,1,2,,0,4.0,BUY
+Hurco Companies,HURC,0,,0,0,0,,0,1.0,SELL
+Whole Earth Brands,FREE,0,,2,0,3,,0,1.4285714285714300,BUY
+Canoo,GOEV,0,,0,0,1,,0,4.0,BUY
+Full House Resorts,FLL,0,,0,1,1,,0,2.5,BUY
+The Original BARK Company,BARK,0,,0,3,1,,0,1.75,BUY
+Manitex International,MNTX,0,,0,0,6,,0,19.0,BUY
+First Guaranty Bancshares,FGBI,0,,0,0,0,,0,1.0,SELL
+Big Lots,BIG,0,,7,0,0,,0,0.045454545454545500,SELL
+Red Robin,RRGB,0,,0,0,1,,0,4.0,BUY
+Graphite Bio,GRPH,0,,1,5,2,,0,1.3333333333333300,BUY
+Evans Bancorp,EVBN,0,,0,0,0,,0,1.0,SELL
+Blink Charging,BLNK,0,,0,0,4,,0,13.0,BUY
+Paysign,PAYS,0,,0,0,4,,0,13.0,BUY
+Tredegar,TG,0,,0,0,0,,0,1.0,SELL
+Flexsteel Industries,FLXS,0,,0,0,0,,0,1.0,SELL
+The Oncology Institute,TOI,0,,0,0,5,,0,16.0,BUY
+Terran Orbital,LLAP,0,,1,1,3,,0,2.2,BUY
+Spire Global,SPIR,0,,1,0,5,,0,4.0,BUY
+First Western Financial,MYFW,0,,1,0,1,,0,1.0,SELL
+Latch,LTCH,0,,1,0,0,,0,0.25,SELL
+Vor Biopharma,VOR,0,,0,0,5,,0,16.0,BUY
+Peoples Bancorp of North Carolina,PEBK,0,,0,0,0,,0,1.0,SELL
+Alliance Entertainment,AENT,0,,0,0,2,,0,7.0,BUY
+Silvercrest Asset Management Group,SAMG,0,,0,0,3,,0,10.0,BUY
+Solo Brands,DTC,1,,1,0,2,,0,1.0,SELL
+CarParts.com,PRTS,0,,0,0,1,,0,4.0,BUY
+OP Bancorp (Open Bank),OPBK,0,,0,0,2,,0,7.0,BUY
+Penns Woods Bancorp,PWOD,0,,0,0,0,,0,1.0,SELL
+FinWise Bancorp,FINW,0,,2,0,5,,0,2.2857142857142900,BUY
+FAT Brands,FAT,2,,2,4,4,,5,1.8076923076923100,BUY
+KLX Energy Services,KLXE,0,,0,0,4,,0,13.0,BUY
+Computer Programs and Systems,CPSI,0,,0,2,1,,0,2.0,BUY
+Saga Communications,SGA,0,,0,0,1,,0,4.0,BUY
+OptiNose,OPTN,0,,1,0,5,,0,4.0,BUY
+Allbirds,BIRD,1,,2,3,4,,0,1.2307692307692300,BUY
+GrowGeneration,GRWG,0,,1,0,2,,0,1.75,BUY
+Citizens Inc,CIA,0,,2,0,0,,0,0.14285714285714300,SELL
+BBX Capital Corporation,BBXIA,0,,1,0,0,,0,0.25,SELL
+Cato Fashion,CATO,0,,0,0,1,,0,4.0,BUY
+Seres Therapeutics,MCRB,0,,1,0,7,,0,5.5,BUY
+Alto Ingredients,ALTO,1,,2,3,4,,0,1.2307692307692300,BUY
+MariMed,MRMD,1,,2,3,4,,0,1.2307692307692300,BUY
+inTEST Corporation,INTT,0,,3,0,4,,0,1.3,BUY
+MainStreet Bancshares,MNSB,0,,1,1,0,,0,0.4,SELL
+The Joint Corp.,JYNT,0,,2,3,1,,0,0.7,SELL
+LiveOne,LVO,0,,0,0,2,,0,7.0,BUY
+Upland Software,UPLD,0,,2,2,1,,0,0.6666666666666670,SELL
+Expensify,EXFY,0,,2,4,2,,0,1.0,SELL
+Lakeland Industries,LAKE,0,,0,0,5,,0,16.0,BUY
+ZeroFox,ZFOX,0,,0,1,1,,0,2.5,BUY
+Sportsman's Warehouse,SPWH,0,,0,0,0,,0,1.0,SELL
+Bassett Furniture,BSET,0,,1,0,2,,0,1.75,BUY
+PCTEL,PCTI,0,,0,1,0,,0,1.0,SELL
+Vertex Energy,VTNR,0,,1,4,1,,0,1.0,SELL
+Aemetis,AMTX,0,,0,1,3,,0,5.5,BUY
+Quest Resource Holding,QRHC,0,,0,0,2,,0,7.0,BUY
+Xtant Medical,XTNT,0,,0,0,5,,0,16.0,BUY
+Union Bankshares,UNB,0,,0,0,0,,0,1.0,SELL
+Fonar Corporation,FONR,0,,2,0,1,,0,0.5714285714285710,SELL
+Generation Bio,GBIO,1,,2,4,2,,0,0.7857142857142860,SELL
+Richardson Electronics,RELL,0,,1,0,0,,0,0.25,SELL
+Bright Health,BHG,0,,3,0,2,,0,0.7,SELL
+Hanover Bancorp,HNVR,0,,0,0,1,,0,4.0,BUY
+Phunware,PHUN,0,,0,0,5,,0,16.0,BUY
+First Northwest Bancorp,FNWB,0,,0,1,0,,0,1.0,SELL
+BankFinancial,BFIN,0,,0,1,0,,0,1.0,SELL
+1-800-PetMeds,PETS,0,,1,0,1,,0,1.0,SELL
+Partners Bancorp,PTRS,0,,1,0,1,,0,1.0,SELL
+Bakkt Holdings,BKKT,0,,1,0,1,,0,1.0,SELL
+Purple Innovation,PRPL,0,,0,3,2,,0,2.5,BUY
+Markforged,MKFG,0,,0,0,0,,0,1.0,SELL
+Skillz,SKLZ,0,,0,3,2,,0,2.5,BUY
+ARC Document Solutions,ARC,0,,0,0,0,,0,1.0,SELL
+Foghorn Therapeutics,FHTX,0,,0,1,3,,0,5.5,BUY
+Richmond Mutual Bancorporation,RMBI,0,,0,0,0,,0,1.0,SELL
+The ONE Group Hospitality,STKS,0,,0,0,2,,0,7.0,BUY
+Satellogic,SATL,0,,1,0,0,,0,0.25,SELL
+Cambium Networks,CMBM,0,,2,7,16,,0,4.0,BUY
+Inovio Pharmaceuticals,INO,0,,1,0,3,,0,2.5,BUY
+Pixelworks,PXLW,0,,0,0,1,,0,4.0,BUY
+Oportun Financial,OPRT,0,,2,0,6,,0,2.7142857142857100,BUY
+Travelzoo,TZOO,2,,2,4,9,,0,1.8076923076923100,BUY
+Nektar Therapeutics,NKTR,0,,4,9,2,,0,0.7272727272727270,SELL
+Conn's,CONN,0,,0,0,4,,0,13.0,BUY
+NGM Biopharmaceuticals,NGM,0,,0,0,2,,0,7.0,BUY
+TPI Composites,TPIC,0,,2,9,4,,0,1.375,BUY
+PowerFleet,PWFL,0,,0,0,2,,0,7.0,BUY
+BioXcel Therapeutics,BTAI,0,,0,0,2,,0,7.0,BUY
+Ohio Valley Banc Corp,OVBC,0,,0,0,0,,0,1.0,SELL
+Friedman Industries,FRD,0,,4,0,1,,0,0.3076923076923080,SELL
+ChromaDex,CDXC,0,,0,0,1,,0,4.0,BUY
+Allakos,ALLK,0,,0,0,2,,0,7.0,BUY
+Atara Biotherapeutics,ATRA,0,,1,0,0,,0,0.25,SELL
+BG Staffing,BGSF,0,,0,0,2,,0,7.0,BUY
+Ultralife Corporation,ULBI,0,,0,0,1,,0,4.0,BUY
+Root Insurance,ROOT,0,,1,7,1,,0,1.0,SELL
+Universal Electronics,UEIC,1,,2,3,4,,5,2.3846153846153800,BUY
+Advanced Emissions Solutions,ADES,0,,0,0,4,,0,13.0,BUY
+Big 5 Sporting Goods,BGFV,0,,0,1,0,,0,1.0,SELL
+LuxUrban Hotels,LUXH,1,,2,3,4,,5,2.3846153846153800,BUY
+Vuzix,VUZI,0,,0,1,1,,0,2.5,BUY
+Seer,SEER,0,,1,0,4,,0,3.25,BUY
+Landmark Bancorp,LARK,0,,2,0,1,,0,0.5714285714285710,SELL
+Westwood Holdings Group,WHG,0,,2,0,1,,0,0.5714285714285710,SELL
+Zevia,ZVIA,0,,3,0,5,,0,1.6,BUY
+Perma-Fix Environmental Services,PESI,0,,0,0,0,,0,1.0,SELL
+Unifi,UFI,0,,2,0,1,,0,0.5714285714285710,SELL
+Riverview Bancorp,RVSB,0,,2,0,2,,0,1.0,SELL
+ContextLogic (wish.com),WISH,0,,0,2,1,,0,2.0,BUY
+Babcock &amp; Wilcox,BW,0,,2,0,3,,0,1.4285714285714300,BUY
+Noodles &amp; Company,NDLS,0,,0,1,1,,0,2.5,BUY
+AXT Inc,AXTI,0,,0,0,3,,0,10.0,BUY
+a.k.a. Brands,AKA,0,,0,6,1,,0,1.4285714285714300,BUY
+Intevac,IVAC,0,,2,1,6,,0,2.5,BUY
+Devolver Digital,DEVO.L,0,,0,1,1,,0,2.5,BUY
+Provident Financial Holdings,PROV,0,,0,0,0,,0,1.0,SELL
+Celularity,CELU,0,,1,0,1,,0,1.0,SELL
+Century Casinos,CNTY,0,,1,2,1,,0,1.0,SELL
+Skillsoft,SKIL,0,,0,0,5,,0,16.0,BUY
+Blue Apron Holdings,APRN,0,,2,0,4,,0,1.8571428571428600,BUY
+CytomX Therapeutics,CTMX,0,,0,2,1,,0,2.0,BUY
+GeneDx Holdings,WGS,0,,0,0,0,,0,1.0,SELL
+PhenomeX,CELL,0,,2,0,5,,0,2.2857142857142900,BUY
+M-tron Industries,MPTI,0,,1,0,1,,0,1.0,SELL
+DHI Group,DHX,1,,2,3,2,,0,0.7692307692307690,SELL
+Taylor Devices,TAYD,0,,0,0,8,,0,25.0,BUY
+Neuronetics,STIM,0,,5,0,5,,0,1.0,SELL
+Sunlight Financial,SUNL,0,,0,0,3,,0,10.0,BUY
+Brightcove,BCOV,1,,2,3,4,,5,2.3846153846153800,BUY
+KVH Industries,KVHI,0,,0,0,1,,0,4.0,BUY
+VolitionRx,VNRX,0,,1,0,1,,0,1.0,SELL
+Apyx Medical,APYX,0,,1,0,5,,0,4.0,BUY
+Sangamo Therapeutics,SGMO,0,,1,3,3,,0,1.8571428571428600,BUY
+ReneSola,SOL,0,,1,1,2,,1,2.2,BUY
+Inotiv,NOTV,0,,1,0,2,,0,1.75,BUY
+Superior Industries International,SUP,0,,1,0,6,,0,4.75,BUY
+Sonida Senior Living,SNDA,0,,2,0,0,,0,0.14285714285714300,SELL
+PLBY Group (Playboy),PLBY,0,,0,3,2,,0,2.5,BUY
+ProPhase Labs,PRPH,2,,1,4,6,,0,1.6521739130434800,BUY
+Old Point Financial,OPOF,0,,0,0,0,,0,1.0,SELL
+Comscore,SCOR,1,,2,3,4,,0,1.2307692307692300,BUY
+MarketWise,MKTW,1,,2,3,3,,0,1.0,SELL
+The Container Store,TCS,0,,1,4,1,,0,1.0,SELL
+Surf Air Mobility,SRFM,0,,0,0,4,,0,13.0,BUY
+Territorial Bancorp,TBNK,0,,1,1,0,,0,0.4,SELL
+Nutex Health,NUTX,0,,0,0,8,,0,25.0,BUY
+Liberty TripAdvisor Holdings,LTRPA,0,,0,0,0,,0,1.0,SELL
+Flotek Industries,FTK,0,,1,0,3,,0,2.5,BUY
+Lulu's Fashion Lounge,LVLU,0,,0,0,0,,0,1.0,SELL
+CASI Pharmaceuticals,CASI,2,,2,4,6,,0,1.4615384615384600,BUY
+Aclaris Therapeutics,ACRS,0,,0,0,1,,0,4.0,BUY
+Emergent BioSolutions,EBS,0,,2,0,6,,0,2.7142857142857100,BUY
+INNOVATE Corp.,VATE,0,,1,0,3,,0,2.5,BUY
+AlloVir,ALVR,0,,0,0,2,,0,7.0,BUY
+Nine Energy Service,NINE,0,,1,0,3,,0,2.5,BUY
+Summit State Bank,SSBI,0,,1,0,1,,0,1.0,SELL
+Instil Bio,TIL,0,,0,1,2,,0,4.0,BUY
+Pathfinder Bancorp,PBHC,0,,3,0,1,,0,0.4,SELL
+Lifevantage,LFVN,0,,0,0,0,,0,1.0,SELL
+Via Renewables,VIA,0,,0,0,0,,0,1.0,SELL
+KORE,KORE,1,,0,2,2,,0,1.5,BUY
+Gulf Island Fabrication,GIFI,1,,2,3,4,,5,2.3846153846153800,BUY
+Ondas Holdings,ONDS,0,,0,1,3,,0,5.5,BUY
+TransAct Technologies,TACT,0,,0,0,0,,0,1.0,SELL
+Origin Materials,ORGN,0,,1,0,4,,0,3.25,BUY
+Lazydays Holdings,LAZY,0,,0,4,5,,0,2.5,BUY
+4Front Ventures,FFNTF,0,,0,0,0,,0,1.0,SELL
+Pro-Dex,PDEX,0,,0,0,1,,0,4.0,BUY
+Smart Sand,SND,0,,1,0,0,,0,0.25,SELL
+Gaia,GAIA,0,,1,0,1,,0,1.0,SELL
+Farmer Brothers,FARM,0,,2,0,6,,0,2.7142857142857100,BUY
+Profire Energy,PFIE,2,,1,4,9,,0,2.0434782608695700,BUY
+Vicarious Surgical,RBOT,0,,0,0,2,,0,7.0,BUY
+Natural Health Trends,NHTC,0,,0,0,0,,0,1.0,SELL
+Synchronoss,SNCR,1,,2,0,1,,0,0.4,SELL
+Genasys,GNSS,0,,0,0,2,,0,7.0,BUY
+Asensus Surgical,ASXC,0,,0,0,1,,0,4.0,BUY
+Spruce Power,SPRU,0,,1,0,3,,0,2.5,BUY
+LL Flooring,LL,0,,0,0,0,,0,1.0,SELL
+Siebert Financial,SIEB,0,,0,0,0,,0,1.0,SELL
+Lake Shore Bancorp,LSBK,0,,0,0,0,,0,1.0,SELL
+ImmunoPrecise Antibodies,IPA,0,,0,0,3,,0,10.0,BUY
+Signature Bank,SBNY,0,,0,0,2,,0,7.0,BUY
+Veritone,VERI,0,,1,0,0,,0,0.25,SELL
+Workhorse Group,WKHS,0,,1,0,4,,0,3.25,BUY
+Perma-Pipe International,PPIH,0,,0,0,0,,0,1.0,SELL
+Veru,VERU,0,,0,0,3,,0,10.0,BUY
+Tupperware Brands,TUP,0,,2,0,4,,0,1.8571428571428600,BUY
+TuSimple,TSP,0,,1,0,0,,0,0.25,SELL
+Danimer Scientific,DNMR,0,,0,0,1,,0,4.0,BUY
+Enzo Biochem,ENZ,0,,2,0,2,,0,1.0,SELL
+Rubicon Technologies,RBT,0,,1,1,1,,0,1.0,SELL
+Eagle Pharmaceuticals,EGRX,0,,2,0,0,,0,0.14285714285714300,SELL
+Village Bank and Trust Financial,VBFC,0,,0,0,0,,0,1.0,SELL
+Culp,CULP,0,,0,0,0,,0,1.0,SELL
+Reading International,RDI,0,,0,0,1,,0,4.0,BUY
+Lee Enterprises,LEE,0,,2,0,4,,0,1.8571428571428600,BUY
+Personalis,PSNL,0,,0,1,2,,0,4.0,BUY
+Edgio,EGIO,0,,2,0,2,,0,1.0,SELL
+Glatfelter,GLT,0,,0,0,0,,0,1.0,SELL
+Akoustis Technologies,AKTS,0,,0,1,5,,0,8.5,BUY
+Velo3D,VLD,0,,1,0,2,,0,1.75,BUY
+Smith Micro Software,SMSI,1,,0,1,7,,0,4.6,BUY
+DZS Inc,DZSI,0,,0,0,2,,0,7.0,BUY
+2U,TWOU,0,,2,7,3,,0,1.2142857142857100,BUY
+Fossil Group,FOSL,0,,0,0,0,,0,1.0,SELL
+Cutera,CUTR,0,,0,3,2,,0,2.5,BUY
+Doma,DOMA,0,,1,0,7,,0,5.5,BUY
+LightPath Technologies,LPTH,0,,0,0,3,,0,10.0,BUY
+Harte Hanks,HHS,0,,1,0,0,,0,0.25,SELL
+Eargo,EAR,0,,3,0,2,,0,0.7,SELL
+Steel Connect,STCN,0,,0,0,4,,0,13.0,BUY
+Stronghold Digital Mining,SDIG,0,,0,0,2,,0,7.0,BUY
+FreightCar America,RAIL,0,,1,0,0,,0,0.25,SELL
+Delta Apparel,DLA,0,,1,0,0,,0,0.25,SELL
+Societal CDMO,SCTL,0,,1,0,3,,0,2.5,BUY
+Broadwind,BWEN,1,,2,0,4,,0,1.3,BUY
+Katapult Holdings,KPLT,0,,3,0,1,,0,0.4,SELL
+Cytosorbents,CTSO,0,,0,0,5,,0,16.0,BUY
+EMCORE Corporation,EMKR,0,,0,0,4,,0,13.0,BUY
+GEE Group,JOB,0,,1,0,2,,0,1.75,BUY
+Precision BioSciences,DTIL,0,,1,0,1,,0,1.0,SELL
+XOS,XOS,0,,0,0,2,,0,7.0,BUY
+Vince Holding,VNCE,0,,1,0,1,,0,1.0,SELL
+Singular Genomics Systems,OMIC,0,,0,1,1,,0,2.5,BUY
+Hour Loop,HOUR,0,,1,0,4,,0,3.25,BUY
+DermTech,DMTK,0,,1,0,4,,0,3.25,BUY
+Hydrofarm,HYFM,0,,2,0,2,,0,1.0,SELL
+Astra Space,ASTR,0,,0,0,0,,0,1.0,SELL
+Kartoon Studios,TOON,0,,0,0,2,,0,7.0,BUY
+Knightscope,KSCP,0,,1,0,2,,0,1.75,BUY
+WeWork,WE,0,,2,0,4,,0,1.8571428571428600,BUY
+Bionano Genomics,BNGO,0,,0,0,2,,0,7.0,BUY
+Barnes &amp; Noble Education,BNED,0,,0,2,0,,0,1.0,SELL
+Usio,USIO,0,,1,0,3,,0,2.5,BUY
+Party City,PRTY,0,,1,0,1,,0,1.0,SELL
+Fluent,FLNT,0,,0,0,1,,0,4.0,BUY
+Mullen Automotive,MULN,0,,1,0,1,,0,1.0,SELL
+Kirkland's,KIRK,0,,0,0,1,,0,4.0,BUY
+the Marygold Companies,MGLD,0,,1,0,0,,0,0.25,SELL
+Rapid Micro Biosystems,RPID,0,,0,0,0,,0,1.0,SELL
+Silvergate Capital,SI,0,,0,0,6,,0,19.0,BUY
+Mesa Air,MESA,0,,1,0,1,,0,1.0,SELL
+NCS Multistage,NCSM,0,,2,0,1,,0,0.5714285714285710,SELL
+Owlet,OWLT,0,,1,0,3,,0,2.5,BUY
+Rent the Runway,RENT,0,,0,0,1,,0,4.0,BUY
+Rite Aid,RAD,0,,3,0,2,,0,0.7,SELL
+Co-Diagnostics,CODX,0,,1,0,6,,0,4.75,BUY
+Rockwell Medical,RMTI,0,,0,0,4,,0,13.0,BUY
+Quantum,QMCO,0,,1,0,10,,0,7.75,BUY
+Helbiz,HLBZ,0,,0,0,4,,0,13.0,BUY
+iCAD,ICAD,1,,2,0,4,,0,1.3,BUY
+Ebix,EBIX,0,,0,0,2,,0,7.0,BUY
+Retractable Technologies,RVP,0,,0,0,0,,0,1.0,SELL
+Benson Hill,BHIL,0,,1,2,1,,0,1.0,SELL
+Cue Health,HLTH,0,,1,0,5,,0,4.0,BUY
+Cenntro Electric Group,CENN,0,,0,0,0,,0,1.0,SELL
+Science 37,SNCE,0,,0,37,2,,0,1.1578947368421100,BUY
+Enviva,EVA,0,,0,0,2,,0,7.0,BUY
+TechPrecision,TPCS,0,,2,0,1,,0,0.5714285714285710,SELL
+Orion Energy Systems,OESX,0,,0,0,4,,0,13.0,BUY
+Cara Therapeutics,CARA,0,,1,0,4,,0,3.25,BUY
+IZEA Worldwide,IZEA,0,,0,0,2,,0,7.0,BUY
+Fortress Biotech,FBIO,0,,1,0,4,,0,3.25,BUY
+Inseego,INSG,0,,0,0,3,,0,10.0,BUY
+Casa Systems,CASA,0,,0,1,4,,0,7.0,BUY
+Aterian,ATER,0,,1,0,5,,0,4.0,BUY
+Vroom,VRM,0,,0,7,2,,0,1.75,BUY
+The Arena Group,AREN,0,,0,0,1,,0,4.0,BUY
+Fathom Digital Manufacturing,FATH,0,,0,0,1,,0,4.0,BUY
+SmileDirectClub,SDC,0,,2,0,4,,0,1.8571428571428600,BUY
+Sonder Holdings,SOND,0,,0,0,2,,0,7.0,BUY
+Regis Corporation,RGS,0,,0,0,1,,0,4.0,BUY
+CareMax,CMAX,0,,0,3,1,,0,1.75,BUY
+Team Inc,TISI,0,,0,0,1,,0,4.0,BUY
+Buzzfeed,BZFD,0,,0,0,2,,0,7.0,BUY
+Vintage Wine Estates,VWE,0,,1,0,0,,0,0.25,SELL
+Dragonfly Energy,DFLI,1,,2,2,2,,0,0.75,SELL
+Charlotte's Web,CWEB.TO,0,,0,0,1,,0,4.0,BUY
+Beasley Broadcast Group,BBGI,0,,6,0,2,,0,0.3684210526315790,SELL
+ATI Physical Therapy,ATIP,0,,1,0,0,,0,0.25,SELL
+tinyBuild,8Z3.F,0,,0,1,1,,0,2.5,BUY
+Invitae,NVTA,0,,3,0,2,,0,0.7,SELL
+Dolphin Entertainment,DLPN,0,,1,0,1,,0,1.0,SELL
+Greenidge Generation Holdings,GREE,0,,0,0,0,,0,1.0,SELL
+Accelerate Diagnostics,AXDX,0,,0,0,2,,0,7.0,BUY
+Drive Shack,DSHK,0,,2,0,1,,0,0.5714285714285710,SELL
+Streamline Health Solutions,STRM,0,,0,0,1,,0,4.0,BUY
+Urban-gro,UGRO,1,,2,3,4,,5,2.3846153846153800,BUY
+JOANN,JOAN,1,,3,13,14,,0,2.1538461538461500,BUY
+The Glimpse Group,VRAR,0,,1,0,2,,0,1.75,BUY
+SigmaTron International,SGMA,0,,3,0,2,,0,0.7,SELL
+Tonix Pharmaceuticals,TNXP,0,,0,0,1,,0,4.0,BUY
+Senti Biosciences,SNTI,0,,0,1,1,,0,2.5,BUY
+Movella,MVLA,0,,0,0,3,,0,10.0,BUY
+SPI Energy,SPI,0,,0,0,1,,0,4.0,BUY
+Acorda Therapeutics,ACOR,0,,0,0,0,,0,1.0,SELL
+Psychemedics,PMD,0,,0,0,0,,0,1.0,SELL
+Conformis,CFMS,0,,0,1,0,,0,1.0,SELL
+CURO Group,CURO,0,,1,0,0,,0,0.25,SELL
+Local Bounti,LOCL,0,,0,0,5,,0,16.0,BUY
+Camber Energy,CEI,0,,0,0,1,,0,4.0,BUY
+T2 Biosystems,TTOO,0,,2,0,1,,0,0.5714285714285710,SELL
+Pieris Pharmaceuticals,PIRS,0,,1,1,2,,0,1.6,BUY
+Sorrento Therapeutics,SRNEQ,0,,0,0,2,,0,7.0,BUY
+VBI Vaccines,VBIV,0,,1,0,3,,0,2.5,BUY
+CISO Global (Cerberus Cyber Sentinel),CISO,0,,1,0,1,,0,1.0,SELL
+Castellum,CTM,0,,0,0,1,,0,4.0,BUY
+Maison Solutions,MSS,0,,0,0,0,,0,1.0,SELL
+Express,EXPR,0,,1,0,6,,0,4.75,BUY
+FGI Industries,FGI,0,,0,0,4,,0,13.0,BUY
+PAVmed,PAVM,0,,0,0,6,,0,19.0,BUY
+Novo Integrated Sciences,NVOS,0,,1,0,1,,0,1.0,SELL
+Aytu BioScience,AYTU,0,,0,0,2,,0,7.0,BUY
+FaZe Clan,FAZE,0,,0,0,1,,0,4.0,BUY
+Talis Biomedical,TLIS,0,,1,0,0,,0,0.25,SELL
+ProSomnus,OSA,0,,0,1,3,,0,5.5,BUY
+Exela Technologies,XELA,0,,0,0,0,,0,1.0,SELL
+Document Security Systems,DSS,0,,1,0,2,,0,1.75,BUY
+Trust Stamp,IDAI,0,,0,0,4,,0,13.0,BUY
+Cano Health,CANO,0,,5,0,2,,0,0.4375,SELL
+Presto Automation,PRST,0,,0,1,2,,0,4.0,BUY
+Advent Technologies,ADN,0,,1,1,0,,0,0.4,SELL
+Air Industries Group,AIRI,0,,0,0,1,,0,4.0,BUY
+Shapeways,SHPW,0,,0,0,5,,0,16.0,BUY
+Sarcos Technology and Robotics,STRC,0,,0,0,0,,0,1.0,SELL
+Ideanomics,IDEX,0,,0,0,1,,0,4.0,BUY
+Salem Media Group,SALM,0,,0,0,2,,0,7.0,BUY
+Marpai,MRAI,0,,1,0,6,,0,4.75,BUY
+AgileThought,AGIL,0,,1,1,1,,0,1.0,SELL
+Inpixon,INPX,0,,1,0,1,,0,1.0,SELL
+Telesis Bio,TBIO,0,,2,0,3,,0,1.4285714285714300,BUY
+AquaBounty,AQB,0,,0,2,0,,0,1.0,SELL
+Polished.com,POL,0,,0,0,2,,0,7.0,BUY
+Leafly Holdings,LFLY,0,,0,1,1,,0,2.5,BUY
+Heliogen,HLGN,0,,0,0,1,,0,4.0,BUY
+Boxlight,BOXL,0,,2,0,9,,0,4.0,BUY
+Ashford Inc,AINC,0,,0,0,1,,0,4.0,BUY
+Carver Bancorp,CARV,0,,0,0,1,,0,4.0,BUY
+Momentus,MNTS,2,,1,4,7,,0,1.7826086956521700,BUY
+Sonendo,SONX,0,,0,2,2,,0,3.0,BUY
+NantHealth,NHIQ,0,,0,0,1,,0,4.0,BUY
+Vislink Technologies,VISL,0,,0,0,8,,0,25.0,BUY
+Sientra,SIEN,0,,0,0,5,,0,16.0,BUY
+AEye,LIDR,0,,5,0,5,,0,1.0,SELL
+SeaChange,SEAC,0,,0,0,1,,0,4.0,BUY
+Minerva Surgical,UTRS,0,,0,0,1,,0,4.0,BUY
+Marin Software,MRIN,0,,0,0,0,,0,1.0,SELL
+22nd Century Group,XXII,0,,0,0,7,,0,22.0,BUY
+Capstone Green Energy,CGRN,2,,1,4,5,,0,1.5217391304347800,BUY
+Golden Minerals,AUMN,0,,0,0,1,,0,4.0,BUY
+Polar Power,POLA,0,,9,0,0,,0,0.03571428571428570,SELL
+Digital Ally,DGLY,1,,2,3,4,,0,1.2307692307692300,BUY
+Arcimoto,FUV,0,,0,0,0,,0,1.0,SELL
+Sunworks,SUNW,0,,0,0,3,,0,10.0,BUY
+"View, Inc.",VIEW,0,,2,0,2,,0,1.0,SELL
+Agrify,AGFY,0,,0,0,2,,0,7.0,BUY
+Vapotherm,VAPO,2,,5,4,2,,0,0.7428571428571430,SELL
+UpHealth,UPH,0,,2,0,2,,0,1.0,SELL
+CalAmp,CAMP,0,,3,0,3,,0,1.0,SELL
+Ontrak,OTRK,0,,1,0,4,,0,3.25,BUY
+CorEnergy Infrastructure Trust,CORR,0,,1,0,0,,0,0.25,SELL
+Stryve Foods,SNAX,0,,1,0,1,,0,1.0,SELL
+NanoString Technologies,NSTG,0,,0,8,10,,0,4.333333333333330,BUY
+ToughBuilt Industries,TBLT,0,,0,0,3,,0,10.0,BUY
+Republic First Bancorp,FRBK,0,,0,0,0,,0,1.0,SELL
+Cemtrex,CETX,0,,0,0,2,,0,7.0,BUY
+RVL Pharmaceuticals,RVLP,2,,2,4,1,,0,0.8846153846153850,SELL
+JanOne,JAN,0,,1,0,0,,0,0.25,SELL
+Shift Technologies,SFT,0,,0,1,8,,0,13.0,BUY
+PREIT (Pennsylvania Real Estate Investment Trust),PRET,0,,0,0,0,,0,1.0,SELL
+Akerna,KERN,0,,2,0,0,,0,0.14285714285714300,SELL
+Staffing 360 Solutions,STAF,0,,2,0,1,,0,0.5714285714285710,SELL
+F45 Training,FXLV,0,,0,0,0,,0,1.0,SELL
+Faraday Future,FFIE,0,,2,0,0,,0,0.14285714285714300,SELL
+Biolase,BIOL,0,,0,0,1,,0,4.0,BUY
+Greenlane,GNLN,1,,2,1,1,,0,0.45454545454545500,SELL
+Hallmark Financial Services,HALL,0,,0,0,0,,0,1.0,SELL
+Starry Group,STRY,0,,0,0,6,,0,19.0,BUY
+Bird Global,BRDS,0,,0,8,0,,0,1.0,SELL
+Quanergy Systems,QNGY,0,,1,0,0,,0,0.25,SELL
