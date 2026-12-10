@@ -9,10 +9,10 @@ class InsaneLearner(object):
         self.learners = [bl.BagLearner(learner=lrl.LinRegLearner, kwargs={}, bags=20, verbose=verbose) for _ in range(20)]
 
     def author(self):    
-        return "yzhu764"
+        return "anonymous"
 
     def study_group(self):
-        return "yzhu764"
+        return "anonymous"
 
     def add_evidence(self, data_x, data_y):    
         for i, learner in enumerate(self.learners):

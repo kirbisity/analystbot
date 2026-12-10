@@ -45,7 +45,7 @@ class LinRegLearner(object):
         :return: The GT username of the student    
         :rtype: str    
         """    
-        return "yzhu764"  # replace yzhu764 with your Georgia Tech username    
+        return "anonymous"  # replace anonymous with your Georgia Tech username    
     
     def add_evidence(self, data_x, data_y):    
         """    

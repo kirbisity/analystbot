@@ -8,10 +8,10 @@ class DTLearner(object):
         self.tree = None
 
     def author(self):    
-        return "yzhu764"
+        return "anonymous"
 
     def study_group(self):
-        return "yzhu764"
+        return "anonymous"
 
     def add_evidence(self, data_x, data_y):    
         """    
