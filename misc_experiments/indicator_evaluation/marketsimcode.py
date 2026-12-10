@@ -103,10 +103,10 @@ def test_code():
     print(f'Final Portfolio Value: {potvals[-1]}')
 
 def author():
-    return 'yzhu764'
+    return 'anonymous'
 
 def study_group():
-    return 'yzhu764'
+    return 'anonymous'
 
 if __name__ == '__main__':
     test_code()

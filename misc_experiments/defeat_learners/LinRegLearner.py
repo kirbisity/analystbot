@@ -41,10 +41,10 @@ class LinRegLearner(object):
         pass  # move along, these aren't the drones you're looking for  		  	   		 	   			  		 			 	 	 		 		 	
   		  	   		 	   			  		 			 	 	 		 		 	
     def author(self):
-        return "yzhu764"
+        return "anonymous"
 
     def study_group(self):
-        return "yzhu764"		  	   		 	   			  		 			 	 	 		 		 	
+        return "anonymous"		  	   		 	   			  		 			 	 	 		 		 	
   		  	   		 	   			  		 			 	 	 		 		 	
     def add_evidence(self, data_x, data_y):  		  	   		 	   			  		 			 	 	 		 		 	
         """  		  	   		 	   			  		 			 	 	 		 		 	

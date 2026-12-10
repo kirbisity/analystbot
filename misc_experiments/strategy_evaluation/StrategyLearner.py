@@ -214,10 +214,10 @@ class StrategyLearner(object):
         return rewards.fillna(0)
 
     def author(self):
-        return "yzhu764"
+        return "anonymous"
 
     def study_group(self):
-        return "yzhu764"
+        return "anonymous"
 
 
 if __name__ == "__main__":

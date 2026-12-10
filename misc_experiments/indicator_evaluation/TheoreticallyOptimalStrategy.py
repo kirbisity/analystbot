@@ -33,7 +33,7 @@ def testPolicy(symbol='AAPL', sd=dt.datetime(2010, 1, 1), ed=dt.datetime(2011,12
 
 
 def author():
-    return 'yzhu764'
+    return 'anonymous'
 
 def study_group():
-    return 'yzhu764'
+    return 'anonymous'

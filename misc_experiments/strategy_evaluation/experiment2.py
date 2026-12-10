@@ -57,10 +57,10 @@ def experiment_2():
     plt.close()
 
 def author():
-    return 'yzhu764'
+    return 'anonymous'
 
 def study_group():
-    return 'yzhu764'
+    return 'anonymous'
 
 if __name__ == '__main__':
     experiment_2()

@@ -139,10 +139,10 @@ class QLearner(object):
         return action
 
     def author(self):
-        return 'yzhu764'
+        return 'anonymous'
 
     def study_group(self):
-        return 'yzhu764'
+        return 'anonymous'
 
 if __name__ == "__main__":
     print("Remember Q from Star Trek? Well, this isn't him")

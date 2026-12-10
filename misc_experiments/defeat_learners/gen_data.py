@@ -82,10 +82,10 @@ def best_4_dt(seed=1489683273):
     
     
 def author():
-    return "yzhu764"
+    return "anonymous"
 
 def study_group():
-    return "yzhu764"
+    return "anonymous"
     
     
 if __name__ == "__main__":    

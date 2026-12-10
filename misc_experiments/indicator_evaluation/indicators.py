@@ -108,7 +108,7 @@ def percentage_price_oscillator(prices, short_window=12, long_window=26):
 
 
 def author():
-    return 'yzhu764'
+    return 'anonymous'
 
 def study_group():
-    return 'yzhu764'
+    return 'anonymous'

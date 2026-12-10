@@ -22,7 +22,7 @@ GT honor code violation.
 -----do not edit anything above this line---
 
 Student Name: Tucker Balch (replace with your name)
-GT User ID: yzhu764 (replace with your User ID)
+GT User ID: anonymous (replace with your User ID)
 GT ID: 903541777 (replace with your GT ID)
 """
 
@@ -30,7 +30,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 def study_group():
-    return "yzhu764"
+    return "anonymous"
 
 
 def author():
@@ -38,7 +38,7 @@ def author():
     :return: The GT username of the student
     :rtype: str
     """
-    return "yzhu764"
+    return "anonymous"
 
 
 def gtid():

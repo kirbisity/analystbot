@@ -196,10 +196,10 @@ def experiment_1():
     plt.clf
 
 def author():
-    return 'yzhu764'
+    return 'anonymous'
 
 def study_group():
-    return 'yzhu764'
+    return 'anonymous'
 
 if __name__ == '__main__':
     experiment_1()

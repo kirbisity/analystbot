@@ -64,10 +64,10 @@ class ManualStrategy(object):
         return trades
 
     def author(self):
-        return "yzhu764"
+        return "anonymous"
 
     def study_group(self):
-        return "yzhu764"
+        return "anonymous"
 
 if __name__ == "__main__":
     sl = ManualStrategy()
